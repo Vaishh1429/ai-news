@@ -7737,7 +7737,7 @@
   "url": "https://openai.com/index/introducing-shirudo/",
   "published": "2026-11-23T21:30:41+00:00",
   "summary": "",
-  "score": 89
+  "score": 90
  },
  {
   "id": "7e689a2455fd0b6d",
@@ -8646,7 +8646,7 @@
   "url": "https://news.ycombinator.com/item?id=50630809",
   "published": "2026-11-24T16:45:44+00:00",
   "summary": "",
-  "score": 477
+  "score": 478
  },
  {
   "id": "4175c83018e7a81b",
@@ -8718,7 +8718,7 @@
   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
   "published": "2026-11-24T21:02:22+00:00",
   "summary": "",
-  "score": 357
+  "score": 358
  },
  {
   "id": "07b4e95a07685fe2",
@@ -8754,7 +8754,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
   "published": "2026-11-25T01:19:26+00:00",
   "summary": "",
-  "score": 1070
+  "score": 1072
  },
  {
   "id": "26adec5d46772a8a",
@@ -8772,7 +8772,7 @@
   "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
   "published": "2026-11-25T03:04:37+00:00",
   "summary": "",
-  "score": 467
+  "score": 468
  },
  {
   "id": "ebaf1c30665d630c",
@@ -9546,7 +9546,7 @@
   "url": "https://www.jefftk.com/p/limiting-charging-to-80",
   "published": "2026-11-25T15:00:05+00:00",
   "summary": "",
-  "score": 74
+  "score": 75
  },
  {
   "id": "11947ff3967edc02",
@@ -9564,7 +9564,7 @@
   "url": "https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/",
   "published": "2026-11-25T15:20:15+00:00",
   "summary": "",
-  "score": 129
+  "score": 130
  },
  {
   "id": "6b1c4ab3d056003c",
@@ -10095,7 +10095,7 @@
   "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
   "published": "2026-11-26T21:08:05+00:00",
   "summary": "",
-  "score": 515
+  "score": 517
  },
  {
   "id": "2d7f8b4f8454af31",
@@ -10482,7 +10482,7 @@
   "url": "https://dragdropmath.com/",
   "published": "2026-11-27T17:56:28+00:00",
   "summary": "",
-  "score": 166
+  "score": 170
  },
  {
   "id": "03c7729ee4f110b0",
@@ -10509,7 +10509,16 @@
   "url": "https://tesseracted.com/experiments-llm-os/",
   "published": "2026-11-28T00:16:59+00:00",
   "summary": "",
-  "score": 34
+  "score": 36
+ },
+ {
+  "id": "353a978363de204e",
+  "source": "Hacker News",
+  "title": "Show HN: Fleetlayer \u2013 Framework for running many AI agents on multiple machines",
+  "url": "https://fleetlayer.ai/",
+  "published": "2026-11-28T08:37:09+00:00",
+  "summary": "",
+  "score": 31
  },
  {
   "id": "6756fa08646cc466",
@@ -10518,7 +10527,7 @@
   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
   "published": "2026-11-28T11:57:04+00:00",
   "summary": "",
-  "score": 178
+  "score": 261
  },
  {
   "id": "73f44d865de34c8b",
@@ -10528,5 +10537,23 @@
   "published": "2026-11-28T18:54:58+00:00",
   "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool.",
   "score": 0
+ },
+ {
+  "id": "bd10cfb9fbf65128",
+  "source": "Hacker News",
+  "title": "\"This message has been on the screen for almost two hours now.\"",
+  "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+  "published": "2026-11-28T18:57:47+00:00",
+  "summary": "",
+  "score": 66
+ },
+ {
+  "id": "b48e4b0df7f3aa26",
+  "source": "Hacker News",
+  "title": "Show HN: I made a tiny live replica of SFO",
+  "url": "https://tinysfo.com/",
+  "published": "2026-11-28T20:19:37+00:00",
+  "summary": "",
+  "score": 293
  }
 ]
