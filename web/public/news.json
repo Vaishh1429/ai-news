@@ -1,6 +1,20 @@
 {
- "generated": "2026-11-29T11:15:29.014011+00:00",
+ "generated": "2026-11-29T19:43:41.870416+00:00",
  "stories": [
+  {
+   "id": "abb9f28457f67533",
+   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "summary": "",
+   "published": "2026-11-29T17:12:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://arxiv.org/abs/2611.27425",
+     "published": "2026-11-29T17:12:02+00:00"
+    }
+   ],
+   "score": 4.6
+  },
   {
    "id": "3168a8b0e795a1c5",
    "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
@@ -13,7 +27,7 @@
      "published": "2026-11-29T04:43:45+00:00"
     }
    ],
-   "score": 2.68
+   "score": 2.74
   },
   {
    "id": "b48e4b0df7f3aa26",
@@ -27,7 +41,7 @@
      "published": "2026-11-28T20:19:37+00:00"
     }
    ],
-   "score": 11.6
+   "score": 13.26
   },
   {
    "id": "bd10cfb9fbf65128",
@@ -41,7 +55,7 @@
      "published": "2026-11-28T18:57:47+00:00"
     }
    ],
-   "score": 3.56
+   "score": 4.6
   },
   {
    "id": "73f44d865de34c8b",
@@ -69,7 +83,7 @@
      "published": "2026-11-28T11:57:04+00:00"
     }
    ],
-   "score": 8.16
+   "score": 8.32
   },
   {
    "id": "724823e096fd2a66",
@@ -88,7 +102,7 @@
      "published": "2026-11-28T08:37:09+00:00"
     }
    ],
-   "score": 5.86
+   "score": 5.88
   },
   {
    "id": "9c5bfbf87766fb29",
@@ -102,7 +116,7 @@
      "published": "2026-11-28T00:16:59+00:00"
     }
    ],
-   "score": 2.74
+   "score": 2.7800000000000002
   },
   {
    "id": "592bb52db4cfb9b9",
@@ -116,7 +130,7 @@
      "published": "2026-11-27T18:59:55+00:00"
     }
    ],
-   "score": 3.24
+   "score": 3.2800000000000002
   },
   {
    "id": "03c7729ee4f110b0",
@@ -144,7 +158,7 @@
      "published": "2026-11-27T17:56:28+00:00"
     }
    ],
-   "score": 5.42
+   "score": 5.5
   },
   {
    "id": "24644713102c0e39",
@@ -802,7 +816,7 @@
      "published": "2026-11-26T21:08:05+00:00"
     }
    ],
-   "score": 12.36
+   "score": 12.38
   },
   {
    "id": "253d81726cc99f64",
@@ -816,7 +830,7 @@
      "published": "2026-11-26T19:04:50+00:00"
     }
    ],
-   "score": 4.92
+   "score": 4.9399999999999995
   },
   {
    "id": "1d45997e4997625f",
@@ -900,7 +914,7 @@
      "published": "2026-11-26T07:33:12+00:00"
     }
    ],
-   "score": 9.16
+   "score": 9.18
   },
   {
    "id": "d3aa48daa62df585",
@@ -1470,7 +1484,7 @@
      "published": "2026-11-26T03:36:58+00:00"
     }
    ],
-   "score": 12.26
+   "score": 12.28
   },
   {
    "id": "c01600d4160315a4",
@@ -1498,7 +1512,7 @@
      "published": "2026-11-25T22:15:34+00:00"
     }
    ],
-   "score": 6.74
+   "score": 6.76
   },
   {
    "id": "ceecf9e348f1c1f1",
@@ -1526,7 +1540,7 @@
      "published": "2026-11-25T21:48:10+00:00"
     }
    ],
-   "score": 13.38
+   "score": 13.4
   },
   {
    "id": "9e640d54cb607240",
@@ -1615,7 +1629,7 @@
      "published": "2026-11-25T15:20:15+00:00"
     }
    ],
-   "score": 4.6
+   "score": 4.62
   },
   {
    "id": "11947ff3967edc02",
@@ -1629,7 +1643,7 @@
      "published": "2026-11-25T15:08:44+00:00"
     }
    ],
-   "score": 12.3
+   "score": 12.32
   },
   {
    "id": "38abfa10d7c5c55e",
@@ -1643,7 +1657,7 @@
      "published": "2026-11-25T15:00:05+00:00"
     }
    ],
-   "score": 3.5
+   "score": 3.52
   },
   {
    "id": "e1845ee0b548d25f",
@@ -2979,7 +2993,7 @@
      "published": "2026-11-25T01:19:26+00:00"
     }
    ],
-   "score": 23.44
+   "score": 23.46
   },
   {
    "id": "d8d6777ecf090783",
@@ -3162,7 +3176,7 @@
      "published": "2026-11-24T16:45:44+00:00"
     }
    ],
-   "score": 11.56
+   "score": 11.58
   },
   {
    "id": "16565a3f5dc091b0",
@@ -15486,20 +15500,6 @@
     }
    ],
    "score": 3.3200000000000003
-  },
-  {
-   "id": "094c331a98fae894",
-   "title": "Speeding up planning decisions with AI",
-   "summary": "Google DeepMind and UK government work together to reduce planning assessment times",
-   "published": "2026-10-30T14:18:30+00:00",
-   "sources": [
-    {
-     "name": "Google DeepMind",
-     "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-     "published": "2026-10-30T14:18:30+00:00"
-    }
-   ],
-   "score": 2.0
   }
  ]
 }

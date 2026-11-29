@@ -1,14 +1,5 @@
 [
  {
-  "id": "094c331a98fae894",
-  "source": "Google DeepMind",
-  "title": "Speeding up planning decisions with AI",
-  "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-  "published": "2026-10-30T14:18:30+00:00",
-  "summary": "Google DeepMind and UK government work together to reduce planning assessment times",
-  "score": 0
- },
- {
   "id": "15e704003a0195b9",
   "source": "Hacker News",
   "title": "Sam Altman says DRAM capacity should go to data centers, not personal computers",
@@ -8646,7 +8637,7 @@
   "url": "https://news.ycombinator.com/item?id=50630809",
   "published": "2026-11-24T16:45:44+00:00",
   "summary": "",
-  "score": 478
+  "score": 479
  },
  {
   "id": "4175c83018e7a81b",
@@ -8754,7 +8745,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
   "published": "2026-11-25T01:19:26+00:00",
   "summary": "",
-  "score": 1072
+  "score": 1073
  },
  {
   "id": "26adec5d46772a8a",
@@ -9546,7 +9537,7 @@
   "url": "https://www.jefftk.com/p/limiting-charging-to-80",
   "published": "2026-11-25T15:00:05+00:00",
   "summary": "",
-  "score": 75
+  "score": 76
  },
  {
   "id": "11947ff3967edc02",
@@ -9555,7 +9546,7 @@
   "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
   "published": "2026-11-25T15:08:44+00:00",
   "summary": "",
-  "score": 515
+  "score": 516
  },
  {
   "id": "6b48cdab7a5fdaf1",
@@ -9564,7 +9555,7 @@
   "url": "https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/",
   "published": "2026-11-25T15:20:15+00:00",
   "summary": "",
-  "score": 130
+  "score": 131
  },
  {
   "id": "6b1c4ab3d056003c",
@@ -9618,7 +9609,7 @@
   "url": "https://github.com/lsernau/grh-lean",
   "published": "2026-11-25T21:48:10+00:00",
   "summary": "",
-  "score": 569
+  "score": 570
  },
  {
   "id": "ceecf9e348f1c1f1",
@@ -9636,7 +9627,7 @@
   "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
   "published": "2026-11-25T22:15:34+00:00",
   "summary": "",
-  "score": 237
+  "score": 238
  },
  {
   "id": "c01600d4160315a4",
@@ -9654,7 +9645,7 @@
   "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
   "published": "2026-11-26T03:36:58+00:00",
   "summary": "",
-  "score": 513
+  "score": 514
  },
  {
   "id": "4ab332767a702d50",
@@ -10032,7 +10023,7 @@
   "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
   "published": "2026-11-26T07:33:12+00:00",
   "summary": "",
-  "score": 358
+  "score": 359
  },
  {
   "id": "c0f2de19f05669ce",
@@ -10086,7 +10077,7 @@
   "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
   "published": "2026-11-26T19:04:50+00:00",
   "summary": "",
-  "score": 146
+  "score": 147
  },
  {
   "id": "f9497730985b0689",
@@ -10095,7 +10086,7 @@
   "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
   "published": "2026-11-26T21:08:05+00:00",
   "summary": "",
-  "score": 518
+  "score": 519
  },
  {
   "id": "2d7f8b4f8454af31",
@@ -10482,7 +10473,7 @@
   "url": "https://dragdropmath.com/",
   "published": "2026-11-27T17:56:28+00:00",
   "summary": "",
-  "score": 171
+  "score": 175
  },
  {
   "id": "03c7729ee4f110b0",
@@ -10500,7 +10491,7 @@
   "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
   "published": "2026-11-27T18:59:55+00:00",
   "summary": "",
-  "score": 62
+  "score": 64
  },
  {
   "id": "9c5bfbf87766fb29",
@@ -10509,7 +10500,7 @@
   "url": "https://tesseracted.com/experiments-llm-os/",
   "published": "2026-11-28T00:16:59+00:00",
   "summary": "",
-  "score": 37
+  "score": 39
  },
  {
   "id": "353a978363de204e",
@@ -10518,7 +10509,7 @@
   "url": "https://fleetlayer.ai/",
   "published": "2026-11-28T08:37:09+00:00",
   "summary": "",
-  "score": 33
+  "score": 34
  },
  {
   "id": "6756fa08646cc466",
@@ -10527,7 +10518,7 @@
   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
   "published": "2026-11-28T11:57:04+00:00",
   "summary": "",
-  "score": 308
+  "score": 316
  },
  {
   "id": "73f44d865de34c8b",
@@ -10545,7 +10536,7 @@
   "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
   "published": "2026-11-28T18:57:47+00:00",
   "summary": "",
-  "score": 78
+  "score": 130
  },
  {
   "id": "b48e4b0df7f3aa26",
@@ -10554,7 +10545,7 @@
   "url": "https://tinysfo.com/",
   "published": "2026-11-28T20:19:37+00:00",
   "summary": "",
-  "score": 480
+  "score": 563
  },
  {
   "id": "3168a8b0e795a1c5",
@@ -10563,6 +10554,15 @@
   "url": "https://news.ycombinator.com/item?id=50685061",
   "published": "2026-11-29T04:43:45+00:00",
   "summary": "",
-  "score": 34
+  "score": 37
+ },
+ {
+  "id": "abb9f28457f67533",
+  "source": "Hacker News",
+  "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+  "url": "https://arxiv.org/abs/2611.27425",
+  "published": "2026-11-29T17:12:02+00:00",
+  "summary": "",
+  "score": 130
  }
 ]
