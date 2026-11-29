@@ -6306,7 +6306,7 @@
   "url": "https://news.ycombinator.com/item?id=50583761",
   "published": "2026-11-20T23:18:32+00:00",
   "summary": "",
-  "score": 754
+  "score": 758
  },
  {
   "id": "6ec7e83ef4a3ec87",
@@ -8583,7 +8583,7 @@
   "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
   "published": "2026-11-24T13:23:47+00:00",
   "summary": "",
-  "score": 434
+  "score": 435
  },
  {
   "id": "0111dfba56a625e8",
@@ -9555,7 +9555,7 @@
   "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
   "published": "2026-11-25T15:08:44+00:00",
   "summary": "",
-  "score": 513
+  "score": 515
  },
  {
   "id": "6b48cdab7a5fdaf1",
@@ -9618,7 +9618,7 @@
   "url": "https://github.com/lsernau/grh-lean",
   "published": "2026-11-25T21:48:10+00:00",
   "summary": "",
-  "score": 568
+  "score": 569
  },
  {
   "id": "ceecf9e348f1c1f1",
@@ -9636,7 +9636,7 @@
   "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
   "published": "2026-11-25T22:15:34+00:00",
   "summary": "",
-  "score": 236
+  "score": 237
  },
  {
   "id": "c01600d4160315a4",
@@ -9654,7 +9654,7 @@
   "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
   "published": "2026-11-26T03:36:58+00:00",
   "summary": "",
-  "score": 511
+  "score": 513
  },
  {
   "id": "4ab332767a702d50",
@@ -10059,7 +10059,7 @@
   "url": "http://themouseless.dev/vim/",
   "published": "2026-11-26T14:44:22+00:00",
   "summary": "",
-  "score": 310
+  "score": 312
  },
  {
   "id": "4fdce5f029afb0e4",
@@ -10077,7 +10077,7 @@
   "url": "https://devnull.land/amd-specific-llama-cpp",
   "published": "2026-11-26T17:11:29+00:00",
   "summary": "",
-  "score": 445
+  "score": 446
  },
  {
   "id": "253d81726cc99f64",
@@ -10095,7 +10095,7 @@
   "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
   "published": "2026-11-26T21:08:05+00:00",
   "summary": "",
-  "score": 517
+  "score": 518
  },
  {
   "id": "2d7f8b4f8454af31",
@@ -10482,7 +10482,7 @@
   "url": "https://dragdropmath.com/",
   "published": "2026-11-27T17:56:28+00:00",
   "summary": "",
-  "score": 170
+  "score": 171
  },
  {
   "id": "03c7729ee4f110b0",
@@ -10509,7 +10509,7 @@
   "url": "https://tesseracted.com/experiments-llm-os/",
   "published": "2026-11-28T00:16:59+00:00",
   "summary": "",
-  "score": 36
+  "score": 37
  },
  {
   "id": "353a978363de204e",
@@ -10518,7 +10518,7 @@
   "url": "https://fleetlayer.ai/",
   "published": "2026-11-28T08:37:09+00:00",
   "summary": "",
-  "score": 31
+  "score": 33
  },
  {
   "id": "6756fa08646cc466",
@@ -10527,7 +10527,7 @@
   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
   "published": "2026-11-28T11:57:04+00:00",
   "summary": "",
-  "score": 261
+  "score": 308
  },
  {
   "id": "73f44d865de34c8b",
@@ -10545,7 +10545,7 @@
   "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
   "published": "2026-11-28T18:57:47+00:00",
   "summary": "",
-  "score": 66
+  "score": 78
  },
  {
   "id": "b48e4b0df7f3aa26",
@@ -10554,6 +10554,15 @@
   "url": "https://tinysfo.com/",
   "published": "2026-11-28T20:19:37+00:00",
   "summary": "",
-  "score": 293
+  "score": 480
+ },
+ {
+  "id": "3168a8b0e795a1c5",
+  "source": "Hacker News",
+  "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+  "url": "https://news.ycombinator.com/item?id=50685061",
+  "published": "2026-11-29T04:43:45+00:00",
+  "summary": "",
+  "score": 34
  }
 ]
