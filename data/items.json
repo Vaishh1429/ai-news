@@ -6729,7 +6729,7 @@
   "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
   "published": "2026-11-22T08:57:34+00:00",
   "summary": "",
-  "score": 1043
+  "score": 1044
  },
  {
   "id": "77bc9c5c53f0bd7e",
@@ -6756,7 +6756,7 @@
   "url": "https://github.com/gulivan/worker755",
   "published": "2026-11-22T13:56:58+00:00",
   "summary": "",
-  "score": 362
+  "score": 363
  },
  {
   "id": "3482c58c624c53d1",
@@ -6783,7 +6783,7 @@
   "url": "https://openai.com/index/perplexity-and-intelligence/",
   "published": "2026-11-22T17:06:27+00:00",
   "summary": "",
-  "score": 721
+  "score": 722
  },
  {
   "id": "265c68ec3a4cc76b",
@@ -7575,7 +7575,7 @@
   "url": "https://z.ai/blog/glm-5.4",
   "published": "2026-11-23T10:06:43+00:00",
   "summary": "",
-  "score": 1187
+  "score": 1188
  },
  {
   "id": "106e5d1cffec6462",
@@ -7638,7 +7638,7 @@
   "url": "https://www.greptile.com/blog/trex-computer-use",
   "published": "2026-11-23T17:19:25+00:00",
   "summary": "",
-  "score": 58
+  "score": 59
  },
  {
   "id": "ca38829e73128713",
@@ -8547,7 +8547,7 @@
   "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
   "published": "2026-11-24T12:40:15+00:00",
   "summary": "",
-  "score": 1033
+  "score": 1034
  },
  {
   "id": "3c6728c1bfd19879",
@@ -8682,7 +8682,7 @@
   "url": "https://news.ycombinator.com/item?id=50633601",
   "published": "2026-11-24T19:51:01+00:00",
   "summary": "",
-  "score": 38
+  "score": 39
  },
  {
   "id": "32af257829de9696",
@@ -8745,7 +8745,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
   "published": "2026-11-25T01:19:26+00:00",
   "summary": "",
-  "score": 1073
+  "score": 1075
  },
  {
   "id": "26adec5d46772a8a",
@@ -9546,7 +9546,7 @@
   "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
   "published": "2026-11-25T15:08:44+00:00",
   "summary": "",
-  "score": 516
+  "score": 517
  },
  {
   "id": "6b48cdab7a5fdaf1",
@@ -9645,7 +9645,7 @@
   "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
   "published": "2026-11-26T03:36:58+00:00",
   "summary": "",
-  "score": 514
+  "score": 515
  },
  {
   "id": "4ab332767a702d50",
@@ -10473,7 +10473,7 @@
   "url": "https://dragdropmath.com/",
   "published": "2026-11-27T17:56:28+00:00",
   "summary": "",
-  "score": 175
+  "score": 176
  },
  {
   "id": "03c7729ee4f110b0",
@@ -10518,7 +10518,7 @@
   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
   "published": "2026-11-28T11:57:04+00:00",
   "summary": "",
-  "score": 316
+  "score": 318
  },
  {
   "id": "73f44d865de34c8b",
@@ -10536,7 +10536,7 @@
   "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
   "published": "2026-11-28T18:57:47+00:00",
   "summary": "",
-  "score": 130
+  "score": 228
  },
  {
   "id": "b48e4b0df7f3aa26",
@@ -10545,7 +10545,7 @@
   "url": "https://tinysfo.com/",
   "published": "2026-11-28T20:19:37+00:00",
   "summary": "",
-  "score": 563
+  "score": 589
  },
  {
   "id": "3168a8b0e795a1c5",
@@ -10554,7 +10554,7 @@
   "url": "https://news.ycombinator.com/item?id=50685061",
   "published": "2026-11-29T04:43:45+00:00",
   "summary": "",
-  "score": 37
+  "score": 40
  },
  {
   "id": "abb9f28457f67533",
@@ -10563,6 +10563,33 @@
   "url": "https://arxiv.org/abs/2611.27425",
   "published": "2026-11-29T17:12:02+00:00",
   "summary": "",
-  "score": 130
+  "score": 195
+ },
+ {
+  "id": "f85e2047fdfb6fdb",
+  "source": "Hacker News",
+  "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+  "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+  "published": "2026-11-29T19:54:02+00:00",
+  "summary": "",
+  "score": 224
+ },
+ {
+  "id": "5e8e56494bfe8152",
+  "source": "The Verge AI",
+  "title": "Jensen Huang scheduled to testify before Congress this week",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+  "published": "2026-11-29T21:43:48+00:00",
+  "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
+  "score": 0
+ },
+ {
+  "id": "1af241637b31e81c",
+  "source": "Hacker News",
+  "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+  "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+  "published": "2026-11-29T21:46:02+00:00",
+  "summary": "",
+  "score": 281
  }
 ]

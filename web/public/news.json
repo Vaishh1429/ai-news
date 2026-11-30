@@ -1,6 +1,48 @@
 {
- "generated": "2026-11-29T19:43:41.870416+00:00",
+ "generated": "2026-11-30T02:20:37.753461+00:00",
  "stories": [
+  {
+   "id": "1af241637b31e81c",
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "summary": "",
+   "published": "2026-11-29T21:46:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+     "published": "2026-11-29T21:46:02+00:00"
+    }
+   ],
+   "score": 7.62
+  },
+  {
+   "id": "5e8e56494bfe8152",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
+   "published": "2026-11-29T21:43:48+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+     "published": "2026-11-29T21:43:48+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "f85e2047fdfb6fdb",
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "summary": "",
+   "published": "2026-11-29T19:54:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+     "published": "2026-11-29T19:54:02+00:00"
+    }
+   ],
+   "score": 6.48
+  },
   {
    "id": "abb9f28457f67533",
    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
@@ -13,7 +55,7 @@
      "published": "2026-11-29T17:12:02+00:00"
     }
    ],
-   "score": 4.6
+   "score": 5.9
   },
   {
    "id": "3168a8b0e795a1c5",
@@ -27,7 +69,7 @@
      "published": "2026-11-29T04:43:45+00:00"
     }
    ],
-   "score": 2.74
+   "score": 2.8
   },
   {
    "id": "b48e4b0df7f3aa26",
@@ -41,7 +83,7 @@
      "published": "2026-11-28T20:19:37+00:00"
     }
    ],
-   "score": 13.26
+   "score": 13.78
   },
   {
    "id": "bd10cfb9fbf65128",
@@ -55,7 +97,7 @@
      "published": "2026-11-28T18:57:47+00:00"
     }
    ],
-   "score": 4.6
+   "score": 6.56
   },
   {
    "id": "73f44d865de34c8b",
@@ -83,7 +125,7 @@
      "published": "2026-11-28T11:57:04+00:00"
     }
    ],
-   "score": 8.32
+   "score": 8.36
   },
   {
    "id": "724823e096fd2a66",
@@ -158,7 +200,7 @@
      "published": "2026-11-27T17:56:28+00:00"
     }
    ],
-   "score": 5.5
+   "score": 5.52
   },
   {
    "id": "24644713102c0e39",
@@ -1484,7 +1526,7 @@
      "published": "2026-11-26T03:36:58+00:00"
     }
    ],
-   "score": 12.28
+   "score": 12.3
   },
   {
    "id": "c01600d4160315a4",
@@ -1643,7 +1685,7 @@
      "published": "2026-11-25T15:08:44+00:00"
     }
    ],
-   "score": 12.32
+   "score": 12.34
   },
   {
    "id": "38abfa10d7c5c55e",
@@ -2993,7 +3035,7 @@
      "published": "2026-11-25T01:19:26+00:00"
     }
    ],
-   "score": 23.46
+   "score": 23.5
   },
   {
    "id": "d8d6777ecf090783",
@@ -3106,7 +3148,7 @@
      "published": "2026-11-24T19:51:01+00:00"
     }
    ],
-   "score": 2.76
+   "score": 2.7800000000000002
   },
   {
    "id": "d2963dce727becb7",
@@ -3298,7 +3340,7 @@
      "published": "2026-11-24T12:40:15+00:00"
     }
    ],
-   "score": 22.66
+   "score": 22.68
   },
   {
    "id": "f3aa9260f1094b37",
@@ -4656,7 +4698,7 @@
      "published": "2026-11-23T17:19:25+00:00"
     }
    ],
-   "score": 3.16
+   "score": 3.1799999999999997
   },
   {
    "id": "c5903c8754bbbfd5",
@@ -4740,7 +4782,7 @@
      "published": "2026-11-23T10:06:43+00:00"
     }
    ],
-   "score": 25.74
+   "score": 25.76
   },
   {
    "id": "f8a4e02f42124693",
@@ -5922,7 +5964,7 @@
      "published": "2026-11-22T17:06:27+00:00"
     }
    ],
-   "score": 16.42
+   "score": 16.439999999999998
   },
   {
    "id": "5487100b1f610d90",
@@ -5964,7 +6006,7 @@
      "published": "2026-11-22T13:56:58+00:00"
     }
    ],
-   "score": 9.24
+   "score": 9.26
   },
   {
    "id": "0f50037c76f25ff3",
@@ -6006,7 +6048,7 @@
      "published": "2026-11-22T08:57:34+00:00"
     }
    ],
-   "score": 22.86
+   "score": 22.88
   },
   {
    "id": "57d63e6098415d73",
