@@ -1,6 +1,455 @@
 {
- "generated": "2026-11-30T12:41:22.359373+00:00",
+ "generated": "2026-12-01T05:20:19.510996+00:00",
  "stories": [
+  {
+   "id": "57f397f10cadafee",
+   "title": "GPT-6 Astra covertly underperforms on safety research",
+   "summary": "",
+   "published": "2026-12-01T00:22:15+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+     "published": "2026-11-05T07:44:30+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+     "published": "2026-12-01T00:22:15+00:00"
+    }
+   ],
+   "score": 12.6
+  },
+  {
+   "id": "aee7a0c119df9bdc",
+   "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
+   "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [\u2026]",
+   "published": "2026-11-30T23:06:28+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+     "published": "2026-11-30T23:06:28+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "008e79103fab3d63",
+   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "summary": "",
+   "published": "2026-11-30T23:00:42+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+     "published": "2026-11-30T23:00:42+00:00"
+    }
+   ],
+   "score": 6.34
+  },
+  {
+   "id": "4debd8bd01343095",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "summary": "",
+   "published": "2026-11-30T22:55:32+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://cirg.org/statements/1/",
+     "published": "2026-11-30T22:55:32+00:00"
+    }
+   ],
+   "score": 10.82
+  },
+  {
+   "id": "9cf986299ffeda10",
+   "title": "Homomorphically Encrypted Llama3-8B at 2 tokens/sec",
+   "summary": "",
+   "published": "2026-11-30T22:27:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
+     "published": "2026-11-30T17:50:58+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://bel.belfortlabs.com/",
+     "published": "2026-11-30T22:27:19+00:00"
+    }
+   ],
+   "score": 6.7
+  },
+  {
+   "id": "e093bb0035b60f22",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "summary": "",
+   "published": "2026-11-30T22:15:02+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+     "published": "2026-11-30T22:15:02+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "7943bc8857cfaf59",
+   "title": "Writing a paper is no longer a signal",
+   "summary": "",
+   "published": "2026-11-30T21:27:13+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+     "published": "2026-11-30T21:27:13+00:00"
+    }
+   ],
+   "score": 5.12
+  },
+  {
+   "id": "abd4926eaff0987e",
+   "title": "The College Board says SAT test taker data was breached with help from AI",
+   "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to [\u2026]",
+   "published": "2026-11-30T20:32:52+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+     "published": "2026-11-30T20:32:52+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "a46770a50defb082",
+   "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+   "summary": "",
+   "published": "2026-11-30T19:30:21+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
+     "published": "2026-11-30T19:30:21+00:00"
+    }
+   ],
+   "score": 2.7800000000000002
+  },
+  {
+   "id": "374dcb223cd1bb10",
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+   "published": "2026-11-30T19:14:07+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+     "published": "2026-11-30T19:14:07+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "359d91d616d951b4",
+   "title": "People must remain in control of the future",
+   "summary": "",
+   "published": "2026-11-30T18:49:06+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+     "published": "2026-11-30T18:49:06+00:00"
+    }
+   ],
+   "score": 5.8
+  },
+  {
+   "id": "8ccbf7d917397cd6",
+   "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+   "summary": "",
+   "published": "2026-11-30T18:46:45+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+     "published": "2026-11-30T18:46:45+00:00"
+    }
+   ],
+   "score": 3.1
+  },
+  {
+   "id": "dc902ab0ee5aa6a8",
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
+   "published": "2026-11-30T18:19:07+00:00",
+   "sources": [
+    {
+     "name": "MIT Tech Review AI",
+     "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+     "published": "2026-11-30T18:19:07+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "d835ef33487caa5e",
+   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+   "summary": "",
+   "published": "2026-11-30T18:11:45+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+     "published": "2026-11-30T18:11:45+00:00"
+    }
+   ],
+   "score": 5.9
+  },
+  {
+   "id": "6711c1befe5c49c0",
+   "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+   "summary": "",
+   "published": "2026-11-30T17:23:22+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+     "published": "2026-11-30T17:23:22+00:00"
+    }
+   ],
+   "score": 3.0
+  },
+  {
+   "id": "8aca65860ea3c350",
+   "title": "How agents are reshaping software engineering",
+   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+   "published": "2026-11-30T17:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+     "published": "2026-11-30T17:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "707585796694a31e",
+   "title": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption",
+   "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here.",
+   "published": "2026-11-30T16:40:30+00:00",
+   "sources": [
+    {
+     "name": "MIT Tech Review AI",
+     "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+     "published": "2026-11-30T16:40:30+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "4dbb5820bd85079e",
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "summary": "",
+   "published": "2026-11-30T16:17:39+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/allenai/olmicro",
+     "published": "2026-11-30T16:17:39+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "74bd35bb1a96fcd8",
+   "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+   "summary": "",
+   "published": "2026-11-30T15:52:05+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+     "published": "2026-11-30T15:52:05+00:00"
+    }
+   ],
+   "score": 5.0
+  },
+  {
+   "id": "a034944dd9a6b9c7",
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "summary": "",
+   "published": "2026-11-30T15:41:36+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+     "published": "2026-11-30T15:41:36+00:00"
+    }
+   ],
+   "score": 12.74
+  },
+  {
+   "id": "82110fbe1c34aaa1",
+   "title": "Apple\u2019s improving Siri AI responses through licensing deals with several news publishers",
+   "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [\u2026]",
+   "published": "2026-11-30T15:15:41+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+     "published": "2026-11-30T15:15:41+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "bce8acca81d32af2",
+   "title": "Anthropic\u2019s CEO is still calling for someone to put the brakes on AI",
+   "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models.",
+   "published": "2026-11-30T15:10:04+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+     "published": "2026-11-30T15:10:04+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "7d9b2122caf56112",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "summary": "",
+   "published": "2026-11-30T15:10:01+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+     "published": "2026-11-30T15:10:01+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "1207b5c1c70bbc64",
+   "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
+   "summary": "Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republicans have voiced support for various measures and bills that would tighten rules and have demanded that Huang and other Nvidia leaders testify before Congress.",
+   "published": "2026-11-30T15:03:11+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
+     "published": "2026-11-15T19:15:43+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+     "published": "2026-11-30T15:03:11+00:00"
+    }
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "35b69391322d1f0f",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+   "published": "2026-11-30T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+     "published": "2026-11-30T15:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "39c5aa0c0843bc0f",
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "summary": "",
+   "published": "2026-11-30T13:56:10+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/nvidia/autofa",
+     "published": "2026-11-30T13:56:10+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "e357eaaae9c80a4c",
+   "title": "We Must Pace the Frontier, Part 2",
+   "summary": "",
+   "published": "2026-11-30T13:35:52+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+     "published": "2026-11-30T13:35:52+00:00"
+    }
+   ],
+   "score": 10.4
+  },
+  {
+   "id": "b497ed89e6c3d6e9",
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, [\u2026]",
+   "published": "2026-11-30T13:14:30+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+     "published": "2026-11-30T13:14:30+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "aaf7a170ff7e5a10",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "summary": "",
+   "published": "2026-11-30T13:00:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://weights-as-code.pages.dev/",
+     "published": "2026-11-30T13:00:19+00:00"
+    }
+   ],
+   "score": 11.94
+  },
+  {
+   "id": "08654c12bf15e2a9",
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch.",
+   "published": "2026-11-30T13:00:00+00:00",
+   "sources": [
+    {
+     "name": "MIT Tech Review AI",
+     "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+     "published": "2026-11-30T13:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "841567087b1e74d6",
+   "title": "Show HN: Web app to practice piano from a MIDI file",
+   "summary": "",
+   "published": "2026-11-30T12:49:23+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://piano.alexitc.com",
+     "published": "2026-11-30T12:49:23+00:00"
+    }
+   ],
+   "score": 2.82
+  },
   {
    "id": "3032eb2f1af83c2c",
    "title": "Edge AI in wonderland",
@@ -41,7 +490,35 @@
      "published": "2026-11-30T09:28:41+00:00"
     }
    ],
-   "score": 8.719999999999999
+   "score": 15.64
+  },
+  {
+   "id": "56ed04547c658dca",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "summary": "Netomi\u2019s Agentic Digital Experience Studio uses OpenAI\u2019s frontier intelligence to shape a brand\u2019s digital world as each customer explores it.",
+   "published": "2026-11-30T08:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/netomi-2026",
+     "published": "2026-11-30T08:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "b3770831167bafdf",
+   "title": "TrenTorch: Learn machine learning by building it",
+   "summary": "",
+   "published": "2026-11-30T05:25:11+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://trentorch.com/",
+     "published": "2026-11-30T05:25:11+00:00"
+    }
+   ],
+   "score": 2.68
   },
   {
    "id": "7b8c48ae9e7fb67c",
@@ -1285,6 +1762,48 @@
    "score": 2.0
   },
   {
+   "id": "c13346ae71210303",
+   "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
+   "summary": "",
+   "published": "2026-11-30T04:12:57+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50695664",
+     "published": "2026-11-30T04:12:57+00:00"
+    }
+   ],
+   "score": 2.7
+  },
+  {
+   "id": "42e75c4eeacc3a39",
+   "title": "People must remain in control of the future",
+   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "published": "2026-11-30T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+     "published": "2026-11-30T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "e1c113cf7eac76ad",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "summary": "Founder Shawn Thornton\u2019s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "published": "2026-11-30T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+     "published": "2026-11-30T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
    "id": "12a3e9db5bea3392",
    "title": "Porting Old Llamasoft Games to iOS",
    "summary": "",
@@ -1296,7 +1815,7 @@
      "published": "2026-11-29T23:37:49+00:00"
     }
    ],
-   "score": 2.7800000000000002
+   "score": 2.94
   },
   {
    "id": "1af241637b31e81c",
@@ -1338,7 +1857,7 @@
      "published": "2026-11-29T19:54:02+00:00"
     }
    ],
-   "score": 11.98
+   "score": 14.82
   },
   {
    "id": "abb9f28457f67533",
@@ -1352,7 +1871,7 @@
      "published": "2026-11-29T17:12:02+00:00"
     }
    ],
-   "score": 6.78
+   "score": 7.08
   },
   {
    "id": "3168a8b0e795a1c5",
@@ -1366,7 +1885,21 @@
      "published": "2026-11-29T04:43:45+00:00"
     }
    ],
-   "score": 2.84
+   "score": 2.88
+  },
+  {
+   "id": "407b7ee416333d0f",
+   "title": "Show HN: WebBrain \u2013 Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+   "summary": "",
+   "published": "2026-11-29T02:52:45+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/webbrain-one/webbrain",
+     "published": "2026-11-29T02:52:45+00:00"
+    }
+   ],
+   "score": 2.64
   },
   {
    "id": "b48e4b0df7f3aa26",
@@ -1380,7 +1913,7 @@
      "published": "2026-11-28T20:19:37+00:00"
     }
    ],
-   "score": 14.02
+   "score": 14.32
   },
   {
    "id": "bd10cfb9fbf65128",
@@ -1394,7 +1927,7 @@
      "published": "2026-11-28T18:57:47+00:00"
     }
    ],
-   "score": 7.98
+   "score": 8.66
   },
   {
    "id": "73f44d865de34c8b",
@@ -1422,7 +1955,7 @@
      "published": "2026-11-28T11:57:04+00:00"
     }
    ],
-   "score": 8.440000000000001
+   "score": 8.46
   },
   {
    "id": "724823e096fd2a66",
@@ -1497,7 +2030,7 @@
      "published": "2026-11-27T17:56:28+00:00"
     }
    ],
-   "score": 5.52
+   "score": 5.58
   },
   {
    "id": "24644713102c0e39",
@@ -2084,7 +2617,7 @@
      "published": "2026-11-26T21:08:05+00:00"
     }
    ],
-   "score": 12.38
+   "score": 12.42
   },
   {
    "id": "253d81726cc99f64",
@@ -2112,7 +2645,7 @@
      "published": "2026-11-26T17:11:29+00:00"
     }
    ],
-   "score": 10.96
+   "score": 10.98
   },
   {
    "id": "4fdce5f029afb0e4",
@@ -2780,7 +3313,7 @@
      "published": "2026-11-25T22:15:34+00:00"
     }
    ],
-   "score": 6.76
+   "score": 6.78
   },
   {
    "id": "ceecf9e348f1c1f1",
@@ -2822,7 +3355,7 @@
      "published": "2026-11-25T19:33:10+00:00"
     }
    ],
-   "score": 2.7199999999999998
+   "score": 2.74
   },
   {
    "id": "37b5c9ba93266751",
@@ -2911,7 +3444,7 @@
      "published": "2026-11-25T15:08:44+00:00"
     }
    ],
-   "score": 12.34
+   "score": 12.36
   },
   {
    "id": "38abfa10d7c5c55e",
@@ -4183,7 +4716,7 @@
      "published": "2026-11-25T01:19:26+00:00"
     }
    ],
-   "score": 23.5
+   "score": 23.52
   },
   {
    "id": "d8d6777ecf090783",
@@ -4296,7 +4829,7 @@
      "published": "2026-11-24T19:51:01+00:00"
     }
    ],
-   "score": 2.8
+   "score": 2.82
   },
   {
    "id": "d2963dce727becb7",
@@ -7079,7 +7612,7 @@
      "published": "2026-11-22T17:06:27+00:00"
     }
    ],
-   "score": 16.46
+   "score": 16.48
   },
   {
    "id": "5487100b1f610d90",
@@ -7093,7 +7626,7 @@
      "published": "2026-11-22T16:44:48+00:00"
     }
    ],
-   "score": 11.36
+   "score": 11.38
   },
   {
    "id": "3482c58c624c53d1",
@@ -14076,20 +14609,6 @@
    "score": 4.0
   },
   {
-   "id": "1207b5c1c70bbc64",
-   "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-   "summary": "Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republicans have voiced support for various measures and bills that would tighten rules and have demanded that Huang and other Nvidia leaders testify before Congress.",
-   "published": "2026-11-15T19:15:43+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-     "published": "2026-11-15T19:15:43+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
    "id": "950ac38f23f2d5a7",
    "title": "Understanding Positional Embeddings in Modern LLMs",
    "summary": "",
@@ -15933,20 +16452,6 @@
     }
    ],
    "score": 2.0
-  },
-  {
-   "id": "57f397f10cadafee",
-   "title": "GPT-6 Astra covertly underperforms on safety research",
-   "summary": "",
-   "published": "2026-11-05T07:44:30+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-     "published": "2026-11-05T07:44:30+00:00"
-    }
-   ],
-   "score": 8.84
   },
   {
    "id": "f93567576105c713",
