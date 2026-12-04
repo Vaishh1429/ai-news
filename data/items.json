@@ -1,86 +1,5 @@
 [
  {
-  "id": "3a06f84c0f51a102",
-  "source": "OpenAI",
-  "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-  "url": "https://openai.com/index/openai-to-acquire-pierre",
-  "published": "2026-11-04T14:30:00+00:00",
-  "summary": "OpenAI will acquire Pierre Computer Company, expanding Codex\u2019s tools for building, understanding, and reviewing code.",
-  "score": 0
- },
- {
-  "id": "647d6f84febf4c2c",
-  "source": "Hacker News",
-  "title": "OpenAI to acquire Pierre Computer Company",
-  "url": "https://openai.com/index/openai-to-acquire-pierre/",
-  "published": "2026-11-04T15:21:21+00:00",
-  "summary": "",
-  "score": 266
- },
- {
-  "id": "cfea5628a6679535",
-  "source": "Hacker News",
-  "title": "Letting users trust their own MCP clients, without opening a phishing hole",
-  "url": "https://streamvessel.com/blog/mcp-trusted-redirect-uris",
-  "published": "2026-11-04T15:30:57+00:00",
-  "summary": "",
-  "score": 35
- },
- {
-  "id": "d94c9f77ddafc83a",
-  "source": "Hacker News",
-  "title": "Progress on provable inference for large language models",
-  "url": "https://www.anthropic.com/research/provable-inference",
-  "published": "2026-11-04T17:17:46+00:00",
-  "summary": "",
-  "score": 241
- },
- {
-  "id": "5afc49da7bd40515",
-  "source": "Hugging Face",
-  "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-  "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-  "published": "2026-11-04T17:50:10+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "aa6b4d81a71eab74",
-  "source": "Hacker News",
-  "title": "BYD doubles its Brazil market share to 9.7% a year after opening its local plant",
-  "url": "https://www.bloomberg.com/news/articles/2026-11-03/china-s-byd-doubles-market-share-in-brazil-with-new-plant-eyed",
-  "published": "2026-11-04T17:55:29+00:00",
-  "summary": "",
-  "score": 131
- },
- {
-  "id": "2550523e2a0eb13f",
-  "source": "MIT Tech Review AI",
-  "title": "Texas was the new epicenter of the AI data center buildout. That might be kaput.",
-  "url": "https://www.technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput/",
-  "published": "2026-11-04T18:50:55+00:00",
-  "summary": "Texas is the fastest-growing data center market in the US and ground zero for Big Tech\u2019s largest AI buildouts. But the blue wave that swept the Lone Star State may jeopardize that position.",
-  "score": 0
- },
- {
-  "id": "ae3081c177c426af",
-  "source": "Hacker News",
-  "title": "Nyquist Limit:The frequency of changes in tech is invalidating our understanding",
-  "url": "https://www.ryanprior.com/posts/nyquist-limit-frequency-of-changes-in-tech-invalidates-understanding/",
-  "published": "2026-11-04T20:07:01+00:00",
-  "summary": "",
-  "score": 83
- },
- {
-  "id": "f106f87baecce349",
-  "source": "Hacker News",
-  "title": "Show HN: Gauge \u2013 Open-Source CLI to recursively improve your docs",
-  "url": "https://github.com/gauge-sh/gauge-cli",
-  "published": "2026-11-04T20:31:30+00:00",
-  "summary": "",
-  "score": 43
- },
- {
   "id": "f730feda13ee92a3",
   "source": "Hacker News",
   "title": "A thousand fewer paths to root",
@@ -7281,6 +7200,15 @@
   "score": 196
  },
  {
+  "id": "3120537bb3c8bcd5",
+  "source": "Import AI",
+  "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+  "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+  "published": "2026-11-23T14:11:17+00:00",
+  "summary": "Could the scientific method be emergent?",
+  "score": 0
+ },
+ {
   "id": "de36b121eed67039",
   "source": "The Verge AI",
   "title": "Tech leaders are celebrating Jensen Huang\u2019s return",
@@ -11142,6 +11070,15 @@
   "score": 0
  },
  {
+  "id": "5cc76b6f6547d2f5",
+  "source": "Import AI",
+  "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+  "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+  "published": "2026-11-30T13:31:36+00:00",
+  "summary": "What else reaches back in time besides AI?",
+  "score": 0
+ },
+ {
   "id": "e357eaaae9c80a4c",
   "source": "Hacker News",
   "title": "We Must Pace the Frontier, Part 2",
@@ -11220,7 +11157,7 @@
   "url": "https://scottaaronson.blog/?p=10405",
   "published": "2026-11-30T15:41:36+00:00",
   "summary": "",
-  "score": 563
+  "score": 564
  },
  {
   "id": "74bd35bb1a96fcd8",
@@ -11229,7 +11166,7 @@
   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
   "published": "2026-11-30T15:52:05+00:00",
   "summary": "",
-  "score": 169
+  "score": 170
  },
  {
   "id": "4dbb5820bd85079e",
@@ -11274,7 +11211,7 @@
   "url": "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
   "published": "2026-11-30T17:50:58+00:00",
   "summary": "",
-  "score": 45
+  "score": 46
  },
  {
   "id": "d835ef33487caa5e",
@@ -12174,7 +12111,7 @@
   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
   "published": "2026-12-01T12:13:00+00:00",
   "summary": "",
-  "score": 243
+  "score": 245
  },
  {
   "id": "a599c67566d2e729",
@@ -12192,7 +12129,7 @@
   "url": "https://gomodel.enterpilot.io/",
   "published": "2026-12-01T14:24:52+00:00",
   "summary": "",
-  "score": 67
+  "score": 68
  },
  {
   "id": "a628224de142afe1",
@@ -12228,7 +12165,7 @@
   "url": "https://www.argmin.net/p/cryptopocalypse",
   "published": "2026-12-01T15:37:49+00:00",
   "summary": "",
-  "score": 778
+  "score": 780
  },
  {
   "id": "bf788f7212a3f890",
@@ -13101,7 +13038,7 @@
   "url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
   "published": "2026-12-02T08:49:30+00:00",
   "summary": "",
-  "score": 136
+  "score": 141
  },
  {
   "id": "75b36f5df335fcf4",
@@ -13146,7 +13083,7 @@
   "url": "https://pryzmera.com/",
   "published": "2026-12-02T15:27:15+00:00",
   "summary": "",
-  "score": 168
+  "score": 172
  },
  {
   "id": "622a06fa28d80911",
@@ -13218,7 +13155,7 @@
   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
   "published": "2026-12-02T20:28:54+00:00",
   "summary": "",
-  "score": 870
+  "score": 874
  },
  {
   "id": "276e5717eafe2f10",
@@ -13227,7 +13164,7 @@
   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
   "published": "2026-12-03T03:19:43+00:00",
   "summary": "",
-  "score": 64
+  "score": 65
  },
  {
   "id": "2c52a2c4fac581f2",
@@ -13236,7 +13173,7 @@
   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
   "published": "2026-12-03T03:58:00+00:00",
   "summary": "",
-  "score": 468
+  "score": 470
  },
  {
   "id": "b9133cacc510a072",
@@ -14010,7 +13947,7 @@
   "url": "https://github.com/hyscaler/HyScribe",
   "published": "2026-12-03T12:28:00+00:00",
   "summary": "",
-  "score": 92
+  "score": 94
  },
  {
   "id": "cf4c73d79350a6db",
@@ -14172,7 +14109,7 @@
   "url": "https://drawsolve.com/blog/building-with-ai",
   "published": "2026-12-04T00:55:48+00:00",
   "summary": "",
-  "score": 698
+  "score": 827
  },
  {
   "id": "0f95fa92ee4c8daa",
@@ -14181,7 +14118,7 @@
   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
   "published": "2026-12-04T04:14:12+00:00",
   "summary": "",
-  "score": 305
+  "score": 350
  },
  {
   "id": "a3527ea46893a011",
@@ -14910,7 +14847,7 @@
   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
   "published": "2026-12-04T09:15:31+00:00",
   "summary": "",
-  "score": 210
+  "score": 333
  },
  {
   "id": "d344f882119e59bc",
@@ -14922,12 +14859,84 @@
   "score": 0
  },
  {
+  "id": "4f5bd0c1e5526ea4",
+  "source": "Hacker News",
+  "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+  "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+  "published": "2026-12-04T13:52:04+00:00",
+  "summary": "",
+  "score": 233
+ },
+ {
   "id": "3acae8b22898041e",
   "source": "The Verge AI",
   "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
   "published": "2026-12-04T13:57:34+00:00",
-  "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted.",
+  "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted.",
   "score": 0
+ },
+ {
+  "id": "294380d1fa5d8b93",
+  "source": "Hugging Face",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "published": "2026-12-04T15:30:06+00:00",
+  "summary": "",
+  "score": 0
+ },
+ {
+  "id": "9d20888656615720",
+  "source": "OpenAI",
+  "title": "Expanding AI access for California\u2019s public servants",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "published": "2026-12-04T16:00:00+00:00",
+  "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+  "score": 0
+ },
+ {
+  "id": "977b13d55e777f24",
+  "source": "Hacker News",
+  "title": "Claude still falls for old jailbreak exploits",
+  "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "published": "2026-12-04T18:03:19+00:00",
+  "summary": "",
+  "score": 218
+ },
+ {
+  "id": "4e02ed2490cfa889",
+  "source": "The Verge AI",
+  "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
+  "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+  "published": "2026-12-04T18:45:03+00:00",
+  "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "ed911eca189b0955",
+  "source": "Hacker News",
+  "title": "Measuring model capabilities for pacing the frontier",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "published": "2026-12-04T19:32:35+00:00",
+  "summary": "",
+  "score": 76
+ },
+ {
+  "id": "1a7d0172129d17eb",
+  "source": "Hacker News",
+  "title": "C64 3D first person game written in assembly by an LLM",
+  "url": "https://github.com/needlestack/lest-c64",
+  "published": "2026-12-04T19:33:25+00:00",
+  "summary": "",
+  "score": 70
+ },
+ {
+  "id": "f893e76357e926d2",
+  "source": "Hacker News",
+  "title": "OpenAI Discloses P=BQP to Intelligence Community",
+  "url": "https://twitter.com/MartinShkreli/status/2128941103760220336",
+  "published": "2026-12-04T20:04:12+00:00",
+  "summary": "",
+  "score": 32
  }
 ]

@@ -1,10 +1,123 @@
 {
- "generated": "2026-12-04T14:09:32.951442+00:00",
+ "generated": "2026-12-04T22:15:31.931282+00:00",
  "stories": [
+  {
+   "id": "f893e76357e926d2",
+   "title": "OpenAI Discloses P=BQP to Intelligence Community",
+   "summary": "",
+   "published": "2026-12-04T20:04:12+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/MartinShkreli/status/2128941103760220336",
+     "published": "2026-12-04T20:04:12+00:00"
+    }
+   ],
+   "score": 2.64
+  },
+  {
+   "id": "1a7d0172129d17eb",
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "summary": "",
+   "published": "2026-12-04T19:33:25+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/needlestack/lest-c64",
+     "published": "2026-12-04T19:33:25+00:00"
+    }
+   ],
+   "score": 3.4
+  },
+  {
+   "id": "ed911eca189b0955",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "summary": "",
+   "published": "2026-12-04T19:32:35+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "published": "2026-12-04T19:32:35+00:00"
+    }
+   ],
+   "score": 3.52
+  },
+  {
+   "id": "1cb78417896f91c9",
+   "title": "White House brags that Trump was \u2018totally involved\u2019 in getting Jensen reinstated",
+   "summary": "It sure looked like President Donald Trump played a role in Jensen Huang's reinstatement as Nvidia CEO - and now the White House is making sure everyone knows he was. \"President Trump was totally involved and this is a great decision by the NVIDIA board,\" White House communications director Steven Cheung said in a statement, [\u2026]",
+   "published": "2026-12-04T18:45:03+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated",
+     "published": "2026-11-23T16:30:11+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
+     "published": "2026-11-23T22:25:12+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+     "published": "2026-11-24T20:02:03+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+     "published": "2026-12-04T18:45:03+00:00"
+    }
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "977b13d55e777f24",
+   "title": "Claude still falls for old jailbreak exploits",
+   "summary": "",
+   "published": "2026-12-04T18:03:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+     "published": "2026-12-04T18:03:19+00:00"
+    }
+   ],
+   "score": 6.36
+  },
+  {
+   "id": "9d20888656615720",
+   "title": "Expanding AI access for California\u2019s public servants",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "published": "2026-12-04T16:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/expanding-ai-access-california-government",
+     "published": "2026-12-04T16:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "294380d1fa5d8b93",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "summary": "",
+   "published": "2026-12-04T15:30:06+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+     "published": "2026-12-04T15:30:06+00:00"
+    }
+   ],
+   "score": 2.0
+  },
   {
    "id": "3acae8b22898041e",
    "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
-   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted.",
+   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted.",
    "published": "2026-12-04T13:57:34+00:00",
    "sources": [
     {
@@ -14,6 +127,20 @@
     }
    ],
    "score": 2.0
+  },
+  {
+   "id": "4f5bd0c1e5526ea4",
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "summary": "",
+   "published": "2026-12-04T13:52:04+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+     "published": "2026-12-04T13:52:04+00:00"
+    }
+   ],
+   "score": 6.66
   },
   {
    "id": "d344f882119e59bc",
@@ -41,26 +168,7 @@
      "published": "2026-12-04T09:15:31+00:00"
     }
    ],
-   "score": 6.2
-  },
-  {
-   "id": "d94c9f77ddafc83a",
-   "title": "Progress on provable inference for large language models",
-   "summary": "arXiv:2612.05100v1 Announce Type: new Abstract: Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing approaches primarily optimize this allocation for the current interaction, leaving the value of a large-model intervention largely transient.",
-   "published": "2026-12-04T05:00:00+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.anthropic.com/research/provable-inference",
-     "published": "2026-11-04T17:17:46+00:00"
-    },
-    {
-     "name": "arXiv cs.CL",
-     "url": "https://arxiv.org/abs/2612.05100",
-     "published": "2026-12-04T05:00:00+00:00"
-    }
-   ],
-   "score": 8.82
+   "score": 8.66
   },
   {
    "id": "6883673636a96be8",
@@ -186,6 +294,25 @@
     }
    ],
    "score": 6.0
+  },
+  {
+   "id": "e57edce7c67c311b",
+   "title": "TempQuant: Learning Adaptive Temperatures for Quantized Language Models",
+   "summary": "arXiv:2611.22128v1 Announce Type: new Abstract: Large language models are increasingly deployed at low precision, yet quantization can degrade their performance. We study how quantization interacts with decoding settings such as the sampling temperature and top-p by examining how it distorts the model's next-token probabilities.",
+   "published": "2026-12-04T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2611.22128",
+     "published": "2026-11-18T05:00:00+00:00"
+    },
+    {
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.05100",
+     "published": "2026-12-04T05:00:00+00:00"
+    }
+   ],
+   "score": 4.0
   },
   {
    "id": "520ef181f825c914",
@@ -1292,7 +1419,7 @@
      "published": "2026-12-04T04:14:12+00:00"
     }
    ],
-   "score": 8.1
+   "score": 9.0
   },
   {
    "id": "6adc200fb4c45f2a",
@@ -1306,7 +1433,7 @@
      "published": "2026-12-04T00:55:48+00:00"
     }
    ],
-   "score": 15.96
+   "score": 18.54
   },
   {
    "id": "dbb2285f26a4166a",
@@ -1568,7 +1695,7 @@
      "published": "2026-12-03T12:28:00+00:00"
     }
    ],
-   "score": 3.84
+   "score": 3.88
   },
   {
    "id": "ec02305e0a9f653f",
@@ -2820,7 +2947,7 @@
      "published": "2026-12-03T03:58:00+00:00"
     }
    ],
-   "score": 14.64
+   "score": 14.7
   },
   {
    "id": "de23576704ff34f8",
@@ -2834,7 +2961,7 @@
      "published": "2026-12-02T20:28:54+00:00"
     }
    ],
-   "score": 19.4
+   "score": 19.48
   },
   {
    "id": "f2921a4160401be4",
@@ -2946,7 +3073,7 @@
      "published": "2026-12-02T15:27:15+00:00"
     }
    ],
-   "score": 5.359999999999999
+   "score": 5.4399999999999995
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -3016,7 +3143,7 @@
      "published": "2026-12-02T08:49:30+00:00"
     }
    ],
-   "score": 4.720000000000001
+   "score": 4.82
   },
   {
    "id": "97eeb16efc6f3bb5",
@@ -4491,7 +4618,7 @@
      "published": "2026-12-01T15:37:49+00:00"
     }
    ],
-   "score": 17.560000000000002
+   "score": 17.6
   },
   {
    "id": "7407e5910cc4fc2d",
@@ -4547,7 +4674,7 @@
      "published": "2026-12-01T14:24:52+00:00"
     }
    ],
-   "score": 3.34
+   "score": 3.3600000000000003
   },
   {
    "id": "a599c67566d2e729",
@@ -4575,7 +4702,7 @@
      "published": "2026-12-01T12:13:00+00:00"
     }
    ],
-   "score": 6.86
+   "score": 6.9
   },
   {
    "id": "22d7270e7a589d95",
@@ -5855,7 +5982,7 @@
      "published": "2026-11-30T22:27:19+00:00"
     }
    ],
-   "score": 10.18
+   "score": 10.2
   },
   {
    "id": "e093bb0035b60f22",
@@ -6051,7 +6178,7 @@
      "published": "2026-11-30T15:52:05+00:00"
     }
    ],
-   "score": 5.38
+   "score": 5.4
   },
   {
    "id": "a034944dd9a6b9c7",
@@ -6070,7 +6197,7 @@
      "published": "2026-11-30T15:41:36+00:00"
     }
    ],
-   "score": 26.0
+   "score": 26.02
   },
   {
    "id": "82110fbe1c34aaa1",
@@ -6160,6 +6287,20 @@
     }
    ],
    "score": 13.06
+  },
+  {
+   "id": "5cc76b6f6547d2f5",
+   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "summary": "What else reaches back in time besides AI?",
+   "published": "2026-11-30T13:31:36+00:00",
+   "sources": [
+    {
+     "name": "Import AI",
+     "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+     "published": "2026-11-30T13:31:36+00:00"
+    }
+   ],
+   "score": 2.0
   },
   {
    "id": "b497ed89e6c3d6e9",
@@ -10246,30 +10387,6 @@
    "score": 4.24
   },
   {
-   "id": "1cb78417896f91c9",
-   "title": "White House brags that Trump was \u2018totally involved\u2019 in getting Jensen reinstated",
-   "summary": "It sure looked like President Donald Trump played a role in Jensen Huang's reinstatement as Nvidia CEO - and now the White House is making sure everyone knows he was. \"President Trump was totally involved and this is a great decision by the NVIDIA board,\" White House communications director Steven Cheung said in a statement, [\u2026]",
-   "published": "2026-11-24T20:02:03+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated",
-     "published": "2026-11-23T16:30:11+00:00"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-     "published": "2026-11-23T22:25:12+00:00"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-     "published": "2026-11-24T20:02:03+00:00"
-    }
-   ],
-   "score": 6.0
-  },
-  {
    "id": "077b9a7b9f33a990",
    "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?",
    "summary": "",
@@ -11747,6 +11864,20 @@
      "name": "The Verge AI",
      "url": "https://www.theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay",
      "published": "2026-11-23T16:14:04+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "3120537bb3c8bcd5",
+   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+   "summary": "Could the scientific method be emergent?",
+   "published": "2026-11-23T14:11:17+00:00",
+   "sources": [
+    {
+     "name": "Import AI",
+     "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+     "published": "2026-11-23T14:11:17+00:00"
     }
    ],
    "score": 2.0
@@ -16430,20 +16561,6 @@
     {
      "name": "arXiv cs.LG",
      "url": "https://arxiv.org/abs/2611.22109",
-     "published": "2026-11-18T05:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "e57edce7c67c311b",
-   "title": "TempQuant: Learning Adaptive Temperatures for Quantized Language Models",
-   "summary": "arXiv:2611.22128v1 Announce Type: new Abstract: Large language models are increasingly deployed at low precision, yet quantization can degrade their performance. We study how quantization interacts with decoding settings such as the sampling temperature and top-p by examining how it distorts the model's next-token probabilities.",
-   "published": "2026-11-18T05:00:00+00:00",
-   "sources": [
-    {
-     "name": "arXiv cs.LG",
-     "url": "https://arxiv.org/abs/2611.22128",
      "published": "2026-11-18T05:00:00+00:00"
     }
    ],
@@ -21557,109 +21674,6 @@
     }
    ],
    "score": 11.82
-  },
-  {
-   "id": "f106f87baecce349",
-   "title": "Show HN: Gauge \u2013 Open-Source CLI to recursively improve your docs",
-   "summary": "",
-   "published": "2026-11-04T20:31:30+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/gauge-sh/gauge-cli",
-     "published": "2026-11-04T20:31:30+00:00"
-    }
-   ],
-   "score": 2.86
-  },
-  {
-   "id": "ae3081c177c426af",
-   "title": "Nyquist Limit:The frequency of changes in tech is invalidating our understanding",
-   "summary": "",
-   "published": "2026-11-04T20:07:01+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.ryanprior.com/posts/nyquist-limit-frequency-of-changes-in-tech-invalidates-understanding/",
-     "published": "2026-11-04T20:07:01+00:00"
-    }
-   ],
-   "score": 3.66
-  },
-  {
-   "id": "2550523e2a0eb13f",
-   "title": "Texas was the new epicenter of the AI data center buildout. That might be kaput.",
-   "summary": "Texas is the fastest-growing data center market in the US and ground zero for Big Tech\u2019s largest AI buildouts. But the blue wave that swept the Lone Star State may jeopardize that position.",
-   "published": "2026-11-04T18:50:55+00:00",
-   "sources": [
-    {
-     "name": "MIT Tech Review AI",
-     "url": "https://www.technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput/",
-     "published": "2026-11-04T18:50:55+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "aa6b4d81a71eab74",
-   "title": "BYD doubles its Brazil market share to 9.7% a year after opening its local plant",
-   "summary": "",
-   "published": "2026-11-04T17:55:29+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-03/china-s-byd-doubles-market-share-in-brazil-with-new-plant-eyed",
-     "published": "2026-11-04T17:55:29+00:00"
-    }
-   ],
-   "score": 4.62
-  },
-  {
-   "id": "5afc49da7bd40515",
-   "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-   "summary": "",
-   "published": "2026-11-04T17:50:10+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-     "published": "2026-11-04T17:50:10+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "cfea5628a6679535",
-   "title": "Letting users trust their own MCP clients, without opening a phishing hole",
-   "summary": "",
-   "published": "2026-11-04T15:30:57+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://streamvessel.com/blog/mcp-trusted-redirect-uris",
-     "published": "2026-11-04T15:30:57+00:00"
-    }
-   ],
-   "score": 2.7
-  },
-  {
-   "id": "3a06f84c0f51a102",
-   "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-   "summary": "OpenAI will acquire Pierre Computer Company, expanding Codex\u2019s tools for building, understanding, and reviewing code.",
-   "published": "2026-11-04T15:21:21+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/openai-to-acquire-pierre",
-     "published": "2026-11-04T14:30:00+00:00"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://openai.com/index/openai-to-acquire-pierre/",
-     "published": "2026-11-04T15:21:21+00:00"
-    }
-   ],
-   "score": 9.32
   }
  ]
 }
