@@ -1,50 +1,5 @@
 [
  {
-  "id": "57f397f10cadafee",
-  "source": "Hacker News",
-  "title": "GPT-6 Astra covertly underperforms on safety research",
-  "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-  "published": "2026-11-05T07:44:30+00:00",
-  "summary": "",
-  "score": 342
- },
- {
-  "id": "300d91101f21ec1d",
-  "source": "OpenAI",
-  "title": "Merge builds product and business tools with OpenAI technology",
-  "url": "https://openai.com/index/merge-builds-with-openai",
-  "published": "2026-11-05T08:00:00+00:00",
-  "summary": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates.",
-  "score": 0
- },
- {
-  "id": "53c56afbaf05f856",
-  "source": "OpenAI",
-  "title": "GPT\u20116 Cyber: Advancing the frontier of aligned cybersecurity agents",
-  "url": "https://openai.com/index/introducing-gpt-6-cyber",
-  "published": "2026-11-05T09:00:00+00:00",
-  "summary": "Introducing GPT\u20116 Cyber, OpenAI\u2019s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.",
-  "score": 0
- },
- {
-  "id": "865631e63669fe2c",
-  "source": "Hacker News",
-  "title": "Show HN: Spindle \u2013 a full-featured, type-safe web framework for OCaml 5",
-  "url": "https://github.com/hyphatech/spindle",
-  "published": "2026-11-05T10:45:28+00:00",
-  "summary": "",
-  "score": 64
- },
- {
-  "id": "3ed9b5e21f3dfc05",
-  "source": "Hacker News",
-  "title": "Show HN: Waymark \u2013 A workflow engine that compiles jobs instead of replaying",
-  "url": "https://github.com/piercefreeman/waymark",
-  "published": "2026-11-05T14:06:31+00:00",
-  "summary": "",
-  "score": 88
- },
- {
   "id": "b58fee4edbbb5f7a",
   "source": "OpenAI",
   "title": "Australian universities are creating AI-native graduates",
@@ -12057,7 +12012,7 @@
   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
   "published": "2026-12-01T12:13:00+00:00",
   "summary": "",
-  "score": 245
+  "score": 248
  },
  {
   "id": "a599c67566d2e729",
@@ -12984,7 +12939,7 @@
   "url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
   "published": "2026-12-02T08:49:30+00:00",
   "summary": "",
-  "score": 141
+  "score": 142
  },
  {
   "id": "75b36f5df335fcf4",
@@ -13029,7 +12984,7 @@
   "url": "https://pryzmera.com/",
   "published": "2026-12-02T15:27:15+00:00",
   "summary": "",
-  "score": 174
+  "score": 176
  },
  {
   "id": "622a06fa28d80911",
@@ -13101,7 +13056,7 @@
   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
   "published": "2026-12-02T20:28:54+00:00",
   "summary": "",
-  "score": 877
+  "score": 878
  },
  {
   "id": "276e5717eafe2f10",
@@ -13119,7 +13074,7 @@
   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
   "published": "2026-12-03T03:58:00+00:00",
   "summary": "",
-  "score": 470
+  "score": 473
  },
  {
   "id": "b9133cacc510a072",
@@ -14064,7 +14019,7 @@
   "url": "https://drawsolve.com/blog/building-with-ai",
   "published": "2026-12-04T00:55:48+00:00",
   "summary": "",
-  "score": 844
+  "score": 855
  },
  {
   "id": "0f95fa92ee4c8daa",
@@ -14073,7 +14028,7 @@
   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
   "published": "2026-12-04T04:14:12+00:00",
   "summary": "",
-  "score": 362
+  "score": 364
  },
  {
   "id": "a3527ea46893a011",
@@ -14802,7 +14757,7 @@
   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
   "published": "2026-12-04T09:15:31+00:00",
   "summary": "",
-  "score": 356
+  "score": 361
  },
  {
   "id": "d344f882119e59bc",
@@ -14820,7 +14775,7 @@
   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
   "published": "2026-12-04T13:52:04+00:00",
   "summary": "",
-  "score": 256
+  "score": 264
  },
  {
   "id": "3acae8b22898041e",
@@ -14856,7 +14811,7 @@
   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
   "published": "2026-12-04T18:03:19+00:00",
   "summary": "",
-  "score": 334
+  "score": 384
  },
  {
   "id": "4e02ed2490cfa889",
@@ -14874,7 +14829,7 @@
   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
   "published": "2026-12-04T19:32:35+00:00",
   "summary": "",
-  "score": 160
+  "score": 174
  },
  {
   "id": "1a7d0172129d17eb",
@@ -14883,7 +14838,7 @@
   "url": "https://github.com/needlestack/lest-c64",
   "published": "2026-12-04T19:33:25+00:00",
   "summary": "",
-  "score": 114
+  "score": 124
  },
  {
   "id": "f893e76357e926d2",
@@ -14901,7 +14856,7 @@
   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
   "published": "2026-12-04T22:01:24+00:00",
   "summary": "",
-  "score": 127
+  "score": 223
  },
  {
   "id": "7d5f5749e8da202c",
@@ -14910,7 +14865,7 @@
   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
   "published": "2026-12-04T22:28:51+00:00",
   "summary": "",
-  "score": 189
+  "score": 318
  },
  {
   "id": "f85323e6db35d933",
@@ -14919,7 +14874,7 @@
   "url": "https://echo.ls/dots-cwc/",
   "published": "2026-12-05T00:32:42+00:00",
   "summary": "",
-  "score": 369
+  "score": 714
  },
  {
   "id": "4087016f96fa3812",
@@ -14937,7 +14892,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
   "published": "2026-12-05T01:56:13+00:00",
   "summary": "",
-  "score": 130
+  "score": 229
  },
  {
   "id": "232aefebc891f2a9",
@@ -14946,6 +14901,6 @@
   "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
   "published": "2026-12-05T03:53:54+00:00",
   "summary": "",
-  "score": 32
+  "score": 57
  }
 ]

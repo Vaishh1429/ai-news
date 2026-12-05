@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T05:19:29.147489+00:00",
+ "generated": "2026-12-05T14:56:21.055205+00:00",
  "stories": [
   {
    "id": "232aefebc891f2a9",
@@ -13,7 +13,7 @@
      "published": "2026-12-05T03:53:54+00:00"
     }
    ],
-   "score": 2.64
+   "score": 3.1399999999999997
   },
   {
    "id": "4087016f96fa3812",
@@ -32,7 +32,7 @@
      "published": "2026-12-05T01:56:13+00:00"
     }
    ],
-   "score": 8.54
+   "score": 10.52
   },
   {
    "id": "f85323e6db35d933",
@@ -46,7 +46,7 @@
      "published": "2026-12-05T00:32:42+00:00"
     }
    ],
-   "score": 9.379999999999999
+   "score": 16.28
   },
   {
    "id": "7d5f5749e8da202c",
@@ -60,7 +60,7 @@
      "published": "2026-12-04T22:28:51+00:00"
     }
    ],
-   "score": 5.779999999999999
+   "score": 8.36
   },
   {
    "id": "a936d5da864b1141",
@@ -74,7 +74,7 @@
      "published": "2026-12-04T22:01:24+00:00"
     }
    ],
-   "score": 4.54
+   "score": 6.46
   },
   {
    "id": "f893e76357e926d2",
@@ -102,7 +102,7 @@
      "published": "2026-12-04T19:33:25+00:00"
     }
    ],
-   "score": 4.279999999999999
+   "score": 4.48
   },
   {
    "id": "ed911eca189b0955",
@@ -116,7 +116,7 @@
      "published": "2026-12-04T19:32:35+00:00"
     }
    ],
-   "score": 5.2
+   "score": 5.48
   },
   {
    "id": "1cb78417896f91c9",
@@ -159,7 +159,7 @@
      "published": "2026-12-04T18:03:19+00:00"
     }
    ],
-   "score": 8.68
+   "score": 9.68
   },
   {
    "id": "9d20888656615720",
@@ -215,7 +215,7 @@
      "published": "2026-12-04T13:52:04+00:00"
     }
    ],
-   "score": 7.12
+   "score": 7.28
   },
   {
    "id": "d344f882119e59bc",
@@ -243,7 +243,7 @@
      "published": "2026-12-04T09:15:31+00:00"
     }
    ],
-   "score": 9.120000000000001
+   "score": 9.219999999999999
   },
   {
    "id": "6883673636a96be8",
@@ -1494,7 +1494,7 @@
      "published": "2026-12-04T04:14:12+00:00"
     }
    ],
-   "score": 9.24
+   "score": 9.280000000000001
   },
   {
    "id": "6adc200fb4c45f2a",
@@ -1508,7 +1508,7 @@
      "published": "2026-12-04T00:55:48+00:00"
     }
    ],
-   "score": 18.88
+   "score": 19.1
   },
   {
    "id": "dbb2285f26a4166a",
@@ -3036,7 +3036,7 @@
      "published": "2026-12-03T03:58:00+00:00"
     }
    ],
-   "score": 14.7
+   "score": 14.76
   },
   {
    "id": "de23576704ff34f8",
@@ -3050,7 +3050,7 @@
      "published": "2026-12-02T20:28:54+00:00"
     }
    ],
-   "score": 19.54
+   "score": 19.56
   },
   {
    "id": "f2921a4160401be4",
@@ -3162,7 +3162,7 @@
      "published": "2026-12-02T15:27:15+00:00"
     }
    ],
-   "score": 5.48
+   "score": 5.52
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -3232,7 +3232,7 @@
      "published": "2026-12-02T08:49:30+00:00"
     }
    ],
-   "score": 4.82
+   "score": 4.84
   },
   {
    "id": "97eeb16efc6f3bb5",
@@ -4791,7 +4791,7 @@
      "published": "2026-12-01T12:13:00+00:00"
     }
    ],
-   "score": 6.9
+   "score": 6.96
   },
   {
    "id": "22d7270e7a589d95",
@@ -6008,23 +6008,18 @@
    "score": 2.0
   },
   {
-   "id": "57f397f10cadafee",
-   "title": "GPT-6 Astra covertly underperforms on safety research",
+   "id": "dba735d44ef05821",
+   "title": "GPT-6 Astra sabotages AI safety efforts",
    "summary": "",
    "published": "2026-12-01T00:22:15+00:00",
    "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-     "published": "2026-11-05T07:44:30+00:00"
-    },
     {
      "name": "Hacker News",
      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
      "published": "2026-12-01T00:22:15+00:00"
     }
    ],
-   "score": 12.62
+   "score": 3.7800000000000002
   },
   {
    "id": "008e79103fab3d63",
@@ -21587,23 +21582,18 @@
    "score": 4.46
   },
   {
-   "id": "53c56afbaf05f856",
+   "id": "85c5e64f7f0e4efa",
    "title": "GPT\u20116 Cyber: Advancing the frontier of aligned cybersecurity agents",
-   "summary": "Introducing GPT\u20116 Cyber, OpenAI\u2019s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.",
+   "summary": "",
    "published": "2026-11-05T17:07:57+00:00",
    "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/introducing-gpt-6-cyber",
-     "published": "2026-11-05T09:00:00+00:00"
-    },
     {
      "name": "Hacker News",
      "url": "https://openai.com/index/introducing-gpt-6-cyber/",
      "published": "2026-11-05T17:07:57+00:00"
     }
    ],
-   "score": 5.22
+   "score": 3.2199999999999998
   },
   {
    "id": "63c3d56bc72bc9e8",
@@ -21634,48 +21624,6 @@
      "name": "OpenAI",
      "url": "https://openai.com/index/australian-universities-ai-native-graduates",
      "published": "2026-11-05T17:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "3ed9b5e21f3dfc05",
-   "title": "Show HN: Waymark \u2013 A workflow engine that compiles jobs instead of replaying",
-   "summary": "",
-   "published": "2026-11-05T14:06:31+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/piercefreeman/waymark",
-     "published": "2026-11-05T14:06:31+00:00"
-    }
-   ],
-   "score": 3.76
-  },
-  {
-   "id": "865631e63669fe2c",
-   "title": "Show HN: Spindle \u2013 a full-featured, type-safe web framework for OCaml 5",
-   "summary": "",
-   "published": "2026-11-05T10:45:28+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/hyphatech/spindle",
-     "published": "2026-11-05T10:45:28+00:00"
-    }
-   ],
-   "score": 3.2800000000000002
-  },
-  {
-   "id": "300d91101f21ec1d",
-   "title": "Merge builds product and business tools with OpenAI technology",
-   "summary": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates.",
-   "published": "2026-11-05T08:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/merge-builds-with-openai",
-     "published": "2026-11-05T08:00:00+00:00"
     }
    ],
    "score": 2.0
