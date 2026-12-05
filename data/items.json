@@ -1,59 +1,5 @@
 [
  {
-  "id": "f730feda13ee92a3",
-  "source": "Hacker News",
-  "title": "A thousand fewer paths to root",
-  "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
-  "published": "2026-11-04T23:33:14+00:00",
-  "summary": "",
-  "score": 491
- },
- {
-  "id": "9320bcda5f3af821",
-  "source": "Hacker News",
-  "title": "Images 2.6",
-  "url": "https://openai.com/index/introducing-images-2-6/",
-  "published": "2026-11-04T23:35:44+00:00",
-  "summary": "",
-  "score": 384
- },
- {
-  "id": "c0d7b0808284d182",
-  "source": "OpenAI",
-  "title": "Franklin Templeton uses OpenAI to support investment research",
-  "url": "https://openai.com/index/franklin-templeton",
-  "published": "2026-11-05T00:00:00+00:00",
-  "summary": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks.",
-  "score": 0
- },
- {
-  "id": "89209ab642b10e25",
-  "source": "Hugging Face",
-  "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-  "url": "https://huggingface.co/blog/phonon-tts",
-  "published": "2026-11-05T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "1f9981de57006417",
-  "source": "OpenAI",
-  "title": "Flipsnack grows product signups with conversion optimization",
-  "url": "https://openai.com/ads/customers/flipsnack",
-  "published": "2026-11-05T00:45:15+00:00",
-  "summary": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup.",
-  "score": 0
- },
- {
-  "id": "f93567576105c713",
-  "source": "OpenAI",
-  "title": "Setting a new standard for responsible AI infrastructure",
-  "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-  "published": "2026-11-05T02:00:00+00:00",
-  "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development.",
-  "score": 0
- },
- {
   "id": "57f397f10cadafee",
   "source": "Hacker News",
   "title": "GPT-6 Astra covertly underperforms on safety research",
@@ -6387,7 +6333,7 @@
   "url": "https://openai.com/index/perplexity-and-intelligence/",
   "published": "2026-11-22T17:06:27+00:00",
   "summary": "",
-  "score": 725
+  "score": 726
  },
  {
   "id": "265c68ec3a4cc76b",
@@ -7350,7 +7296,7 @@
   "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
   "published": "2026-11-23T22:09:10+00:00",
   "summary": "",
-  "score": 369
+  "score": 370
  },
  {
   "id": "8ab70d6f89cfc96b",
@@ -12165,7 +12111,7 @@
   "url": "https://www.argmin.net/p/cryptopocalypse",
   "published": "2026-12-01T15:37:49+00:00",
   "summary": "",
-  "score": 780
+  "score": 781
  },
  {
   "id": "bf788f7212a3f890",
@@ -13083,7 +13029,7 @@
   "url": "https://pryzmera.com/",
   "published": "2026-12-02T15:27:15+00:00",
   "summary": "",
-  "score": 172
+  "score": 174
  },
  {
   "id": "622a06fa28d80911",
@@ -13155,7 +13101,7 @@
   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
   "published": "2026-12-02T20:28:54+00:00",
   "summary": "",
-  "score": 874
+  "score": 877
  },
  {
   "id": "276e5717eafe2f10",
@@ -14103,13 +14049,22 @@
   "score": 0
  },
  {
+  "id": "6c7d117aaa8ba0fc",
+  "source": "OpenAI",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "published": "2026-12-04T00:00:00+00:00",
+  "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+  "score": 0
+ },
+ {
   "id": "6adc200fb4c45f2a",
   "source": "Hacker News",
   "title": "I quit big tech to build with AI",
   "url": "https://drawsolve.com/blog/building-with-ai",
   "published": "2026-12-04T00:55:48+00:00",
   "summary": "",
-  "score": 827
+  "score": 844
  },
  {
   "id": "0f95fa92ee4c8daa",
@@ -14118,7 +14073,7 @@
   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
   "published": "2026-12-04T04:14:12+00:00",
   "summary": "",
-  "score": 350
+  "score": 362
  },
  {
   "id": "a3527ea46893a011",
@@ -14847,7 +14802,7 @@
   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
   "published": "2026-12-04T09:15:31+00:00",
   "summary": "",
-  "score": 333
+  "score": 356
  },
  {
   "id": "d344f882119e59bc",
@@ -14865,7 +14820,7 @@
   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
   "published": "2026-12-04T13:52:04+00:00",
   "summary": "",
-  "score": 233
+  "score": 256
  },
  {
   "id": "3acae8b22898041e",
@@ -14901,7 +14856,7 @@
   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
   "published": "2026-12-04T18:03:19+00:00",
   "summary": "",
-  "score": 218
+  "score": 334
  },
  {
   "id": "4e02ed2490cfa889",
@@ -14919,7 +14874,7 @@
   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
   "published": "2026-12-04T19:32:35+00:00",
   "summary": "",
-  "score": 76
+  "score": 160
  },
  {
   "id": "1a7d0172129d17eb",
@@ -14928,7 +14883,7 @@
   "url": "https://github.com/needlestack/lest-c64",
   "published": "2026-12-04T19:33:25+00:00",
   "summary": "",
-  "score": 70
+  "score": 114
  },
  {
   "id": "f893e76357e926d2",
@@ -14936,6 +14891,60 @@
   "title": "OpenAI Discloses P=BQP to Intelligence Community",
   "url": "https://twitter.com/MartinShkreli/status/2128941103760220336",
   "published": "2026-12-04T20:04:12+00:00",
+  "summary": "",
+  "score": 33
+ },
+ {
+  "id": "a936d5da864b1141",
+  "source": "Hacker News",
+  "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+  "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+  "published": "2026-12-04T22:01:24+00:00",
+  "summary": "",
+  "score": 127
+ },
+ {
+  "id": "7d5f5749e8da202c",
+  "source": "Hacker News",
+  "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
+  "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+  "published": "2026-12-04T22:28:51+00:00",
+  "summary": "",
+  "score": 189
+ },
+ {
+  "id": "f85323e6db35d933",
+  "source": "Hacker News",
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "url": "https://echo.ls/dots-cwc/",
+  "published": "2026-12-05T00:32:42+00:00",
+  "summary": "",
+  "score": 369
+ },
+ {
+  "id": "4087016f96fa3812",
+  "source": "Hacker News",
+  "title": "OpenAI math papers: exotic four-spheres, smooth Poincar\u00e9 conjecture false",
+  "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+  "published": "2026-12-05T01:08:51+00:00",
+  "summary": "",
+  "score": 97
+ },
+ {
+  "id": "adf0b0fa9efb9bd3",
+  "source": "Hacker News",
+  "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+  "published": "2026-12-05T01:56:13+00:00",
+  "summary": "",
+  "score": 130
+ },
+ {
+  "id": "232aefebc891f2a9",
+  "source": "Hacker News",
+  "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+  "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+  "published": "2026-12-05T03:53:54+00:00",
   "summary": "",
   "score": 32
  }

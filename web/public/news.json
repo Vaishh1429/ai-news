@@ -1,6 +1,81 @@
 {
- "generated": "2026-12-04T22:15:31.931282+00:00",
+ "generated": "2026-12-05T05:19:29.147489+00:00",
  "stories": [
+  {
+   "id": "232aefebc891f2a9",
+   "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+   "summary": "",
+   "published": "2026-12-05T03:53:54+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+     "published": "2026-12-05T03:53:54+00:00"
+    }
+   ],
+   "score": 2.64
+  },
+  {
+   "id": "4087016f96fa3812",
+   "title": "OpenAI math papers: exotic four-spheres, smooth Poincar\u00e9 conjecture false",
+   "summary": "",
+   "published": "2026-12-05T01:56:13+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+     "published": "2026-12-05T01:08:51+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+     "published": "2026-12-05T01:56:13+00:00"
+    }
+   ],
+   "score": 8.54
+  },
+  {
+   "id": "f85323e6db35d933",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "summary": "",
+   "published": "2026-12-05T00:32:42+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://echo.ls/dots-cwc/",
+     "published": "2026-12-05T00:32:42+00:00"
+    }
+   ],
+   "score": 9.379999999999999
+  },
+  {
+   "id": "7d5f5749e8da202c",
+   "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
+   "summary": "",
+   "published": "2026-12-04T22:28:51+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+     "published": "2026-12-04T22:28:51+00:00"
+    }
+   ],
+   "score": 5.779999999999999
+  },
+  {
+   "id": "a936d5da864b1141",
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "summary": "",
+   "published": "2026-12-04T22:01:24+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+     "published": "2026-12-04T22:01:24+00:00"
+    }
+   ],
+   "score": 4.54
+  },
   {
    "id": "f893e76357e926d2",
    "title": "OpenAI Discloses P=BQP to Intelligence Community",
@@ -13,7 +88,7 @@
      "published": "2026-12-04T20:04:12+00:00"
     }
    ],
-   "score": 2.64
+   "score": 2.66
   },
   {
    "id": "1a7d0172129d17eb",
@@ -27,7 +102,7 @@
      "published": "2026-12-04T19:33:25+00:00"
     }
    ],
-   "score": 3.4
+   "score": 4.279999999999999
   },
   {
    "id": "ed911eca189b0955",
@@ -41,7 +116,7 @@
      "published": "2026-12-04T19:32:35+00:00"
     }
    ],
-   "score": 3.52
+   "score": 5.2
   },
   {
    "id": "1cb78417896f91c9",
@@ -84,7 +159,7 @@
      "published": "2026-12-04T18:03:19+00:00"
     }
    ],
-   "score": 6.36
+   "score": 8.68
   },
   {
    "id": "9d20888656615720",
@@ -140,7 +215,7 @@
      "published": "2026-12-04T13:52:04+00:00"
     }
    ],
-   "score": 6.66
+   "score": 7.12
   },
   {
    "id": "d344f882119e59bc",
@@ -168,7 +243,7 @@
      "published": "2026-12-04T09:15:31+00:00"
     }
    ],
-   "score": 8.66
+   "score": 9.120000000000001
   },
   {
    "id": "6883673636a96be8",
@@ -1419,7 +1494,7 @@
      "published": "2026-12-04T04:14:12+00:00"
     }
    ],
-   "score": 9.0
+   "score": 9.24
   },
   {
    "id": "6adc200fb4c45f2a",
@@ -1433,7 +1508,7 @@
      "published": "2026-12-04T00:55:48+00:00"
     }
    ],
-   "score": 18.54
+   "score": 18.88
   },
   {
    "id": "dbb2285f26a4166a",
@@ -1444,6 +1519,20 @@
     {
      "name": "Hugging Face",
      "url": "https://huggingface.co/blog/qwen4",
+     "published": "2026-12-04T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "6c7d117aaa8ba0fc",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "published": "2026-12-04T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
      "published": "2026-12-04T00:00:00+00:00"
     }
    ],
@@ -2961,7 +3050,7 @@
      "published": "2026-12-02T20:28:54+00:00"
     }
    ],
-   "score": 19.48
+   "score": 19.54
   },
   {
    "id": "f2921a4160401be4",
@@ -3073,7 +3162,7 @@
      "published": "2026-12-02T15:27:15+00:00"
     }
    ],
-   "score": 5.4399999999999995
+   "score": 5.48
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -4618,7 +4707,7 @@
      "published": "2026-12-01T15:37:49+00:00"
     }
    ],
-   "score": 17.6
+   "score": 17.619999999999997
   },
   {
    "id": "7407e5910cc4fc2d",
@@ -11698,7 +11787,7 @@
      "published": "2026-11-23T22:09:10+00:00"
     }
    ],
-   "score": 9.379999999999999
+   "score": 9.4
   },
   {
    "id": "d17e7b701323446e",
@@ -13038,7 +13127,7 @@
      "published": "2026-11-22T17:06:27+00:00"
     }
    ],
-   "score": 16.5
+   "score": 16.52
   },
   {
    "id": "5487100b1f610d90",
@@ -21590,90 +21679,6 @@
     }
    ],
    "score": 2.0
-  },
-  {
-   "id": "f93567576105c713",
-   "title": "Setting a new standard for responsible AI infrastructure",
-   "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development.",
-   "published": "2026-11-05T02:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-     "published": "2026-11-05T02:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "1f9981de57006417",
-   "title": "Flipsnack grows product signups with conversion optimization",
-   "summary": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup.",
-   "published": "2026-11-05T00:45:15+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/ads/customers/flipsnack",
-     "published": "2026-11-05T00:45:15+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "c0d7b0808284d182",
-   "title": "Franklin Templeton uses OpenAI to support investment research",
-   "summary": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks.",
-   "published": "2026-11-05T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/franklin-templeton",
-     "published": "2026-11-05T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "89209ab642b10e25",
-   "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-   "summary": "",
-   "published": "2026-11-05T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/phonon-tts",
-     "published": "2026-11-05T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "9320bcda5f3af821",
-   "title": "Images 2.6",
-   "summary": "",
-   "published": "2026-11-04T23:35:44+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://openai.com/index/introducing-images-2-6/",
-     "published": "2026-11-04T23:35:44+00:00"
-    }
-   ],
-   "score": 9.68
-  },
-  {
-   "id": "f730feda13ee92a3",
-   "title": "A thousand fewer paths to root",
-   "summary": "",
-   "published": "2026-11-04T23:33:14+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
-     "published": "2026-11-04T23:33:14+00:00"
-    }
-   ],
-   "score": 11.82
   }
  ]
 }
