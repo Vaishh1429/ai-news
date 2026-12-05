@@ -1,68 +1,5 @@
 [
  {
-  "id": "b58fee4edbbb5f7a",
-  "source": "OpenAI",
-  "title": "Australian universities are creating AI-native graduates",
-  "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-  "published": "2026-11-05T17:00:00+00:00",
-  "summary": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.",
-  "score": 0
- },
- {
-  "id": "63c3d56bc72bc9e8",
-  "source": "Google AI",
-  "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-  "published": "2026-11-05T17:00:00+00:00",
-  "summary": "Text \"Gemini Introducing Gemini Omni 1.2 Flash\" surroudned by images of a beehive, animals in conversation, a squid, and a woman walking down a street",
-  "score": 0
- },
- {
-  "id": "825a50d1c0ad7f36",
-  "source": "Google DeepMind",
-  "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-  "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-  "published": "2026-11-05T17:05:16+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "85c5e64f7f0e4efa",
-  "source": "Hacker News",
-  "title": "GPT\u20116 Cyber: Advancing the frontier of aligned cybersecurity agents",
-  "url": "https://openai.com/index/introducing-gpt-6-cyber/",
-  "published": "2026-11-05T17:07:57+00:00",
-  "summary": "",
-  "score": 61
- },
- {
-  "id": "f0e2e8b6917e5dbe",
-  "source": "Hacker News",
-  "title": "Launch HN: Rivet (YC W23) \u2013 Scale and Orchestrate Agents on S3",
-  "url": "https://github.com/rivet-dev/rivet",
-  "published": "2026-11-05T17:17:42+00:00",
-  "summary": "",
-  "score": 123
- },
- {
-  "id": "c88b52d0b21039c7",
-  "source": "OpenAI",
-  "title": "Cult.fit builds operational muscle with Codex",
-  "url": "https://openai.com/index/cultfit-builds-with-codex",
-  "published": "2026-11-05T20:00:00+00:00",
-  "summary": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done.",
-  "score": 0
- },
- {
-  "id": "505afecbf67af08e",
-  "source": "Hacker News",
-  "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
-  "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
-  "published": "2026-11-05T20:16:19+00:00",
-  "summary": "",
-  "score": 52
- },
- {
   "id": "3b58ffb304e7b124",
   "source": "Hacker News",
   "title": "Claude Code sends your email address to websites",
@@ -10986,7 +10923,7 @@
   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
   "published": "2026-11-30T13:35:52+00:00",
   "summary": "",
-  "score": 553
+  "score": 554
  },
  {
   "id": "39c5aa0c0843bc0f",
@@ -12929,7 +12866,7 @@
   "title": "Joint statement on transition to post-quantum cryptography",
   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
   "published": "2026-12-02T08:00:00+00:00",
-  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST\u2019s post-quantum cryptography standards.",
+  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST\u2019s post-quantum cryptography standards.",
   "score": 0
  },
  {
@@ -12984,7 +12921,7 @@
   "url": "https://pryzmera.com/",
   "published": "2026-12-02T15:27:15+00:00",
   "summary": "",
-  "score": 176
+  "score": 177
  },
  {
   "id": "622a06fa28d80911",
@@ -13056,7 +12993,7 @@
   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
   "published": "2026-12-02T20:28:54+00:00",
   "summary": "",
-  "score": 878
+  "score": 881
  },
  {
   "id": "276e5717eafe2f10",
@@ -13074,7 +13011,7 @@
   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
   "published": "2026-12-03T03:58:00+00:00",
   "summary": "",
-  "score": 473
+  "score": 474
  },
  {
   "id": "b9133cacc510a072",
@@ -14019,7 +13956,7 @@
   "url": "https://drawsolve.com/blog/building-with-ai",
   "published": "2026-12-04T00:55:48+00:00",
   "summary": "",
-  "score": 855
+  "score": 867
  },
  {
   "id": "0f95fa92ee4c8daa",
@@ -14028,7 +13965,7 @@
   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
   "published": "2026-12-04T04:14:12+00:00",
   "summary": "",
-  "score": 364
+  "score": 369
  },
  {
   "id": "a3527ea46893a011",
@@ -14757,7 +14694,7 @@
   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
   "published": "2026-12-04T09:15:31+00:00",
   "summary": "",
-  "score": 361
+  "score": 364
  },
  {
   "id": "d344f882119e59bc",
@@ -14775,7 +14712,7 @@
   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
   "published": "2026-12-04T13:52:04+00:00",
   "summary": "",
-  "score": 264
+  "score": 267
  },
  {
   "id": "3acae8b22898041e",
@@ -14811,7 +14748,7 @@
   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
   "published": "2026-12-04T18:03:19+00:00",
   "summary": "",
-  "score": 384
+  "score": 400
  },
  {
   "id": "4e02ed2490cfa889",
@@ -14829,7 +14766,7 @@
   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
   "published": "2026-12-04T19:32:35+00:00",
   "summary": "",
-  "score": 174
+  "score": 181
  },
  {
   "id": "1a7d0172129d17eb",
@@ -14838,7 +14775,7 @@
   "url": "https://github.com/needlestack/lest-c64",
   "published": "2026-12-04T19:33:25+00:00",
   "summary": "",
-  "score": 124
+  "score": 126
  },
  {
   "id": "f893e76357e926d2",
@@ -14856,7 +14793,7 @@
   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
   "published": "2026-12-04T22:01:24+00:00",
   "summary": "",
-  "score": 223
+  "score": 240
  },
  {
   "id": "7d5f5749e8da202c",
@@ -14865,7 +14802,7 @@
   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
   "published": "2026-12-04T22:28:51+00:00",
   "summary": "",
-  "score": 318
+  "score": 342
  },
  {
   "id": "f85323e6db35d933",
@@ -14874,7 +14811,7 @@
   "url": "https://echo.ls/dots-cwc/",
   "published": "2026-12-05T00:32:42+00:00",
   "summary": "",
-  "score": 714
+  "score": 789
  },
  {
   "id": "4087016f96fa3812",
@@ -14892,7 +14829,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
   "published": "2026-12-05T01:56:13+00:00",
   "summary": "",
-  "score": 229
+  "score": 251
  },
  {
   "id": "232aefebc891f2a9",
@@ -14901,6 +14838,87 @@
   "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
   "published": "2026-12-05T03:53:54+00:00",
   "summary": "",
-  "score": 57
+  "score": 67
+ },
+ {
+  "id": "819f28e69b8a52d5",
+  "source": "OpenAI",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "published": "2026-12-05T09:00:00+00:00",
+  "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected.",
+  "score": 0
+ },
+ {
+  "id": "fde640dfb22ccd82",
+  "source": "Hacker News",
+  "title": "OpenAI mcpfs: MCP Filesystem Tools",
+  "url": "https://github.com/openai/mcpfs",
+  "published": "2026-12-05T13:06:08+00:00",
+  "summary": "",
+  "score": 102
+ },
+ {
+  "id": "ea3ead4e642055f4",
+  "source": "Hacker News",
+  "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+  "url": "https://kidger.site/thoughts/just-know-stuff/",
+  "published": "2026-12-05T13:36:57+00:00",
+  "summary": "",
+  "score": 75
+ },
+ {
+  "id": "84099a80f39a3bf6",
+  "source": "The Verge AI",
+  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+  "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+  "published": "2026-12-05T15:00:00+00:00",
+  "summary": "We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
+  "score": 0
+ },
+ {
+  "id": "726706c926d6a4b6",
+  "source": "Hacker News",
+  "title": "Nepotism at Anthropic",
+  "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+  "published": "2026-12-05T15:16:06+00:00",
+  "summary": "",
+  "score": 46
+ },
+ {
+  "id": "e60e38ec0b08d98a",
+  "source": "Hacker News",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "published": "2026-12-05T17:22:31+00:00",
+  "summary": "",
+  "score": 670
+ },
+ {
+  "id": "71f52e7da3134ea2",
+  "source": "Hacker News",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+  "published": "2026-12-05T17:24:50+00:00",
+  "summary": "",
+  "score": 89
+ },
+ {
+  "id": "aa094c6772274c77",
+  "source": "The Verge AI",
+  "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "published": "2026-12-05T19:49:32+00:00",
+  "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
+  "score": 0
+ },
+ {
+  "id": "e92f171618923742",
+  "source": "Hacker News",
+  "title": "Anthropic is not living up to its ideals",
+  "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+  "published": "2026-12-05T20:43:01+00:00",
+  "summary": "",
+  "score": 139
  }
 ]
