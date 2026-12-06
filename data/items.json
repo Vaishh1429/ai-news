@@ -1,68 +1,5 @@
 [
  {
-  "id": "93b18f8c3ce28f85",
-  "source": "Hacker News",
-  "title": "Reading the Anthropic S-1, with Zvi Mowshowitz",
-  "url": "https://www.complexsystemspodcast.com/episodes/reading-the-anthropic-s-1-with-zvi-mowshowitz/",
-  "published": "2026-11-06T16:04:58+00:00",
-  "summary": "",
-  "score": 39
- },
- {
-  "id": "28c2d038c17b72aa",
-  "source": "Hacker News",
-  "title": "Anthropic IPO buyers see valuation as low as $1.1T",
-  "url": "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
-  "published": "2026-11-06T16:54:36+00:00",
-  "summary": "",
-  "score": 322
- },
- {
-  "id": "60a18250dfd4eff6",
-  "source": "Hacker News",
-  "title": "Anthropic IPO valuation talks drop to $1.3T",
-  "url": "https://epyhia.com/anthropic-ipo-valuation-talks-drop-to-1-3-trillion-as-major-investors",
-  "published": "2026-11-06T17:21:15+00:00",
-  "summary": "",
-  "score": 93
- },
- {
-  "id": "e086e2a5c6055677",
-  "source": "Hacker News",
-  "title": "Memorilla: Latent Semantic Memory for LLMs",
-  "url": "https://arxiv.org/abs/2610.21375",
-  "published": "2026-11-06T18:03:33+00:00",
-  "summary": "",
-  "score": 125
- },
- {
-  "id": "add023bd20855b0c",
-  "source": "Hacker News",
-  "title": "Show HN: Agents infer Lego mechanisms from sources, then animate them",
-  "url": "https://github.com/anteloc/ldraw-mecha/tree/v0.5.0",
-  "published": "2026-11-06T19:41:20+00:00",
-  "summary": "",
-  "score": 31
- },
- {
-  "id": "ef2a83f7f3a44d74",
-  "source": "Hacker News",
-  "title": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
-  "url": "https://hightouch.com/blog/llm-judges-identity-resolution",
-  "published": "2026-11-06T19:48:51+00:00",
-  "summary": "",
-  "score": 603
- },
- {
-  "id": "15b0e01312a67ca0",
-  "source": "Hacker News",
-  "title": "Tell HN: Be Careful with Stripe Connect",
-  "url": "https://news.ycombinator.com/item?id=50398646",
-  "published": "2026-11-06T21:15:58+00:00",
-  "summary": "",
-  "score": 39
- },
- {
   "id": "54d4f685c5e08499",
   "source": "Hacker News",
   "title": "ChatGPT silently passes data between connectors and the bounty wants an ID card",
@@ -10815,7 +10752,7 @@
   "url": "https://weights-as-code.pages.dev/",
   "published": "2026-11-30T13:00:19+00:00",
   "summary": "",
-  "score": 535
+  "score": 536
  },
  {
   "id": "b497ed89e6c3d6e9",
@@ -10842,7 +10779,7 @@
   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
   "published": "2026-11-30T13:35:52+00:00",
   "summary": "",
-  "score": 554
+  "score": 555
  },
  {
   "id": "39c5aa0c0843bc0f",
@@ -11004,7 +10941,7 @@
   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
   "published": "2026-11-30T18:49:06+00:00",
   "summary": "",
-  "score": 312
+  "score": 313
  },
  {
   "id": "374dcb223cd1bb10",
@@ -12795,7 +12732,7 @@
   "url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
   "published": "2026-12-02T08:49:30+00:00",
   "summary": "",
-  "score": 144
+  "score": 145
  },
  {
   "id": "75b36f5df335fcf4",
@@ -12912,7 +12849,16 @@
   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
   "published": "2026-12-02T20:28:54+00:00",
   "summary": "",
-  "score": 882
+  "score": 883
+ },
+ {
+  "id": "0678f35749f4958b",
+  "source": "Hacker News",
+  "title": "Killed Any Mutants Lately?",
+  "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+  "published": "2026-12-02T21:54:41+00:00",
+  "summary": "",
+  "score": 33
  },
  {
   "id": "276e5717eafe2f10",
@@ -12930,7 +12876,7 @@
   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
   "published": "2026-12-03T03:58:00+00:00",
   "summary": "",
-  "score": 475
+  "score": 476
  },
  {
   "id": "b9133cacc510a072",
@@ -13875,7 +13821,7 @@
   "url": "https://drawsolve.com/blog/building-with-ai",
   "published": "2026-12-04T00:55:48+00:00",
   "summary": "",
-  "score": 873
+  "score": 875
  },
  {
   "id": "0f95fa92ee4c8daa",
@@ -13884,7 +13830,7 @@
   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
   "published": "2026-12-04T04:14:12+00:00",
   "summary": "",
-  "score": 371
+  "score": 372
  },
  {
   "id": "a3527ea46893a011",
@@ -14613,7 +14559,7 @@
   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
   "published": "2026-12-04T09:15:31+00:00",
   "summary": "",
-  "score": 366
+  "score": 367
  },
  {
   "id": "d344f882119e59bc",
@@ -14631,7 +14577,7 @@
   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
   "published": "2026-12-04T13:52:04+00:00",
   "summary": "",
-  "score": 268
+  "score": 271
  },
  {
   "id": "3acae8b22898041e",
@@ -14667,7 +14613,7 @@
   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
   "published": "2026-12-04T18:03:19+00:00",
   "summary": "",
-  "score": 404
+  "score": 406
  },
  {
   "id": "4e02ed2490cfa889",
@@ -14685,7 +14631,7 @@
   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
   "published": "2026-12-04T19:32:35+00:00",
   "summary": "",
-  "score": 184
+  "score": 185
  },
  {
   "id": "1a7d0172129d17eb",
@@ -14694,12 +14640,12 @@
   "url": "https://github.com/needlestack/lest-c64",
   "published": "2026-12-04T19:33:25+00:00",
   "summary": "",
-  "score": 128
+  "score": 129
  },
  {
   "id": "f893e76357e926d2",
   "source": "Hacker News",
-  "title": "OpenAI Discloses P=BQP to Intelligence Community",
+  "title": "OpenAI discloses P=BQP to intelligence community?",
   "url": "https://twitter.com/MartinShkreli/status/2128941103760220336",
   "published": "2026-12-04T20:04:12+00:00",
   "summary": "",
@@ -14721,7 +14667,7 @@
   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
   "published": "2026-12-04T22:28:51+00:00",
   "summary": "",
-  "score": 351
+  "score": 356
  },
  {
   "id": "f85323e6db35d933",
@@ -14730,7 +14676,7 @@
   "url": "https://echo.ls/dots-cwc/",
   "published": "2026-12-05T00:32:42+00:00",
   "summary": "",
-  "score": 805
+  "score": 811
  },
  {
   "id": "4087016f96fa3812",
@@ -14748,7 +14694,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
   "published": "2026-12-05T01:56:13+00:00",
   "summary": "",
-  "score": 254
+  "score": 256
  },
  {
   "id": "232aefebc891f2a9",
@@ -14757,7 +14703,7 @@
   "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
   "published": "2026-12-05T03:53:54+00:00",
   "summary": "",
-  "score": 70
+  "score": 72
  },
  {
   "id": "819f28e69b8a52d5",
@@ -14775,7 +14721,7 @@
   "url": "https://github.com/openai/mcpfs",
   "published": "2026-12-05T13:06:08+00:00",
   "summary": "",
-  "score": 132
+  "score": 134
  },
  {
   "id": "ea3ead4e642055f4",
@@ -14784,7 +14730,7 @@
   "url": "https://kidger.site/thoughts/just-know-stuff/",
   "published": "2026-12-05T13:36:57+00:00",
   "summary": "",
-  "score": 102
+  "score": 107
  },
  {
   "id": "42f748cf326e1ba4",
@@ -14793,7 +14739,7 @@
   "url": "https://github.com/haschka/qe",
   "published": "2026-12-05T14:41:55+00:00",
   "summary": "",
-  "score": 35
+  "score": 36
  },
  {
   "id": "84099a80f39a3bf6",
@@ -14811,7 +14757,7 @@
   "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
   "published": "2026-12-05T15:16:06+00:00",
   "summary": "",
-  "score": 48
+  "score": 49
  },
  {
   "id": "e60e38ec0b08d98a",
@@ -14820,7 +14766,7 @@
   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
   "published": "2026-12-05T17:22:31+00:00",
   "summary": "",
-  "score": 1168
+  "score": 1213
  },
  {
   "id": "71f52e7da3134ea2",
@@ -14838,7 +14784,7 @@
   "url": "https://openidea.sh/en",
   "published": "2026-12-05T18:35:59+00:00",
   "summary": "",
-  "score": 42
+  "score": 43
  },
  {
   "id": "aa094c6772274c77",
@@ -14856,7 +14802,16 @@
   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
   "published": "2026-12-05T20:43:01+00:00",
   "summary": "",
-  "score": 378
+  "score": 396
+ },
+ {
+  "id": "3e80c0b11fdd2bc6",
+  "source": "Hacker News",
+  "title": "Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters",
+  "url": "https://d20bench.com",
+  "published": "2026-12-05T21:38:56+00:00",
+  "summary": "",
+  "score": 31
  },
  {
   "id": "f9c8f6bb2c9b4463",
@@ -14874,7 +14829,7 @@
   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
   "published": "2026-12-06T02:30:00+00:00",
   "summary": "",
-  "score": 90
+  "score": 109
  },
  {
   "id": "ee15c5b8f713bdb5",
@@ -14883,6 +14838,51 @@
   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
   "published": "2026-12-06T13:36:11+00:00",
   "summary": "",
-  "score": 85
+  "score": 535
+ },
+ {
+  "id": "87d1cf356f2bc1e8",
+  "source": "Hacker News",
+  "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+  "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+  "published": "2026-12-06T14:46:23+00:00",
+  "summary": "",
+  "score": 324
+ },
+ {
+  "id": "59c6f2f7c7dfd345",
+  "source": "The Verge AI",
+  "title": "YouTube is demonetizing AI music",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "published": "2026-12-06T16:21:15+00:00",
+  "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+  "score": 0
+ },
+ {
+  "id": "b80fe27342d851dc",
+  "source": "Hacker News",
+  "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+  "url": "https://cactuscompute.com/blog/mirage",
+  "published": "2026-12-06T16:35:19+00:00",
+  "summary": "",
+  "score": 50
+ },
+ {
+  "id": "de9e873ad9967df9",
+  "source": "The Verge AI",
+  "title": "Apple could build an App Store for AI agents",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "published": "2026-12-06T19:11:59+00:00",
+  "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
+  "score": 0
+ },
+ {
+  "id": "4b3fac51bd36ec78",
+  "source": "Hacker News",
+  "title": "Learnings from running an LLM honeypot network",
+  "url": "https://vectoral.com/blog/llm-honeypot-network",
+  "published": "2026-12-06T20:02:17+00:00",
+  "summary": "",
+  "score": 32
  }
 ]

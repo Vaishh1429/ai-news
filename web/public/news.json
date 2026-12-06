@@ -1,6 +1,76 @@
 {
- "generated": "2026-12-06T14:54:42.279328+00:00",
+ "generated": "2026-12-06T22:11:23.571125+00:00",
  "stories": [
+  {
+   "id": "4b3fac51bd36ec78",
+   "title": "Learnings from running an LLM honeypot network",
+   "summary": "",
+   "published": "2026-12-06T20:02:17+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://vectoral.com/blog/llm-honeypot-network",
+     "published": "2026-12-06T20:02:17+00:00"
+    }
+   ],
+   "score": 2.64
+  },
+  {
+   "id": "de9e873ad9967df9",
+   "title": "Apple could build an App Store for AI agents",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
+   "published": "2026-12-06T19:11:59+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+     "published": "2026-12-06T19:11:59+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "b80fe27342d851dc",
+   "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+   "summary": "",
+   "published": "2026-12-06T16:35:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://cactuscompute.com/blog/mirage",
+     "published": "2026-12-06T16:35:19+00:00"
+    }
+   ],
+   "score": 3.0
+  },
+  {
+   "id": "59c6f2f7c7dfd345",
+   "title": "YouTube is demonetizing AI music",
+   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+   "published": "2026-12-06T16:21:15+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+     "published": "2026-12-06T16:21:15+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "87d1cf356f2bc1e8",
+   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+   "summary": "",
+   "published": "2026-12-06T14:46:23+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+     "published": "2026-12-06T14:46:23+00:00"
+    }
+   ],
+   "score": 8.48
+  },
   {
    "id": "ee15c5b8f713bdb5",
    "title": "LLM UI Smells and How to Avoid Them",
@@ -13,7 +83,7 @@
      "published": "2026-12-06T13:36:11+00:00"
     }
    ],
-   "score": 3.7
+   "score": 12.7
   },
   {
    "id": "58b91e16b6757d58",
@@ -27,7 +97,7 @@
      "published": "2026-12-06T02:30:00+00:00"
     }
    ],
-   "score": 3.8
+   "score": 4.18
   },
   {
    "id": "f9c8f6bb2c9b4463",
@@ -44,6 +114,20 @@
    "score": 2.0
   },
   {
+   "id": "3e80c0b11fdd2bc6",
+   "title": "Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters",
+   "summary": "",
+   "published": "2026-12-05T21:38:56+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://d20bench.com",
+     "published": "2026-12-05T21:38:56+00:00"
+    }
+   ],
+   "score": 2.62
+  },
+  {
    "id": "e92f171618923742",
    "title": "Anthropic is not living up to its ideals",
    "summary": "",
@@ -55,7 +139,7 @@
      "published": "2026-12-05T20:43:01+00:00"
     }
    ],
-   "score": 9.559999999999999
+   "score": 9.92
   },
   {
    "id": "aee7a0c119df9bdc",
@@ -98,7 +182,7 @@
      "published": "2026-12-05T18:35:59+00:00"
     }
    ],
-   "score": 2.84
+   "score": 2.86
   },
   {
    "id": "4debd8bd01343095",
@@ -122,7 +206,7 @@
      "published": "2026-12-05T17:24:50+00:00"
     }
    ],
-   "score": 47.42
+   "score": 48.32
   },
   {
    "id": "726706c926d6a4b6",
@@ -136,7 +220,7 @@
      "published": "2026-12-05T15:16:06+00:00"
     }
    ],
-   "score": 2.96
+   "score": 2.98
   },
   {
    "id": "84099a80f39a3bf6",
@@ -164,7 +248,7 @@
      "published": "2026-12-05T14:41:55+00:00"
     }
    ],
-   "score": 2.7
+   "score": 2.7199999999999998
   },
   {
    "id": "ea3ead4e642055f4",
@@ -178,7 +262,7 @@
      "published": "2026-12-05T13:36:57+00:00"
     }
    ],
-   "score": 4.04
+   "score": 4.140000000000001
   },
   {
    "id": "fde640dfb22ccd82",
@@ -192,7 +276,7 @@
      "published": "2026-12-05T13:06:08+00:00"
     }
    ],
-   "score": 4.640000000000001
+   "score": 4.68
   },
   {
    "id": "232aefebc891f2a9",
@@ -206,7 +290,7 @@
      "published": "2026-12-05T03:53:54+00:00"
     }
    ],
-   "score": 3.4
+   "score": 3.44
   },
   {
    "id": "4087016f96fa3812",
@@ -225,7 +309,7 @@
      "published": "2026-12-05T01:56:13+00:00"
     }
    ],
-   "score": 11.02
+   "score": 11.059999999999999
   },
   {
    "id": "f85323e6db35d933",
@@ -239,7 +323,7 @@
      "published": "2026-12-05T00:32:42+00:00"
     }
    ],
-   "score": 18.1
+   "score": 18.22
   },
   {
    "id": "7d5f5749e8da202c",
@@ -253,7 +337,7 @@
      "published": "2026-12-04T22:28:51+00:00"
     }
    ],
-   "score": 9.02
+   "score": 9.120000000000001
   },
   {
    "id": "a936d5da864b1141",
@@ -271,7 +355,7 @@
   },
   {
    "id": "f893e76357e926d2",
-   "title": "OpenAI Discloses P=BQP to Intelligence Community",
+   "title": "OpenAI discloses P=BQP to intelligence community?",
    "summary": "",
    "published": "2026-12-04T20:04:12+00:00",
    "sources": [
@@ -295,7 +379,7 @@
      "published": "2026-12-04T19:33:25+00:00"
     }
    ],
-   "score": 4.5600000000000005
+   "score": 4.58
   },
   {
    "id": "ed911eca189b0955",
@@ -309,7 +393,7 @@
      "published": "2026-12-04T19:32:35+00:00"
     }
    ],
-   "score": 5.68
+   "score": 5.7
   },
   {
    "id": "1cb78417896f91c9",
@@ -352,7 +436,7 @@
      "published": "2026-12-04T18:03:19+00:00"
     }
    ],
-   "score": 10.08
+   "score": 10.12
   },
   {
    "id": "9d20888656615720",
@@ -408,7 +492,7 @@
      "published": "2026-12-04T13:52:04+00:00"
     }
    ],
-   "score": 7.36
+   "score": 7.42
   },
   {
    "id": "d344f882119e59bc",
@@ -436,7 +520,7 @@
      "published": "2026-12-04T09:15:31+00:00"
     }
    ],
-   "score": 9.32
+   "score": 9.34
   },
   {
    "id": "6883673636a96be8",
@@ -1687,7 +1771,7 @@
      "published": "2026-12-04T04:14:12+00:00"
     }
    ],
-   "score": 9.42
+   "score": 9.440000000000001
   },
   {
    "id": "6adc200fb4c45f2a",
@@ -1701,7 +1785,7 @@
      "published": "2026-12-04T00:55:48+00:00"
     }
    ],
-   "score": 19.46
+   "score": 19.5
   },
   {
    "id": "dbb2285f26a4166a",
@@ -3229,7 +3313,21 @@
      "published": "2026-12-03T03:58:00+00:00"
     }
    ],
-   "score": 14.8
+   "score": 14.82
+  },
+  {
+   "id": "0678f35749f4958b",
+   "title": "Killed Any Mutants Lately?",
+   "summary": "",
+   "published": "2026-12-02T21:54:41+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+     "published": "2026-12-02T21:54:41+00:00"
+    }
+   ],
+   "score": 2.66
   },
   {
    "id": "de23576704ff34f8",
@@ -3243,7 +3341,7 @@
      "published": "2026-12-02T20:28:54+00:00"
     }
    ],
-   "score": 19.64
+   "score": 19.66
   },
   {
    "id": "f2921a4160401be4",
@@ -3425,7 +3523,7 @@
      "published": "2026-12-02T08:49:30+00:00"
     }
    ],
-   "score": 4.88
+   "score": 4.9
   },
   {
    "id": "97eeb16efc6f3bb5",
@@ -6310,7 +6408,7 @@
      "published": "2026-11-30T18:49:06+00:00"
     }
    ],
-   "score": 8.24
+   "score": 8.26
   },
   {
    "id": "8ccbf7d917397cd6",
@@ -6530,7 +6628,7 @@
      "published": "2026-11-30T13:35:52+00:00"
     }
    ],
-   "score": 13.08
+   "score": 13.1
   },
   {
    "id": "5cc76b6f6547d2f5",
@@ -6572,7 +6670,7 @@
      "published": "2026-11-30T13:00:19+00:00"
     }
    ],
-   "score": 12.7
+   "score": 12.72
   },
   {
    "id": "08654c12bf15e2a9",
@@ -21474,104 +21572,6 @@
     }
    ],
    "score": 3.88
-  },
-  {
-   "id": "15b0e01312a67ca0",
-   "title": "Tell HN: Be Careful with Stripe Connect",
-   "summary": "",
-   "published": "2026-11-06T21:15:58+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50398646",
-     "published": "2026-11-06T21:15:58+00:00"
-    }
-   ],
-   "score": 2.7800000000000002
-  },
-  {
-   "id": "ef2a83f7f3a44d74",
-   "title": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
-   "summary": "",
-   "published": "2026-11-06T19:48:51+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://hightouch.com/blog/llm-judges-identity-resolution",
-     "published": "2026-11-06T19:48:51+00:00"
-    }
-   ],
-   "score": 14.06
-  },
-  {
-   "id": "add023bd20855b0c",
-   "title": "Show HN: Agents infer Lego mechanisms from sources, then animate them",
-   "summary": "",
-   "published": "2026-11-06T19:41:20+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/anteloc/ldraw-mecha/tree/v0.5.0",
-     "published": "2026-11-06T19:41:20+00:00"
-    }
-   ],
-   "score": 2.62
-  },
-  {
-   "id": "e086e2a5c6055677",
-   "title": "Memorilla: Latent Semantic Memory for LLMs",
-   "summary": "",
-   "published": "2026-11-06T18:03:33+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://arxiv.org/abs/2610.21375",
-     "published": "2026-11-06T18:03:33+00:00"
-    }
-   ],
-   "score": 4.5
-  },
-  {
-   "id": "60a18250dfd4eff6",
-   "title": "Anthropic IPO valuation talks drop to $1.3T",
-   "summary": "",
-   "published": "2026-11-06T17:21:15+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://epyhia.com/anthropic-ipo-valuation-talks-drop-to-1-3-trillion-as-major-investors",
-     "published": "2026-11-06T17:21:15+00:00"
-    }
-   ],
-   "score": 3.8600000000000003
-  },
-  {
-   "id": "28c2d038c17b72aa",
-   "title": "Anthropic IPO buyers see valuation as low as $1.1T",
-   "summary": "",
-   "published": "2026-11-06T16:54:36+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
-     "published": "2026-11-06T16:54:36+00:00"
-    }
-   ],
-   "score": 8.440000000000001
-  },
-  {
-   "id": "93b18f8c3ce28f85",
-   "title": "Reading the Anthropic S-1, with Zvi Mowshowitz",
-   "summary": "",
-   "published": "2026-11-06T16:04:58+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.complexsystemspodcast.com/episodes/reading-the-anthropic-s-1-with-zvi-mowshowitz/",
-     "published": "2026-11-06T16:04:58+00:00"
-    }
-   ],
-   "score": 2.7800000000000002
   }
  ]
 }
