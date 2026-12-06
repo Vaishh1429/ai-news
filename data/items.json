@@ -1,50 +1,5 @@
 [
  {
-  "id": "bc8f9eac19663ff6",
-  "source": "OpenAI",
-  "title": "Partnering with Hacktron to find vulnerabilities in OpenAI\u2019s systems",
-  "url": "https://openai.com/index/partnering-with-hacktron",
-  "published": "2026-11-06T08:00:00+00:00",
-  "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
-  "score": 0
- },
- {
-  "id": "3b78672d47e119ba",
-  "source": "Hacker News",
-  "title": "AI for scientific discovery: How researchers use Claude",
-  "url": "https://www.anthropic.com/research/how-researchers-use-claude",
-  "published": "2026-11-06T09:13:30+00:00",
-  "summary": "",
-  "score": 103
- },
- {
-  "id": "e804e0e792890345",
-  "source": "MIT Tech Review AI",
-  "title": "I watched a humanoid robot clean my apartment. It felt like a taste of the future.",
-  "url": "https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/",
-  "published": "2026-11-06T10:00:00+00:00",
-  "summary": "I\u2019m not the sort of person who typically pays for a house cleaner. I\u2019m too frugal, and I kind of enjoy putting on a podcast and going to town on my tub with a Magic Eraser.",
-  "score": 0
- },
- {
-  "id": "feae6a47e061bc9c",
-  "source": "Hacker News",
-  "title": "Living beyond the limits of survival: wood ants trapped in a gigantic pitfall (2016)",
-  "url": "https://jhr.pensoft.net/articles.php?id=9096",
-  "published": "2026-11-06T10:21:15+00:00",
-  "summary": "",
-  "score": 183
- },
- {
-  "id": "e623f6eeeba384e0",
-  "source": "Hacker News",
-  "title": "OpenAI Finds 948 Local Privilege Escalation Bugs in the Linux Kernel",
-  "url": "https://www.phoronix.com/news/OpenAI-948-Linux-LPE-Bugs",
-  "published": "2026-11-06T12:59:43+00:00",
-  "summary": "",
-  "score": 34
- },
- {
   "id": "93b18f8c3ce28f85",
   "source": "Hacker News",
   "title": "Reading the Anthropic S-1, with Zvi Mowshowitz",
@@ -7962,7 +7917,7 @@
   "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
   "published": "2026-11-24T12:40:15+00:00",
   "summary": "",
-  "score": 1037
+  "score": 1038
  },
  {
   "id": "3c6728c1bfd19879",
@@ -9465,7 +9420,7 @@
   "url": "http://themouseless.dev/vim/",
   "published": "2026-11-26T14:44:22+00:00",
   "summary": "",
-  "score": 313
+  "score": 314
  },
  {
   "id": "4fdce5f029afb0e4",
@@ -9969,7 +9924,7 @@
   "url": "https://tinysfo.com/",
   "published": "2026-11-28T20:19:37+00:00",
   "summary": "",
-  "score": 634
+  "score": 635
  },
  {
   "id": "5b95cfe597097d40",
@@ -10860,7 +10815,7 @@
   "url": "https://weights-as-code.pages.dev/",
   "published": "2026-11-30T13:00:19+00:00",
   "summary": "",
-  "score": 534
+  "score": 535
  },
  {
   "id": "b497ed89e6c3d6e9",
@@ -11976,7 +11931,7 @@
   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
   "published": "2026-12-01T15:41:50+00:00",
   "summary": "",
-  "score": 510
+  "score": 511
  },
  {
   "id": "9481c9bad7bc5229",
@@ -12840,7 +12795,7 @@
   "url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
   "published": "2026-12-02T08:49:30+00:00",
   "summary": "",
-  "score": 142
+  "score": 144
  },
  {
   "id": "75b36f5df335fcf4",
@@ -12957,7 +12912,7 @@
   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
   "published": "2026-12-02T20:28:54+00:00",
   "summary": "",
-  "score": 881
+  "score": 882
  },
  {
   "id": "276e5717eafe2f10",
@@ -13920,7 +13875,7 @@
   "url": "https://drawsolve.com/blog/building-with-ai",
   "published": "2026-12-04T00:55:48+00:00",
   "summary": "",
-  "score": 872
+  "score": 873
  },
  {
   "id": "0f95fa92ee4c8daa",
@@ -14757,7 +14712,7 @@
   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
   "published": "2026-12-04T22:01:24+00:00",
   "summary": "",
-  "score": 243
+  "score": 244
  },
  {
   "id": "7d5f5749e8da202c",
@@ -14766,7 +14721,7 @@
   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
   "published": "2026-12-04T22:28:51+00:00",
   "summary": "",
-  "score": 347
+  "score": 351
  },
  {
   "id": "f85323e6db35d933",
@@ -14775,7 +14730,7 @@
   "url": "https://echo.ls/dots-cwc/",
   "published": "2026-12-05T00:32:42+00:00",
   "summary": "",
-  "score": 798
+  "score": 805
  },
  {
   "id": "4087016f96fa3812",
@@ -14793,7 +14748,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
   "published": "2026-12-05T01:56:13+00:00",
   "summary": "",
-  "score": 253
+  "score": 254
  },
  {
   "id": "232aefebc891f2a9",
@@ -14820,7 +14775,7 @@
   "url": "https://github.com/openai/mcpfs",
   "published": "2026-12-05T13:06:08+00:00",
   "summary": "",
-  "score": 121
+  "score": 132
  },
  {
   "id": "ea3ead4e642055f4",
@@ -14829,7 +14784,16 @@
   "url": "https://kidger.site/thoughts/just-know-stuff/",
   "published": "2026-12-05T13:36:57+00:00",
   "summary": "",
-  "score": 101
+  "score": 102
+ },
+ {
+  "id": "42f748cf326e1ba4",
+  "source": "Hacker News",
+  "title": "Qe \u2013 Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+  "url": "https://github.com/haschka/qe",
+  "published": "2026-12-05T14:41:55+00:00",
+  "summary": "",
+  "score": 35
  },
  {
   "id": "84099a80f39a3bf6",
@@ -14856,7 +14820,7 @@
   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
   "published": "2026-12-05T17:22:31+00:00",
   "summary": "",
-  "score": 1003
+  "score": 1168
  },
  {
   "id": "71f52e7da3134ea2",
@@ -14874,7 +14838,7 @@
   "url": "https://openidea.sh/en",
   "published": "2026-12-05T18:35:59+00:00",
   "summary": "",
-  "score": 37
+  "score": 42
  },
  {
   "id": "aa094c6772274c77",
@@ -14892,7 +14856,7 @@
   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
   "published": "2026-12-05T20:43:01+00:00",
   "summary": "",
-  "score": 326
+  "score": 378
  },
  {
   "id": "f9c8f6bb2c9b4463",
@@ -14902,5 +14866,23 @@
   "published": "2026-12-05T22:46:47+00:00",
   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
   "score": 0
+ },
+ {
+  "id": "58b91e16b6757d58",
+  "source": "Hacker News",
+  "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+  "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+  "published": "2026-12-06T02:30:00+00:00",
+  "summary": "",
+  "score": 90
+ },
+ {
+  "id": "ee15c5b8f713bdb5",
+  "source": "Hacker News",
+  "title": "LLM UI Smells and How to Avoid Them",
+  "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "published": "2026-12-06T13:36:11+00:00",
+  "summary": "",
+  "score": 85
  }
 ]
