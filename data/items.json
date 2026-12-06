@@ -1,41 +1,5 @@
 [
  {
-  "id": "3b58ffb304e7b124",
-  "source": "Hacker News",
-  "title": "Claude Code sends your email address to websites",
-  "url": "https://github.com/anthropics/claude-code/issues/107757",
-  "published": "2026-11-05T22:17:15+00:00",
-  "summary": "",
-  "score": 1616
- },
- {
-  "id": "cfd4354afa14004f",
-  "source": "OpenAI",
-  "title": "Measuring how AI agents handle everyday wet-lab science",
-  "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-  "published": "2026-11-06T00:00:00+00:00",
-  "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-  "score": 0
- },
- {
-  "id": "82196d4ece0a644e",
-  "source": "Hugging Face",
-  "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-  "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-  "published": "2026-11-06T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "5eef741dce24e73d",
-  "source": "Hacker News",
-  "title": "Major Investors Are Skeptical Anthropic IPO Can Achieve $1.5T Valuation",
-  "url": "https://www.wsj.com/finance/major-investors-are-skeptical-anthropic-ipo-can-achieve-1-5-trillion-valuation-ca965d8b\u2019",
-  "published": "2026-11-06T00:31:11+00:00",
-  "summary": "",
-  "score": 91
- },
- {
   "id": "bc8f9eac19663ff6",
   "source": "OpenAI",
   "title": "Partnering with Hacktron to find vulnerabilities in OpenAI\u2019s systems",
@@ -12003,7 +11967,7 @@
   "url": "https://www.argmin.net/p/cryptopocalypse",
   "published": "2026-12-01T15:37:49+00:00",
   "summary": "",
-  "score": 781
+  "score": 782
  },
  {
   "id": "bf788f7212a3f890",
@@ -12921,7 +12885,7 @@
   "url": "https://pryzmera.com/",
   "published": "2026-12-02T15:27:15+00:00",
   "summary": "",
-  "score": 177
+  "score": 178
  },
  {
   "id": "622a06fa28d80911",
@@ -13011,7 +12975,7 @@
   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
   "published": "2026-12-03T03:58:00+00:00",
   "summary": "",
-  "score": 474
+  "score": 475
  },
  {
   "id": "b9133cacc510a072",
@@ -13956,7 +13920,7 @@
   "url": "https://drawsolve.com/blog/building-with-ai",
   "published": "2026-12-04T00:55:48+00:00",
   "summary": "",
-  "score": 867
+  "score": 872
  },
  {
   "id": "0f95fa92ee4c8daa",
@@ -13965,7 +13929,7 @@
   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
   "published": "2026-12-04T04:14:12+00:00",
   "summary": "",
-  "score": 369
+  "score": 371
  },
  {
   "id": "a3527ea46893a011",
@@ -14694,7 +14658,7 @@
   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
   "published": "2026-12-04T09:15:31+00:00",
   "summary": "",
-  "score": 364
+  "score": 366
  },
  {
   "id": "d344f882119e59bc",
@@ -14712,7 +14676,7 @@
   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
   "published": "2026-12-04T13:52:04+00:00",
   "summary": "",
-  "score": 267
+  "score": 268
  },
  {
   "id": "3acae8b22898041e",
@@ -14748,7 +14712,7 @@
   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
   "published": "2026-12-04T18:03:19+00:00",
   "summary": "",
-  "score": 400
+  "score": 404
  },
  {
   "id": "4e02ed2490cfa889",
@@ -14766,7 +14730,7 @@
   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
   "published": "2026-12-04T19:32:35+00:00",
   "summary": "",
-  "score": 181
+  "score": 184
  },
  {
   "id": "1a7d0172129d17eb",
@@ -14775,7 +14739,7 @@
   "url": "https://github.com/needlestack/lest-c64",
   "published": "2026-12-04T19:33:25+00:00",
   "summary": "",
-  "score": 126
+  "score": 128
  },
  {
   "id": "f893e76357e926d2",
@@ -14793,7 +14757,7 @@
   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
   "published": "2026-12-04T22:01:24+00:00",
   "summary": "",
-  "score": 240
+  "score": 243
  },
  {
   "id": "7d5f5749e8da202c",
@@ -14802,7 +14766,7 @@
   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
   "published": "2026-12-04T22:28:51+00:00",
   "summary": "",
-  "score": 342
+  "score": 347
  },
  {
   "id": "f85323e6db35d933",
@@ -14811,7 +14775,7 @@
   "url": "https://echo.ls/dots-cwc/",
   "published": "2026-12-05T00:32:42+00:00",
   "summary": "",
-  "score": 789
+  "score": 798
  },
  {
   "id": "4087016f96fa3812",
@@ -14829,7 +14793,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
   "published": "2026-12-05T01:56:13+00:00",
   "summary": "",
-  "score": 251
+  "score": 253
  },
  {
   "id": "232aefebc891f2a9",
@@ -14838,7 +14802,7 @@
   "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
   "published": "2026-12-05T03:53:54+00:00",
   "summary": "",
-  "score": 67
+  "score": 70
  },
  {
   "id": "819f28e69b8a52d5",
@@ -14856,7 +14820,7 @@
   "url": "https://github.com/openai/mcpfs",
   "published": "2026-12-05T13:06:08+00:00",
   "summary": "",
-  "score": 102
+  "score": 121
  },
  {
   "id": "ea3ead4e642055f4",
@@ -14865,7 +14829,7 @@
   "url": "https://kidger.site/thoughts/just-know-stuff/",
   "published": "2026-12-05T13:36:57+00:00",
   "summary": "",
-  "score": 75
+  "score": 101
  },
  {
   "id": "84099a80f39a3bf6",
@@ -14883,7 +14847,7 @@
   "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
   "published": "2026-12-05T15:16:06+00:00",
   "summary": "",
-  "score": 46
+  "score": 48
  },
  {
   "id": "e60e38ec0b08d98a",
@@ -14892,7 +14856,7 @@
   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
   "published": "2026-12-05T17:22:31+00:00",
   "summary": "",
-  "score": 670
+  "score": 1003
  },
  {
   "id": "71f52e7da3134ea2",
@@ -14901,7 +14865,16 @@
   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
   "published": "2026-12-05T17:24:50+00:00",
   "summary": "",
-  "score": 89
+  "score": 90
+ },
+ {
+  "id": "c0c2044f0b38653e",
+  "source": "Hacker News",
+  "title": "OpenIDEA \u2013 The IDE you know, rebuilt in Rust",
+  "url": "https://openidea.sh/en",
+  "published": "2026-12-05T18:35:59+00:00",
+  "summary": "",
+  "score": 37
  },
  {
   "id": "aa094c6772274c77",
@@ -14919,6 +14892,15 @@
   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
   "published": "2026-12-05T20:43:01+00:00",
   "summary": "",
-  "score": 139
+  "score": 326
+ },
+ {
+  "id": "f9c8f6bb2c9b4463",
+  "source": "The Verge AI",
+  "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+  "published": "2026-12-05T22:46:47+00:00",
+  "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+  "score": 0
  }
 ]

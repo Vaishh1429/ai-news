@@ -1,6 +1,20 @@
 {
- "generated": "2026-12-05T22:07:18.996159+00:00",
+ "generated": "2026-12-06T04:56:29.155390+00:00",
  "stories": [
+  {
+   "id": "f9c8f6bb2c9b4463",
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+   "published": "2026-12-05T22:46:47+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+     "published": "2026-12-05T22:46:47+00:00"
+    }
+   ],
+   "score": 2.0
+  },
   {
    "id": "e92f171618923742",
    "title": "Anthropic is not living up to its ideals",
@@ -13,7 +27,7 @@
      "published": "2026-12-05T20:43:01+00:00"
     }
    ],
-   "score": 4.779999999999999
+   "score": 8.52
   },
   {
    "id": "aee7a0c119df9bdc",
@@ -45,6 +59,20 @@
    "score": 8.0
   },
   {
+   "id": "c0c2044f0b38653e",
+   "title": "OpenIDEA \u2013 The IDE you know, rebuilt in Rust",
+   "summary": "",
+   "published": "2026-12-05T18:35:59+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://openidea.sh/en",
+     "published": "2026-12-05T18:35:59+00:00"
+    }
+   ],
+   "score": 2.74
+  },
+  {
    "id": "4debd8bd01343095",
    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
    "summary": "",
@@ -66,7 +94,7 @@
      "published": "2026-12-05T17:24:50+00:00"
     }
    ],
-   "score": 37.44
+   "score": 44.12
   },
   {
    "id": "726706c926d6a4b6",
@@ -80,7 +108,7 @@
      "published": "2026-12-05T15:16:06+00:00"
     }
    ],
-   "score": 2.92
+   "score": 2.96
   },
   {
    "id": "84099a80f39a3bf6",
@@ -108,7 +136,7 @@
      "published": "2026-12-05T13:36:57+00:00"
     }
    ],
-   "score": 3.5
+   "score": 4.02
   },
   {
    "id": "fde640dfb22ccd82",
@@ -122,7 +150,7 @@
      "published": "2026-12-05T13:06:08+00:00"
     }
    ],
-   "score": 4.04
+   "score": 4.42
   },
   {
    "id": "232aefebc891f2a9",
@@ -136,7 +164,7 @@
      "published": "2026-12-05T03:53:54+00:00"
     }
    ],
-   "score": 3.34
+   "score": 3.4
   },
   {
    "id": "4087016f96fa3812",
@@ -155,7 +183,7 @@
      "published": "2026-12-05T01:56:13+00:00"
     }
    ],
-   "score": 10.96
+   "score": 11.0
   },
   {
    "id": "f85323e6db35d933",
@@ -169,7 +197,7 @@
      "published": "2026-12-05T00:32:42+00:00"
     }
    ],
-   "score": 17.78
+   "score": 17.96
   },
   {
    "id": "7d5f5749e8da202c",
@@ -183,7 +211,7 @@
      "published": "2026-12-04T22:28:51+00:00"
     }
    ],
-   "score": 8.84
+   "score": 8.940000000000001
   },
   {
    "id": "a936d5da864b1141",
@@ -197,7 +225,7 @@
      "published": "2026-12-04T22:01:24+00:00"
     }
    ],
-   "score": 6.8
+   "score": 6.86
   },
   {
    "id": "f893e76357e926d2",
@@ -225,7 +253,7 @@
      "published": "2026-12-04T19:33:25+00:00"
     }
    ],
-   "score": 4.52
+   "score": 4.5600000000000005
   },
   {
    "id": "ed911eca189b0955",
@@ -239,7 +267,7 @@
      "published": "2026-12-04T19:32:35+00:00"
     }
    ],
-   "score": 5.62
+   "score": 5.68
   },
   {
    "id": "1cb78417896f91c9",
@@ -282,7 +310,7 @@
      "published": "2026-12-04T18:03:19+00:00"
     }
    ],
-   "score": 10.0
+   "score": 10.08
   },
   {
    "id": "9d20888656615720",
@@ -338,7 +366,7 @@
      "published": "2026-12-04T13:52:04+00:00"
     }
    ],
-   "score": 7.34
+   "score": 7.36
   },
   {
    "id": "d344f882119e59bc",
@@ -366,7 +394,7 @@
      "published": "2026-12-04T09:15:31+00:00"
     }
    ],
-   "score": 9.280000000000001
+   "score": 9.32
   },
   {
    "id": "6883673636a96be8",
@@ -1617,7 +1645,7 @@
      "published": "2026-12-04T04:14:12+00:00"
     }
    ],
-   "score": 9.379999999999999
+   "score": 9.42
   },
   {
    "id": "6adc200fb4c45f2a",
@@ -1631,7 +1659,7 @@
      "published": "2026-12-04T00:55:48+00:00"
     }
    ],
-   "score": 19.34
+   "score": 19.44
   },
   {
    "id": "dbb2285f26a4166a",
@@ -3159,7 +3187,7 @@
      "published": "2026-12-03T03:58:00+00:00"
     }
    ],
-   "score": 14.78
+   "score": 14.8
   },
   {
    "id": "de23576704ff34f8",
@@ -3285,7 +3313,7 @@
      "published": "2026-12-02T15:27:15+00:00"
     }
    ],
-   "score": 5.54
+   "score": 5.5600000000000005
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -4830,7 +4858,7 @@
      "published": "2026-12-01T15:37:49+00:00"
     }
    ],
-   "score": 17.619999999999997
+   "score": 17.64
   },
   {
    "id": "7407e5910cc4fc2d",
@@ -15821,11 +15849,16 @@
    "score": 2.0
   },
   {
-   "id": "56c83c766ce13439",
-   "title": "Anthropic IPO",
+   "id": "6719652bbfeb0c04",
+   "title": "Anthropic to Seek $1.3T Valuation in IPO",
    "summary": "",
    "published": "2026-11-18T23:30:09+00:00",
    "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.wsj.com/finance/stocks/anthropic-to-seek-1-3-trillion-valuation-in-ipo-8337b669",
+     "published": "2026-11-10T12:49:32+00:00"
+    },
     {
      "name": "Hacker News",
      "url": "https://ipo.anthropic.com/us/",
@@ -15837,7 +15870,7 @@
      "published": "2026-11-18T23:30:09+00:00"
     }
    ],
-   "score": 32.64
+   "score": 35.84
   },
   {
    "id": "b429cb510b698793",
@@ -20855,25 +20888,6 @@
    "score": 2.0
   },
   {
-   "id": "5eef741dce24e73d",
-   "title": "Major Investors Are Skeptical Anthropic IPO Can Achieve $1.5T Valuation",
-   "summary": "",
-   "published": "2026-11-10T12:49:32+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.wsj.com/finance/major-investors-are-skeptical-anthropic-ipo-can-achieve-1-5-trillion-valuation-ca965d8b\u2019",
-     "published": "2026-11-06T00:31:11+00:00"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://www.wsj.com/finance/stocks/anthropic-to-seek-1-3-trillion-valuation-in-ipo-8337b669",
-     "published": "2026-11-10T12:49:32+00:00"
-    }
-   ],
-   "score": 7.02
-  },
-  {
    "id": "252a67cf93cb8c8f",
    "title": "Let over Lambda\u201350 Years of Lisp (2008)",
    "summary": "",
@@ -21586,48 +21600,6 @@
     }
    ],
    "score": 2.0
-  },
-  {
-   "id": "cfd4354afa14004f",
-   "title": "Measuring how AI agents handle everyday wet-lab science",
-   "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-   "published": "2026-11-06T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-     "published": "2026-11-06T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "82196d4ece0a644e",
-   "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-   "summary": "",
-   "published": "2026-11-06T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-     "published": "2026-11-06T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "3b58ffb304e7b124",
-   "title": "Claude Code sends your email address to websites",
-   "summary": "",
-   "published": "2026-11-05T22:17:15+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/anthropics/claude-code/issues/107757",
-     "published": "2026-11-05T22:17:15+00:00"
-    }
-   ],
-   "score": 34.32
   }
  ]
 }
