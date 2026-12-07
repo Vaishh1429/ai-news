@@ -1,14 +1,5 @@
 [
  {
-  "id": "594105e3c51985ed",
-  "source": "Hacker News",
-  "title": "The Components of Agent Memory",
-  "url": "https://www.anthropic.com/research/components-of-agent-memory",
-  "published": "2026-11-07T06:39:04+00:00",
-  "summary": "",
-  "score": 190
- },
- {
   "id": "63afb5aa91d054fe",
   "source": "Hacker News",
   "title": "Why I will not be using LLMs in my coding",
@@ -7989,7 +7980,7 @@
   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
   "published": "2026-11-24T21:02:22+00:00",
   "summary": "",
-  "score": 359
+  "score": 360
  },
  {
   "id": "07b4e95a07685fe2",
@@ -8025,7 +8016,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
   "published": "2026-11-25T01:19:26+00:00",
   "summary": "",
-  "score": 1079
+  "score": 1081
  },
  {
   "id": "26adec5d46772a8a",
@@ -8826,7 +8817,7 @@
   "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
   "published": "2026-11-25T15:08:44+00:00",
   "summary": "",
-  "score": 519
+  "score": 520
  },
  {
   "id": "6b48cdab7a5fdaf1",
@@ -8889,7 +8880,7 @@
   "url": "https://github.com/lsernau/grh-lean",
   "published": "2026-11-25T21:48:10+00:00",
   "summary": "",
-  "score": 571
+  "score": 572
  },
  {
   "id": "ceecf9e348f1c1f1",
@@ -8925,7 +8916,7 @@
   "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
   "published": "2026-11-26T03:36:58+00:00",
   "summary": "",
-  "score": 516
+  "score": 517
  },
  {
   "id": "4ab332767a702d50",
@@ -9834,7 +9825,7 @@
   "url": "https://tinysfo.com/",
   "published": "2026-11-28T20:19:37+00:00",
   "summary": "",
-  "score": 636
+  "score": 637
  },
  {
   "id": "5b95cfe597097d40",
@@ -10752,7 +10743,7 @@
   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
   "published": "2026-11-30T13:35:52+00:00",
   "summary": "",
-  "score": 555
+  "score": 556
  },
  {
   "id": "39c5aa0c0843bc0f",
@@ -11832,7 +11823,7 @@
   "url": "https://www.argmin.net/p/cryptopocalypse",
   "published": "2026-12-01T15:37:49+00:00",
   "summary": "",
-  "score": 782
+  "score": 783
  },
  {
   "id": "bf788f7212a3f890",
@@ -12705,7 +12696,7 @@
   "url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
   "published": "2026-12-02T08:49:30+00:00",
   "summary": "",
-  "score": 145
+  "score": 146
  },
  {
   "id": "75b36f5df335fcf4",
@@ -12777,7 +12768,7 @@
   "url": "https://subq.ai/",
   "published": "2026-12-02T16:21:27+00:00",
   "summary": "",
-  "score": 64
+  "score": 66
  },
  {
   "id": "1386aadd75d8fa8a",
@@ -12822,7 +12813,7 @@
   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
   "published": "2026-12-02T20:28:54+00:00",
   "summary": "",
-  "score": 884
+  "score": 885
  },
  {
   "id": "0678f35749f4958b",
@@ -12831,7 +12822,7 @@
   "url": "https://entropicthoughts.com/killed-any-mutants-recently",
   "published": "2026-12-02T21:54:41+00:00",
   "summary": "",
-  "score": 39
+  "score": 42
  },
  {
   "id": "276e5717eafe2f10",
@@ -13608,6 +13599,15 @@
   "score": 0
  },
  {
+  "id": "95e8b4532190e3dd",
+  "source": "Hacker News",
+  "title": "Chess Openings",
+  "url": "https://chess-visualization.joshuadam.com/",
+  "published": "2026-12-03T11:34:14+00:00",
+  "summary": "",
+  "score": 158
+ },
+ {
   "id": "ec02305e0a9f653f",
   "source": "OpenAI",
   "title": "How we measure alignment",
@@ -13794,7 +13794,7 @@
   "url": "https://drawsolve.com/blog/building-with-ai",
   "published": "2026-12-04T00:55:48+00:00",
   "summary": "",
-  "score": 879
+  "score": 884
  },
  {
   "id": "0f95fa92ee4c8daa",
@@ -13803,7 +13803,7 @@
   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
   "published": "2026-12-04T04:14:12+00:00",
   "summary": "",
-  "score": 372
+  "score": 373
  },
  {
   "id": "a3527ea46893a011",
@@ -14532,7 +14532,7 @@
   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
   "published": "2026-12-04T09:15:31+00:00",
   "summary": "",
-  "score": 370
+  "score": 371
  },
  {
   "id": "fef4431863bfd4a4",
@@ -14541,7 +14541,7 @@
   "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
   "published": "2026-12-04T11:26:34+00:00",
   "summary": "",
-  "score": 61
+  "score": 63
  },
  {
   "id": "d344f882119e59bc",
@@ -14622,7 +14622,7 @@
   "url": "https://github.com/needlestack/lest-c64",
   "published": "2026-12-04T19:33:25+00:00",
   "summary": "",
-  "score": 129
+  "score": 130
  },
  {
   "id": "f893e76357e926d2",
@@ -14649,7 +14649,7 @@
   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
   "published": "2026-12-04T22:28:51+00:00",
   "summary": "",
-  "score": 358
+  "score": 359
  },
  {
   "id": "f85323e6db35d933",
@@ -14658,7 +14658,7 @@
   "url": "https://echo.ls/dots-cwc/",
   "published": "2026-12-05T00:32:42+00:00",
   "summary": "",
-  "score": 813
+  "score": 814
  },
  {
   "id": "4087016f96fa3812",
@@ -14676,7 +14676,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
   "published": "2026-12-05T01:56:13+00:00",
   "summary": "",
-  "score": 259
+  "score": 265
  },
  {
   "id": "232aefebc891f2a9",
@@ -14703,7 +14703,7 @@
   "url": "https://github.com/openai/mcpfs",
   "published": "2026-12-05T13:06:08+00:00",
   "summary": "",
-  "score": 136
+  "score": 137
  },
  {
   "id": "ea3ead4e642055f4",
@@ -14712,7 +14712,7 @@
   "url": "https://kidger.site/thoughts/just-know-stuff/",
   "published": "2026-12-05T13:36:57+00:00",
   "summary": "",
-  "score": 108
+  "score": 109
  },
  {
   "id": "42f748cf326e1ba4",
@@ -14721,7 +14721,7 @@
   "url": "https://github.com/haschka/qe",
   "published": "2026-12-05T14:41:55+00:00",
   "summary": "",
-  "score": 39
+  "score": 40
  },
  {
   "id": "84099a80f39a3bf6",
@@ -14739,7 +14739,7 @@
   "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
   "published": "2026-12-05T15:16:06+00:00",
   "summary": "",
-  "score": 49
+  "score": 51
  },
  {
   "id": "e60e38ec0b08d98a",
@@ -14748,7 +14748,7 @@
   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
   "published": "2026-12-05T17:22:31+00:00",
   "summary": "",
-  "score": 1225
+  "score": 1242
  },
  {
   "id": "71f52e7da3134ea2",
@@ -14784,7 +14784,7 @@
   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
   "published": "2026-12-05T20:43:01+00:00",
   "summary": "",
-  "score": 402
+  "score": 406
  },
  {
   "id": "3e80c0b11fdd2bc6",
@@ -14811,7 +14811,7 @@
   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
   "published": "2026-12-06T02:30:00+00:00",
   "summary": "",
-  "score": 110
+  "score": 111
  },
  {
   "id": "ee15c5b8f713bdb5",
@@ -14820,7 +14820,7 @@
   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
   "published": "2026-12-06T13:36:11+00:00",
   "summary": "",
-  "score": 867
+  "score": 1056
  },
  {
   "id": "87d1cf356f2bc1e8",
@@ -14829,7 +14829,7 @@
   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
   "published": "2026-12-06T14:46:23+00:00",
   "summary": "",
-  "score": 341
+  "score": 358
  },
  {
   "id": "59c6f2f7c7dfd345",
@@ -14847,7 +14847,7 @@
   "url": "https://cactuscompute.com/blog/mirage",
   "published": "2026-12-06T16:35:19+00:00",
   "summary": "",
-  "score": 70
+  "score": 80
  },
  {
   "id": "de9e873ad9967df9",
@@ -14865,7 +14865,7 @@
   "url": "https://vectoral.com/blog/llm-honeypot-network",
   "published": "2026-12-06T20:02:17+00:00",
   "summary": "",
-  "score": 90
+  "score": 114
  },
  {
   "id": "597141b7e5cc75ae",
@@ -14874,7 +14874,16 @@
   "url": "https://twitter.com/game00dev/status/2129709935953076495",
   "published": "2026-12-06T22:53:09+00:00",
   "summary": "",
-  "score": 258
+  "score": 545
+ },
+ {
+  "id": "40bcf391c440e771",
+  "source": "Hugging Face",
+  "title": "Harness Adapters for All, Now!",
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "published": "2026-12-07T00:00:00+00:00",
+  "summary": "",
+  "score": 0
  },
  {
   "id": "21dd318d63d4a3c3",
@@ -15594,6 +15603,33 @@
   "url": "https://arxiv.org/abs/2612.07723",
   "published": "2026-12-07T05:00:00+00:00",
   "summary": "arXiv:2612.07723v1 Announce Type: new Abstract: Masked diffusion language models corrupt text by replacing tokens with a mask symbol, and in the standard formulation every token is masked with the same probability. Several methods make that probability depend on a per-token weight derived from a signal such as corpus frequency.",
+  "score": 0
+ },
+ {
+  "id": "c23e5b105743bf0c",
+  "source": "Hacker News",
+  "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+  "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+  "published": "2026-12-07T07:08:03+00:00",
+  "summary": "",
+  "score": 200
+ },
+ {
+  "id": "c3e2f9fc7676d657",
+  "source": "MIT Tech Review AI",
+  "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
+  "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+  "published": "2026-12-07T11:21:08+00:00",
+  "summary": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d he told me last Tuesday.",
+  "score": 0
+ },
+ {
+  "id": "7afd873653051fa4",
+  "source": "The Verge AI",
+  "title": "Welcome to the age of AI paranoia",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+  "published": "2026-12-07T12:30:00+00:00",
+  "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't [\u2026]",
   "score": 0
  }
 ]

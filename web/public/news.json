@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-07T05:19:37.518232+00:00",
+ "generated": "2026-12-07T17:56:27.273496+00:00",
  "stories": [
+  {
+   "id": "7afd873653051fa4",
+   "title": "Welcome to the age of AI paranoia",
+   "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't [\u2026]",
+   "published": "2026-12-07T12:30:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+     "published": "2026-12-07T12:30:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "c3e2f9fc7676d657",
+   "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
+   "summary": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d he told me last Tuesday.",
+   "published": "2026-12-07T11:21:08+00:00",
+   "sources": [
+    {
+     "name": "MIT Tech Review AI",
+     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+     "published": "2026-12-07T11:21:08+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "c23e5b105743bf0c",
+   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "summary": "",
+   "published": "2026-12-07T07:08:03+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+     "published": "2026-12-07T07:08:03+00:00"
+    }
+   ],
+   "score": 6.0
+  },
   {
    "id": "dd995f433f891de6",
    "title": "Improved Regret via Variance-Aware Policy Optimization in Adversarial MDPs",
@@ -1407,6 +1449,20 @@
    "score": 2.0
   },
   {
+   "id": "40bcf391c440e771",
+   "title": "Harness Adapters for All, Now!",
+   "summary": "",
+   "published": "2026-12-07T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/harness-adapters-for-all",
+     "published": "2026-12-07T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
    "id": "597141b7e5cc75ae",
    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
    "summary": "",
@@ -1418,7 +1474,7 @@
      "published": "2026-12-06T22:53:09+00:00"
     }
    ],
-   "score": 7.16
+   "score": 12.9
   },
   {
    "id": "4b3fac51bd36ec78",
@@ -1432,7 +1488,7 @@
      "published": "2026-12-06T20:02:17+00:00"
     }
    ],
-   "score": 3.8
+   "score": 4.279999999999999
   },
   {
    "id": "de9e873ad9967df9",
@@ -1460,7 +1516,7 @@
      "published": "2026-12-06T16:35:19+00:00"
     }
    ],
-   "score": 3.4
+   "score": 3.6
   },
   {
    "id": "59c6f2f7c7dfd345",
@@ -1488,7 +1544,7 @@
      "published": "2026-12-06T14:46:23+00:00"
     }
    ],
-   "score": 8.82
+   "score": 9.16
   },
   {
    "id": "ee15c5b8f713bdb5",
@@ -1502,7 +1558,7 @@
      "published": "2026-12-06T13:36:11+00:00"
     }
    ],
-   "score": 19.34
+   "score": 23.12
   },
   {
    "id": "58b91e16b6757d58",
@@ -1516,7 +1572,7 @@
      "published": "2026-12-06T02:30:00+00:00"
     }
    ],
-   "score": 4.2
+   "score": 4.220000000000001
   },
   {
    "id": "f9c8f6bb2c9b4463",
@@ -1558,7 +1614,7 @@
      "published": "2026-12-05T20:43:01+00:00"
     }
    ],
-   "score": 10.04
+   "score": 10.12
   },
   {
    "id": "aee7a0c119df9bdc",
@@ -1625,7 +1681,7 @@
      "published": "2026-12-05T17:24:50+00:00"
     }
    ],
-   "score": 48.56
+   "score": 48.9
   },
   {
    "id": "726706c926d6a4b6",
@@ -1639,7 +1695,7 @@
      "published": "2026-12-05T15:16:06+00:00"
     }
    ],
-   "score": 2.98
+   "score": 3.02
   },
   {
    "id": "84099a80f39a3bf6",
@@ -1667,7 +1723,7 @@
      "published": "2026-12-05T14:41:55+00:00"
     }
    ],
-   "score": 2.7800000000000002
+   "score": 2.8
   },
   {
    "id": "ea3ead4e642055f4",
@@ -1681,7 +1737,7 @@
      "published": "2026-12-05T13:36:57+00:00"
     }
    ],
-   "score": 4.16
+   "score": 4.18
   },
   {
    "id": "fde640dfb22ccd82",
@@ -1695,7 +1751,7 @@
      "published": "2026-12-05T13:06:08+00:00"
     }
    ],
-   "score": 4.720000000000001
+   "score": 4.74
   },
   {
    "id": "232aefebc891f2a9",
@@ -1728,7 +1784,7 @@
      "published": "2026-12-05T01:56:13+00:00"
     }
    ],
-   "score": 11.14
+   "score": 11.26
   },
   {
    "id": "f85323e6db35d933",
@@ -1742,7 +1798,7 @@
      "published": "2026-12-05T00:32:42+00:00"
     }
    ],
-   "score": 18.26
+   "score": 18.28
   },
   {
    "id": "7d5f5749e8da202c",
@@ -1756,7 +1812,7 @@
      "published": "2026-12-04T22:28:51+00:00"
     }
    ],
-   "score": 9.16
+   "score": 9.18
   },
   {
    "id": "a936d5da864b1141",
@@ -1798,7 +1854,7 @@
      "published": "2026-12-04T19:33:25+00:00"
     }
    ],
-   "score": 4.58
+   "score": 4.6
   },
   {
    "id": "ed911eca189b0955",
@@ -1939,7 +1995,7 @@
      "published": "2026-12-04T11:26:34+00:00"
     }
    ],
-   "score": 3.2199999999999998
+   "score": 3.26
   },
   {
    "id": "aee9a77e6c0c98ef",
@@ -1953,7 +2009,7 @@
      "published": "2026-12-04T09:15:31+00:00"
     }
    ],
-   "score": 9.4
+   "score": 9.42
   },
   {
    "id": "6883673636a96be8",
@@ -3104,7 +3160,7 @@
      "published": "2026-12-04T04:14:12+00:00"
     }
    ],
-   "score": 9.440000000000001
+   "score": 9.46
   },
   {
    "id": "6adc200fb4c45f2a",
@@ -3118,7 +3174,7 @@
      "published": "2026-12-04T00:55:48+00:00"
     }
    ],
-   "score": 19.58
+   "score": 19.68
   },
   {
    "id": "dbb2285f26a4166a",
@@ -3409,6 +3465,20 @@
     }
    ],
    "score": 2.0
+  },
+  {
+   "id": "95e8b4532190e3dd",
+   "title": "Chess Openings",
+   "summary": "",
+   "published": "2026-12-03T11:34:14+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://chess-visualization.joshuadam.com/",
+     "published": "2026-12-03T11:34:14+00:00"
+    }
+   ],
+   "score": 5.16
   },
   {
    "id": "73df32e1d0044056",
@@ -4636,7 +4706,7 @@
      "published": "2026-12-02T21:54:41+00:00"
     }
    ],
-   "score": 2.7800000000000002
+   "score": 2.84
   },
   {
    "id": "de23576704ff34f8",
@@ -4650,7 +4720,7 @@
      "published": "2026-12-02T20:28:54+00:00"
     }
    ],
-   "score": 19.68
+   "score": 19.7
   },
   {
    "id": "f2921a4160401be4",
@@ -4720,7 +4790,7 @@
      "published": "2026-12-02T16:21:27+00:00"
     }
    ],
-   "score": 3.2800000000000002
+   "score": 3.3200000000000003
   },
   {
    "id": "d34106b09ab5a0bd",
@@ -4832,7 +4902,7 @@
      "published": "2026-12-02T08:49:30+00:00"
     }
    ],
-   "score": 4.9
+   "score": 4.92
   },
   {
    "id": "97eeb16efc6f3bb5",
@@ -6186,7 +6256,7 @@
      "published": "2026-12-01T15:37:49+00:00"
     }
    ],
-   "score": 17.64
+   "score": 17.66
   },
   {
    "id": "7407e5910cc4fc2d",
@@ -7816,7 +7886,7 @@
      "published": "2026-11-30T13:35:52+00:00"
     }
    ],
-   "score": 13.1
+   "score": 13.12
   },
   {
    "id": "5cc76b6f6547d2f5",
@@ -9131,7 +9201,7 @@
      "published": "2026-11-28T20:19:37+00:00"
     }
    ],
-   "score": 14.72
+   "score": 14.74
   },
   {
    "id": "bd10cfb9fbf65128",
@@ -10374,7 +10444,7 @@
      "published": "2026-11-26T03:36:58+00:00"
     }
    ],
-   "score": 12.32
+   "score": 12.34
   },
   {
    "id": "c01600d4160315a4",
@@ -10430,7 +10500,7 @@
      "published": "2026-11-25T21:48:10+00:00"
     }
    ],
-   "score": 13.42
+   "score": 13.44
   },
   {
    "id": "9e640d54cb607240",
@@ -10533,7 +10603,7 @@
      "published": "2026-11-25T15:08:44+00:00"
     }
    ],
-   "score": 12.38
+   "score": 12.4
   },
   {
    "id": "38abfa10d7c5c55e",
@@ -11670,7 +11740,7 @@
      "published": "2026-11-25T01:19:26+00:00"
     }
    ],
-   "score": 23.58
+   "score": 23.62
   },
   {
    "id": "d8d6777ecf090783",
@@ -11731,7 +11801,7 @@
      "published": "2026-11-24T21:02:22+00:00"
     }
    ],
-   "score": 11.18
+   "score": 11.2
   },
   {
    "id": "6014a04f08fa1462",
@@ -22493,20 +22563,6 @@
     }
    ],
    "score": 4.38
-  },
-  {
-   "id": "594105e3c51985ed",
-   "title": "The Components of Agent Memory",
-   "summary": "",
-   "published": "2026-11-07T06:39:04+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.anthropic.com/research/components-of-agent-memory",
-     "published": "2026-11-07T06:39:04+00:00"
-    }
-   ],
-   "score": 5.8
   }
  ]
 }
