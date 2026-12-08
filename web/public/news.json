@@ -1,6 +1,90 @@
 {
- "generated": "2026-12-07T17:56:27.273496+00:00",
+ "generated": "2026-12-08T05:56:55.788841+00:00",
  "stories": [
+  {
+   "id": "7c6e87c8ffebf590",
+   "title": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
+   "published": "2026-12-07T18:28:21+00:00",
+   "sources": [
+    {
+     "name": "MIT Tech Review AI",
+     "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+     "published": "2026-12-07T18:28:21+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "3f1b15fb070afa67",
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, [\u2026]",
+   "published": "2026-12-07T18:26:12+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "published": "2026-12-07T18:26:12+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "be4a6b22ba43fe0b",
+   "title": "Join Google and Kaggle\u2019s new AI Evaluation Intensive",
+   "summary": "Abstract intersecting boxes",
+   "published": "2026-12-07T18:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+     "published": "2026-12-07T18:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "86eb71a1d8c1e5ce",
+   "title": "Ask HN: Is learning a waste of time?",
+   "summary": "",
+   "published": "2026-12-07T17:37:36+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50797973",
+     "published": "2026-12-07T17:37:36+00:00"
+    }
+   ],
+   "score": 12.28
+  },
+  {
+   "id": "d4327896f5ce6dfe",
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "summary": "",
+   "published": "2026-12-07T15:39:06+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50796504",
+     "published": "2026-12-07T15:39:06+00:00"
+    }
+   ],
+   "score": 7.26
+  },
+  {
+   "id": "359cd52aceccb70d",
+   "title": "Show HN: Free Bank Money \u2013 how I earned $8300 opening US bank accounts",
+   "summary": "",
+   "published": "2026-12-07T14:14:01+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://freebankmoney.com/",
+     "published": "2026-12-07T14:14:01+00:00"
+    }
+   ],
+   "score": 2.64
+  },
   {
    "id": "7afd873653051fa4",
    "title": "Welcome to the age of AI paranoia",
@@ -41,7 +125,7 @@
      "published": "2026-12-07T07:08:03+00:00"
     }
    ],
-   "score": 6.0
+   "score": 6.86
   },
   {
    "id": "dd995f433f891de6",
@@ -139,25 +223,6 @@
     }
    ],
    "score": 18.0
-  },
-  {
-   "id": "e6172fe56fc497eb",
-   "title": "Creating Steering Vectors via Input Optimisation",
-   "summary": "arXiv:2611.17481v1 Announce Type: new Abstract: Activation steering influences a language model's behaviour by adding a steering vector to its residual stream during generation, but it requires white-box access to modify the hidden states at every generation step. We introduce ActGCG, a modification of Greedy Coordinate Gradient which optimises a suffix to match the target activations obtained by ",
-   "published": "2026-12-07T05:00:00+00:00",
-   "sources": [
-    {
-     "name": "arXiv cs.CL",
-     "url": "https://arxiv.org/abs/2611.17481",
-     "published": "2026-11-16T05:00:00+00:00"
-    },
-    {
-     "name": "arXiv cs.LG",
-     "url": "https://arxiv.org/abs/2612.06690",
-     "published": "2026-12-07T05:00:00+00:00"
-    }
-   ],
-   "score": 4.0
   },
   {
    "id": "3a41667f7d0c367b",
@@ -1015,6 +1080,20 @@
    "score": 2.0
   },
   {
+   "id": "9c77f8405c609e90",
+   "title": "Bridging the Gap Between Predictiveness and Steerability on Verifiable Tasks",
+   "summary": "arXiv:2612.06690v1 Announce Type: new Abstract: Activation steering usually builds its vector from activation statistics, such as the mean difference between activations on successful and failed outputs, on the premise that a direction that predicts success will also produce it. On the verifiable tasks we study, this premise often fails: directions built from activation statistics yield little imp",
+   "published": "2026-12-07T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.06690",
+     "published": "2026-12-07T05:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
    "id": "e3e19c2198f986e9",
    "title": "Conflict-Aware Neuro-Symbolic Fusion for Interpretable Multi-Omics Cancer Prognosis",
    "summary": "arXiv:2612.06695v1 Announce Type: new Abstract: Multimodal cancer prognosis integrates molecular and histopathological evidence, yet disagreement between modality-specific predictions remains poorly characterised. We present a conflict-aware neuro-symbolic framework to quantify patient-level disagreement, examine its biological associations, and assess constrained refinement.",
@@ -1474,7 +1553,7 @@
      "published": "2026-12-06T22:53:09+00:00"
     }
    ],
-   "score": 12.9
+   "score": 13.68
   },
   {
    "id": "4b3fac51bd36ec78",
@@ -1488,7 +1567,7 @@
      "published": "2026-12-06T20:02:17+00:00"
     }
    ],
-   "score": 4.279999999999999
+   "score": 4.32
   },
   {
    "id": "de9e873ad9967df9",
@@ -1516,7 +1595,7 @@
      "published": "2026-12-06T16:35:19+00:00"
     }
    ],
-   "score": 3.6
+   "score": 3.62
   },
   {
    "id": "59c6f2f7c7dfd345",
@@ -1558,7 +1637,7 @@
      "published": "2026-12-06T13:36:11+00:00"
     }
    ],
-   "score": 23.12
+   "score": 24.08
   },
   {
    "id": "58b91e16b6757d58",
@@ -1572,7 +1651,7 @@
      "published": "2026-12-06T02:30:00+00:00"
     }
    ],
-   "score": 4.220000000000001
+   "score": 4.24
   },
   {
    "id": "f9c8f6bb2c9b4463",
@@ -1614,7 +1693,7 @@
      "published": "2026-12-05T20:43:01+00:00"
     }
    ],
-   "score": 10.12
+   "score": 10.18
   },
   {
    "id": "aee7a0c119df9bdc",
@@ -1681,7 +1760,21 @@
      "published": "2026-12-05T17:24:50+00:00"
     }
    ],
-   "score": 48.9
+   "score": 49.06
+  },
+  {
+   "id": "368beba93e28ac7b",
+   "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+   "summary": "",
+   "published": "2026-12-05T15:20:15+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/gfire-sigs/gvx",
+     "published": "2026-12-05T15:20:15+00:00"
+    }
+   ],
+   "score": 3.34
   },
   {
    "id": "726706c926d6a4b6",
@@ -1723,7 +1816,7 @@
      "published": "2026-12-05T14:41:55+00:00"
     }
    ],
-   "score": 2.8
+   "score": 2.82
   },
   {
    "id": "ea3ead4e642055f4",
@@ -1737,7 +1830,7 @@
      "published": "2026-12-05T13:36:57+00:00"
     }
    ],
-   "score": 4.18
+   "score": 4.2
   },
   {
    "id": "fde640dfb22ccd82",
@@ -1751,7 +1844,7 @@
      "published": "2026-12-05T13:06:08+00:00"
     }
    ],
-   "score": 4.74
+   "score": 4.779999999999999
   },
   {
    "id": "232aefebc891f2a9",
@@ -1784,7 +1877,7 @@
      "published": "2026-12-05T01:56:13+00:00"
     }
    ],
-   "score": 11.26
+   "score": 11.280000000000001
   },
   {
    "id": "f85323e6db35d933",
@@ -1798,7 +1891,7 @@
      "published": "2026-12-05T00:32:42+00:00"
     }
    ],
-   "score": 18.28
+   "score": 18.3
   },
   {
    "id": "7d5f5749e8da202c",
@@ -1812,7 +1905,7 @@
      "published": "2026-12-04T22:28:51+00:00"
     }
    ],
-   "score": 9.18
+   "score": 9.219999999999999
   },
   {
    "id": "a936d5da864b1141",
@@ -1826,7 +1919,7 @@
      "published": "2026-12-04T22:01:24+00:00"
     }
    ],
-   "score": 6.88
+   "score": 6.9
   },
   {
    "id": "f893e76357e926d2",
@@ -1911,7 +2004,7 @@
      "published": "2026-12-04T18:03:19+00:00"
     }
    ],
-   "score": 10.16
+   "score": 10.18
   },
   {
    "id": "9d20888656615720",
@@ -3174,7 +3267,7 @@
      "published": "2026-12-04T00:55:48+00:00"
     }
    ],
-   "score": 19.68
+   "score": 19.72
   },
   {
    "id": "dbb2285f26a4166a",
@@ -3478,7 +3571,7 @@
      "published": "2026-12-03T11:34:14+00:00"
     }
    ],
-   "score": 5.16
+   "score": 5.8
   },
   {
    "id": "73df32e1d0044056",
@@ -4692,7 +4785,7 @@
      "published": "2026-12-03T03:58:00+00:00"
     }
    ],
-   "score": 14.82
+   "score": 14.84
   },
   {
    "id": "0678f35749f4958b",
@@ -4706,7 +4799,7 @@
      "published": "2026-12-02T21:54:41+00:00"
     }
    ],
-   "score": 2.84
+   "score": 2.86
   },
   {
    "id": "de23576704ff34f8",
@@ -6256,7 +6349,7 @@
      "published": "2026-12-01T15:37:49+00:00"
     }
    ],
-   "score": 17.66
+   "score": 17.7
   },
   {
    "id": "7407e5910cc4fc2d",
@@ -6312,7 +6405,7 @@
      "published": "2026-12-01T14:24:52+00:00"
     }
    ],
-   "score": 3.3600000000000003
+   "score": 3.38
   },
   {
    "id": "a599c67566d2e729",
@@ -7563,7 +7656,7 @@
      "published": "2026-11-30T23:00:42+00:00"
     }
    ],
-   "score": 8.26
+   "score": 8.280000000000001
   },
   {
    "id": "9cf986299ffeda10",
@@ -7610,7 +7703,7 @@
      "published": "2026-11-30T21:27:13+00:00"
     }
    ],
-   "score": 9.84
+   "score": 9.86
   },
   {
    "id": "abd4926eaff0987e",
@@ -7666,7 +7759,7 @@
      "published": "2026-11-30T18:49:06+00:00"
     }
    ],
-   "score": 8.26
+   "score": 8.280000000000001
   },
   {
    "id": "8ccbf7d917397cd6",
@@ -7998,7 +8091,7 @@
      "published": "2026-11-30T09:28:41+00:00"
     }
    ],
-   "score": 16.08
+   "score": 16.1
   },
   {
    "id": "56ed04547c658dca",
@@ -9037,7 +9130,7 @@
   },
   {
    "id": "c13346ae71210303",
-   "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
+   "title": "Ask HN: What software and hardware are you using for self hosted LLM rigs?",
    "summary": "",
    "published": "2026-11-30T04:12:57+00:00",
    "sources": [
@@ -11740,7 +11833,7 @@
      "published": "2026-11-25T01:19:26+00:00"
     }
    ],
-   "score": 23.62
+   "score": 23.64
   },
   {
    "id": "d8d6777ecf090783",
@@ -20594,6 +20687,20 @@
     {
      "name": "arXiv cs.CL",
      "url": "https://arxiv.org/abs/2611.17464",
+     "published": "2026-11-16T05:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "e6172fe56fc497eb",
+   "title": "Creating Steering Vectors via Input Optimisation",
+   "summary": "arXiv:2611.17481v1 Announce Type: new Abstract: Activation steering influences a language model's behaviour by adding a steering vector to its residual stream during generation, but it requires white-box access to modify the hidden states at every generation step. We introduce ActGCG, a modification of Greedy Coordinate Gradient which optimises a suffix to match the target activations obtained by ",
+   "published": "2026-11-16T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2611.17481",
      "published": "2026-11-16T05:00:00+00:00"
     }
    ],
