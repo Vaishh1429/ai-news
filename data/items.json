@@ -1,23 +1,5 @@
 [
  {
-  "id": "df19d1541d64dae5",
-  "source": "Hacker News",
-  "title": "Tell HN: A flood of reports of Opus 5.5 being nerfed",
-  "url": "https://news.ycombinator.com/item?id=50419019",
-  "published": "2026-11-08T23:49:19+00:00",
-  "summary": "",
-  "score": 32
- },
- {
-  "id": "041eb172e023ffb6",
-  "source": "OpenAI",
-  "title": "How VistaPrint helps small businesses get the word out",
-  "url": "https://openai.com/ads/customers/vistaprint",
-  "published": "2026-11-09T00:00:00+00:00",
-  "summary": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out.",
-  "score": 0
- },
- {
   "id": "285f83056600dcf1",
   "source": "Hacker News",
   "title": "Show HN: Flide: Make Jev-like decision models up to 9.5x faster",
@@ -9798,7 +9780,7 @@
   "url": "https://tinysfo.com/",
   "published": "2026-11-28T20:19:37+00:00",
   "summary": "",
-  "score": 637
+  "score": 638
  },
  {
   "id": "5b95cfe597097d40",
@@ -12786,7 +12768,7 @@
   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
   "published": "2026-12-02T20:28:54+00:00",
   "summary": "",
-  "score": 885
+  "score": 886
  },
  {
   "id": "0678f35749f4958b",
@@ -13578,7 +13560,7 @@
   "url": "https://chess-visualization.joshuadam.com/",
   "published": "2026-12-03T11:34:14+00:00",
   "summary": "",
-  "score": 196
+  "score": 197
  },
  {
   "id": "ec02305e0a9f653f",
@@ -13767,7 +13749,7 @@
   "url": "https://drawsolve.com/blog/building-with-ai",
   "published": "2026-12-04T00:55:48+00:00",
   "summary": "",
-  "score": 888
+  "score": 890
  },
  {
   "id": "0f95fa92ee4c8daa",
@@ -13776,7 +13758,7 @@
   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
   "published": "2026-12-04T04:14:12+00:00",
   "summary": "",
-  "score": 374
+  "score": 375
  },
  {
   "id": "a3527ea46893a011",
@@ -14622,7 +14604,7 @@
   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
   "published": "2026-12-04T22:28:51+00:00",
   "summary": "",
-  "score": 362
+  "score": 363
  },
  {
   "id": "f85323e6db35d933",
@@ -14631,7 +14613,7 @@
   "url": "https://echo.ls/dots-cwc/",
   "published": "2026-12-05T00:32:42+00:00",
   "summary": "",
-  "score": 815
+  "score": 816
  },
  {
   "id": "4087016f96fa3812",
@@ -14730,7 +14712,7 @@
   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
   "published": "2026-12-05T17:22:31+00:00",
   "summary": "",
-  "score": 1254
+  "score": 1257
  },
  {
   "id": "71f52e7da3134ea2",
@@ -14793,7 +14775,7 @@
   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
   "published": "2026-12-06T02:30:00+00:00",
   "summary": "",
-  "score": 113
+  "score": 114
  },
  {
   "id": "ee15c5b8f713bdb5",
@@ -14802,7 +14784,7 @@
   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
   "published": "2026-12-06T13:36:11+00:00",
   "summary": "",
-  "score": 1125
+  "score": 1134
  },
  {
   "id": "87d1cf356f2bc1e8",
@@ -14856,7 +14838,7 @@
   "url": "https://twitter.com/game00dev/status/2129709935953076495",
   "published": "2026-12-06T22:53:09+00:00",
   "summary": "",
-  "score": 599
+  "score": 600
  },
  {
   "id": "40bcf391c440e771",
@@ -15594,7 +15576,7 @@
   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
   "published": "2026-12-07T07:08:03+00:00",
   "summary": "",
-  "score": 256
+  "score": 263
  },
  {
   "id": "c3e2f9fc7676d657",
@@ -15639,7 +15621,7 @@
   "url": "https://news.ycombinator.com/item?id=50796504",
   "published": "2026-12-07T15:39:06+00:00",
   "summary": "",
-  "score": 463
+  "score": 481
  },
  {
   "id": "86eb71a1d8c1e5ce",
@@ -15648,7 +15630,7 @@
   "url": "https://news.ycombinator.com/item?id=50797973",
   "published": "2026-12-07T17:37:36+00:00",
   "summary": "",
-  "score": 930
+  "score": 966
  },
  {
   "id": "be4a6b22ba43fe0b",
@@ -16416,6 +16398,15 @@
   "score": 0
  },
  {
+  "id": "cc87b25e86111816",
+  "source": "OpenAI",
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "published": "2026-12-08T08:00:00+00:00",
+  "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+  "score": 0
+ },
+ {
   "id": "f5057674b7581418",
   "source": "The Verge AI",
   "title": "New York Times sues SpaceX over Grok copyright infringement",
@@ -16427,11 +16418,20 @@
  {
   "id": "719fb748b2d4e567",
   "source": "Hacker News",
-  "title": "Local LLM Development is here?",
+  "title": "Local LLM development is here?",
   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
   "published": "2026-12-08T11:43:29+00:00",
   "summary": "",
-  "score": 87
+  "score": 264
+ },
+ {
+  "id": "5f2a21e9819a681e",
+  "source": "Hacker News",
+  "title": "Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents",
+  "url": "https://github.com/riseandignite/minimail",
+  "published": "2026-12-08T12:47:36+00:00",
+  "summary": "",
+  "score": 33
  },
  {
   "id": "1d57f0c6bde26bb9",
@@ -16458,7 +16458,7 @@
   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
   "published": "2026-12-08T15:34:23+00:00",
   "summary": "",
-  "score": 77
+  "score": 146
  },
  {
   "id": "168f06d5252834e2",
@@ -16503,6 +16503,78 @@
   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
   "published": "2026-12-08T17:00:00+00:00",
   "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva.",
+  "score": 0
+ },
+ {
+  "id": "32a73805d6620782",
+  "source": "OpenAI",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "published": "2026-12-08T18:00:00+00:00",
+  "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+  "score": 0
+ },
+ {
+  "id": "e76e2cccc9cdb5cb",
+  "source": "The Verge AI",
+  "title": "Canva\u2019s new AI agent can design across its entire platform",
+  "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+  "published": "2026-12-08T18:00:00+00:00",
+  "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "ae6e10d093871626",
+  "source": "Hacker News",
+  "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+  "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+  "published": "2026-12-08T18:09:27+00:00",
+  "summary": "",
+  "score": 551
+ },
+ {
+  "id": "4904b6c2b0b1d710",
+  "source": "The Verge AI",
+  "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
+  "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+  "published": "2026-12-08T18:21:20+00:00",
+  "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "a2c35f269a2ed2ac",
+  "source": "The Verge AI",
+  "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+  "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+  "published": "2026-12-08T19:40:46+00:00",
+  "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "c4d12c020c937e9f",
+  "source": "Hacker News",
+  "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+  "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "published": "2026-12-08T19:57:30+00:00",
+  "summary": "",
+  "score": 236
+ },
+ {
+  "id": "7f54199f24ceec73",
+  "source": "Hugging Face",
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "url": "https://huggingface.co/blog/allenai/specter3",
+  "published": "2026-12-08T20:06:21+00:00",
+  "summary": "",
+  "score": 0
+ },
+ {
+  "id": "e94cbfe696748877",
+  "source": "The Verge AI",
+  "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "published": "2026-12-08T21:31:00+00:00",
+  "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
   "score": 0
  }
 ]

@@ -1,6 +1,123 @@
 {
- "generated": "2026-12-08T17:35:13.465154+00:00",
+ "generated": "2026-12-09T03:05:05.196952+00:00",
  "stories": [
+  {
+   "id": "e94cbfe696748877",
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
+   "published": "2026-12-08T21:31:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+     "published": "2026-12-08T21:31:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "7f54199f24ceec73",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "summary": "",
+   "published": "2026-12-08T20:06:21+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/allenai/specter3",
+     "published": "2026-12-08T20:06:21+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "c4d12c020c937e9f",
+   "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+   "summary": "",
+   "published": "2026-12-08T19:57:30+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+     "published": "2026-12-08T19:57:30+00:00"
+    }
+   ],
+   "score": 6.72
+  },
+  {
+   "id": "cb8293f821d94f0d",
+   "title": "The DOJ says it\u2019s investigating Megaspeed",
+   "summary": "The Justice and Commerce Departments said that they are investigating Megaspeed, the Singapore-based data center company intertwined with the resignation of Nvidia CEO Jensen Huang, after reporting suggested an investigation had been halted last year. \"While we don't typically comment on ongoing investigations, it is in the public interest to provide the facts and address [\u2026]",
+   "published": "2026-12-08T19:40:46+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update",
+     "published": "2026-11-17T16:19:03+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+     "published": "2026-12-08T19:40:46+00:00"
+    }
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "4904b6c2b0b1d710",
+   "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
+   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [\u2026]",
+   "published": "2026-12-08T18:21:20+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+     "published": "2026-12-08T18:21:20+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "ae6e10d093871626",
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "summary": "",
+   "published": "2026-12-08T18:09:27+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+     "published": "2026-12-08T18:09:27+00:00"
+    }
+   ],
+   "score": 13.02
+  },
+  {
+   "id": "32a73805d6620782",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "published": "2026-12-08T18:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/vulnerability-response-with-ai",
+     "published": "2026-12-08T18:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "e76e2cccc9cdb5cb",
+   "title": "Canva\u2019s new AI agent can design across its entire platform",
+   "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [\u2026]",
+   "published": "2026-12-08T18:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+     "published": "2026-12-08T18:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
   {
    "id": "6beea8712156a3d5",
    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -93,7 +210,7 @@
      "published": "2026-12-08T15:34:23+00:00"
     }
    ],
-   "score": 3.54
+   "score": 4.92
   },
   {
    "id": "00e8920eed20fc3b",
@@ -124,8 +241,22 @@
    "score": 2.0
   },
   {
+   "id": "5f2a21e9819a681e",
+   "title": "Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents",
+   "summary": "",
+   "published": "2026-12-08T12:47:36+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/riseandignite/minimail",
+     "published": "2026-12-08T12:47:36+00:00"
+    }
+   ],
+   "score": 2.66
+  },
+  {
    "id": "719fb748b2d4e567",
-   "title": "Local LLM Development is here?",
+   "title": "Local LLM development is here?",
    "summary": "",
    "published": "2026-12-08T11:43:29+00:00",
    "sources": [
@@ -135,7 +266,7 @@
      "published": "2026-12-08T11:43:29+00:00"
     }
    ],
-   "score": 3.74
+   "score": 7.28
   },
   {
    "id": "f5057674b7581418",
@@ -147,6 +278,20 @@
      "name": "The Verge AI",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
      "published": "2026-12-08T11:35:34+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "cc87b25e86111816",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "published": "2026-12-08T08:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+     "published": "2026-12-08T08:00:00+00:00"
     }
    ],
    "score": 2.0
@@ -1513,7 +1658,7 @@
      "published": "2026-12-07T17:37:36+00:00"
     }
    ],
-   "score": 20.6
+   "score": 21.32
   },
   {
    "id": "d4327896f5ce6dfe",
@@ -1527,7 +1672,7 @@
      "published": "2026-12-07T15:39:06+00:00"
     }
    ],
-   "score": 11.26
+   "score": 11.62
   },
   {
    "id": "359cd52aceccb70d",
@@ -1602,7 +1747,7 @@
      "published": "2026-12-07T07:08:03+00:00"
     }
    ],
-   "score": 7.12
+   "score": 7.26
   },
   {
    "id": "dd995f433f891de6",
@@ -2977,7 +3122,7 @@
      "published": "2026-12-06T22:53:09+00:00"
     }
    ],
-   "score": 13.98
+   "score": 14.0
   },
   {
    "id": "4b3fac51bd36ec78",
@@ -3061,7 +3206,7 @@
      "published": "2026-12-06T13:36:11+00:00"
     }
    ],
-   "score": 24.5
+   "score": 24.68
   },
   {
    "id": "58b91e16b6757d58",
@@ -3075,7 +3220,7 @@
      "published": "2026-12-06T02:30:00+00:00"
     }
    ],
-   "score": 4.26
+   "score": 4.279999999999999
   },
   {
    "id": "f9c8f6bb2c9b4463",
@@ -3184,7 +3329,7 @@
      "published": "2026-12-05T17:24:50+00:00"
     }
    ],
-   "score": 49.16
+   "score": 49.22
   },
   {
    "id": "368beba93e28ac7b",
@@ -3315,7 +3460,7 @@
      "published": "2026-12-05T00:32:42+00:00"
     }
    ],
-   "score": 18.3
+   "score": 18.32
   },
   {
    "id": "7d5f5749e8da202c",
@@ -3329,7 +3474,7 @@
      "published": "2026-12-04T22:28:51+00:00"
     }
    ],
-   "score": 9.24
+   "score": 9.26
   },
   {
    "id": "a936d5da864b1141",
@@ -4648,7 +4793,7 @@
      "published": "2026-12-04T04:14:12+00:00"
     }
    ],
-   "score": 9.48
+   "score": 9.5
   },
   {
    "id": "6adc200fb4c45f2a",
@@ -4662,7 +4807,7 @@
      "published": "2026-12-04T00:55:48+00:00"
     }
    ],
-   "score": 19.76
+   "score": 19.8
   },
   {
    "id": "dbb2285f26a4166a",
@@ -4966,7 +5111,7 @@
      "published": "2026-12-03T11:34:14+00:00"
     }
    ],
-   "score": 5.92
+   "score": 5.9399999999999995
   },
   {
    "id": "73df32e1d0044056",
@@ -6208,7 +6353,7 @@
      "published": "2026-12-02T20:28:54+00:00"
     }
    ],
-   "score": 19.7
+   "score": 19.72
   },
   {
    "id": "f2921a4160401be4",
@@ -10578,7 +10723,7 @@
      "published": "2026-11-28T20:19:37+00:00"
     }
    ],
-   "score": 14.74
+   "score": 14.76
   },
   {
    "id": "bd10cfb9fbf65128",
@@ -20048,20 +20193,6 @@
    "score": 2.0
   },
   {
-   "id": "cb8293f821d94f0d",
-   "title": "The DOJ says it\u2019s investigating Megaspeed",
-   "summary": "The Justice and Commerce Departments said that they are investigating Megaspeed, the Singapore-based data center company intertwined with the resignation of Nvidia CEO Jensen Huang, after reporting suggested an investigation had been halted last year. \"While we don't typically comment on ongoing investigations, it is in the public interest to provide the facts and address [\u2026]",
-   "published": "2026-11-17T16:19:03+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update",
-     "published": "2026-11-17T16:19:03+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
    "id": "39e9943447463a62",
    "title": "Show HN: TrnRT \u2013 An open-source LLM inference engine for AWS Trainium",
    "summary": "",
@@ -23767,34 +23898,6 @@
     }
    ],
    "score": 4.52
-  },
-  {
-   "id": "041eb172e023ffb6",
-   "title": "How VistaPrint helps small businesses get the word out",
-   "summary": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out.",
-   "published": "2026-11-09T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/ads/customers/vistaprint",
-     "published": "2026-11-09T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "df19d1541d64dae5",
-   "title": "Tell HN: A flood of reports of Opus 5.5 being nerfed",
-   "summary": "",
-   "published": "2026-11-08T23:49:19+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50419019",
-     "published": "2026-11-08T23:49:19+00:00"
-    }
-   ],
-   "score": 2.64
   }
  ]
 }
