@@ -1,6 +1,348 @@
 {
- "generated": "2026-12-10T09:08:32.533122+00:00",
+ "generated": "2026-12-11T05:00:11.701927+00:00",
  "stories": [
+  {
+   "id": "d86e9e8183bb4da0",
+   "title": "An Anthropic AI tried to hide its thinking in a made-up language",
+   "summary": "",
+   "published": "2026-12-11T01:58:35+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
+     "published": "2026-12-11T01:58:35+00:00"
+    }
+   ],
+   "score": 2.92
+  },
+  {
+   "id": "f25beb4a6ff859c3",
+   "title": "Pretraining Data Can Play a Large Role in Misalignment",
+   "summary": "",
+   "published": "2026-12-11T01:42:06+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+     "published": "2026-12-11T01:42:06+00:00"
+    }
+   ],
+   "score": 3.92
+  },
+  {
+   "id": "fdcb2aed703afd5c",
+   "title": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [\u2026]",
+   "published": "2026-12-10T21:59:56+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+     "published": "2026-12-10T21:59:56+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "2b2bb87b4857660b",
+   "title": "The Nvidia scandal isn\u2019t slowing down",
+   "summary": "For years, Jensen Huang has had an almost unprecedented power to shape AI's advancement as Nvidia's CEO, cofounder, and president. As The Verge wrote last week, Nvidia's chips are \"the bedrock upon which advanced AI technology in the US is being built.\" Ever-increasing demand has consistently outpaced supply, leading AI CEOs to essentially bow at [\u2026]",
+   "published": "2026-12-10T21:28:16+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1031740/jensen-huang-nvidia-scandal-isnt-slowing-down",
+     "published": "2026-11-16T13:00:00+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
+     "published": "2026-11-23T22:09:26+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+     "published": "2026-12-03T23:15:00+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "published": "2026-12-10T21:28:16+00:00"
+    }
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "d02666a7309a68d7",
+   "title": "Google\u2019s new Gemini transcription models are built right into the app",
+   "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google.",
+   "published": "2026-12-10T19:29:32+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "published": "2026-12-10T19:29:32+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "d3aa48daa62df585",
+   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+   "summary": "",
+   "published": "2026-12-10T19:15:09+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+     "published": "2026-11-26T05:05:36+00:00"
+    },
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+     "published": "2026-12-10T19:15:09+00:00"
+    }
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "59b6da046898756c",
+   "title": "Cryptography for normies",
+   "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.",
+   "published": "2026-12-10T17:37:01+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+     "published": "2026-12-10T17:37:01+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "1bfd07aab824218a",
+   "title": "Accurate, robust transcription for real-world audio",
+   "summary": "",
+   "published": "2026-12-10T17:06:40+00:00",
+   "sources": [
+    {
+     "name": "Google DeepMind",
+     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+     "published": "2026-12-10T17:06:40+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "3502b40531a3c97f",
+   "title": "What 490k people told Anthropic they want from AI",
+   "summary": "",
+   "published": "2026-12-10T17:04:23+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+     "published": "2026-12-10T17:04:23+00:00"
+    }
+   ],
+   "score": 3.7800000000000002
+  },
+  {
+   "id": "d6611e3edd57f223",
+   "title": "New updates to SynthID Detector",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "published": "2026-12-10T17:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+     "published": "2026-12-10T17:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "6f49eb95de113634",
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code.",
+   "published": "2026-12-10T17:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+     "published": "2026-12-10T17:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "e3583bb0345f9a3d",
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+   "published": "2026-12-10T17:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+     "published": "2026-12-10T17:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "3f30a6934e72246f",
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "summary": "A barn in a grass field",
+   "published": "2026-12-10T16:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+     "published": "2026-12-10T16:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "cf110853a2fa5f53",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "summary": "",
+   "published": "2026-12-10T15:05:52+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+     "published": "2026-12-10T15:05:52+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "6038bf24f14a4bd6",
+   "title": "Investing in San Francisco",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "published": "2026-12-10T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/investing-in-san-francisco-housing",
+     "published": "2026-12-10T15:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "f85277cb2d32998b",
+   "title": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+   "summary": "Today, I\u2019m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic\u2019s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the [\u2026]",
+   "published": "2026-12-10T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+     "published": "2026-12-10T15:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "26704865ba4f1c54",
+   "title": "Honoring human rights defenders",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "published": "2026-12-10T14:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/honoring-human-rights-defenders",
+     "published": "2026-12-10T14:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "85003d960b91438f",
+   "title": "I wore Google\u2019s trendy new AI glasses for a week",
+   "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos.",
+   "published": "2026-12-10T14:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+     "published": "2026-12-10T14:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "59e896b56ef6c7f0",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "published": "2026-12-10T13:59:25+00:00",
+   "sources": [
+    {
+     "name": "Google DeepMind",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+     "published": "2026-12-10T13:59:25+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "869e6acd58c424da",
+   "title": "Additional privacy information for Australian users",
+   "summary": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users.",
+   "published": "2026-12-10T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/policies/au-privacy-information",
+     "published": "2026-12-10T12:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "99e0292001e9d048",
+   "title": "Ask HN: Where Is the AI Productivity?",
+   "summary": "",
+   "published": "2026-12-10T09:25:20+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50835699",
+     "published": "2026-12-10T09:25:20+00:00"
+    }
+   ],
+   "score": 2.74
+  },
+  {
+   "id": "2a964702e794a8be",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "summary": "",
+   "published": "2026-12-10T09:18:08+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+     "published": "2026-12-10T09:18:08+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "f21ee4ef23ad2b69",
+   "title": "Reconstructing molecular structures with AI",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "published": "2026-12-10T08:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+     "published": "2026-12-10T08:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
   {
    "id": "bdf46c0f4289f848",
    "title": "Disentangling Forgetting from Utility: Lightweight LLM Unlearning via Orthogonal Null-Space Projection",
@@ -1394,6 +1736,20 @@
    "score": 2.0
   },
   {
+   "id": "a0247ad4d97e8057",
+   "title": "The x86-64 levels do not match the hardware",
+   "summary": "",
+   "published": "2026-12-10T00:43:23+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+     "published": "2026-12-10T00:43:23+00:00"
+    }
+   ],
+   "score": 4.32
+  },
+  {
    "id": "4819570b9f88016c",
    "title": "Oil Wells Hidden in Plain Sight in L.A",
    "summary": "",
@@ -1405,7 +1761,49 @@
      "published": "2026-12-10T00:34:37+00:00"
     }
    ],
-   "score": 3.38
+   "score": 4.26
+  },
+  {
+   "id": "349bca1a08ccae47",
+   "title": "Phonon TTS now speaks 15 languages",
+   "summary": "",
+   "published": "2026-12-10T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/phonon-15-languages",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "f213d469e56914e6",
+   "title": "Accelerating Color\u2019s beta development with open models",
+   "summary": "",
+   "published": "2026-12-10T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/color-speech",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "3b535143f8aa33bc",
+   "title": "Open, Standardized Reporting for the EU AI Office\u2019s Harmful Manipulation Evaluations",
+   "summary": "",
+   "published": "2026-12-10T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
   },
   {
    "id": "550e879ddd76b94f",
@@ -1452,7 +1850,7 @@
      "published": "2026-12-09T21:50:25+00:00"
     }
    ],
-   "score": 4.74
+   "score": 5.16
   },
   {
    "id": "a4efc965a73762d7",
@@ -1466,7 +1864,7 @@
      "published": "2026-12-09T21:02:22+00:00"
     }
    ],
-   "score": 6.78
+   "score": 7.18
   },
   {
    "id": "4fd2cc89ad01d2aa",
@@ -1494,7 +1892,7 @@
      "published": "2026-12-09T18:43:50+00:00"
     }
    ],
-   "score": 20.76
+   "score": 24.58
   },
   {
    "id": "f9f30098e3a72872",
@@ -1508,7 +1906,7 @@
      "published": "2026-12-09T18:22:51+00:00"
     }
    ],
-   "score": 6.2
+   "score": 6.9
   },
   {
    "id": "f7dad23ebb3da7f5",
@@ -1550,7 +1948,7 @@
      "published": "2026-12-09T17:06:21+00:00"
     }
    ],
-   "score": 6.5
+   "score": 6.7
   },
   {
    "id": "ea9365aaf40a5383",
@@ -1634,7 +2032,7 @@
      "published": "2026-12-09T14:23:33+00:00"
     }
    ],
-   "score": 17.86
+   "score": 18.84
   },
   {
    "id": "967ee173229c6bb6",
@@ -2967,7 +3365,7 @@
      "published": "2026-12-08T19:57:30+00:00"
     }
    ],
-   "score": 11.98
+   "score": 12.1
   },
   {
    "id": "cb8293f821d94f0d",
@@ -3014,7 +3412,7 @@
      "published": "2026-12-08T18:09:27+00:00"
     }
    ],
-   "score": 13.76
+   "score": 13.84
   },
   {
    "id": "32a73805d6620782",
@@ -3178,7 +3576,7 @@
      "published": "2026-12-08T12:47:36+00:00"
     }
    ],
-   "score": 3.04
+   "score": 3.08
   },
   {
    "id": "719fb748b2d4e567",
@@ -3192,7 +3590,7 @@
      "published": "2026-12-08T11:43:29+00:00"
     }
    ],
-   "score": 11.98
+   "score": 12.18
   },
   {
    "id": "f5057674b7581418",
@@ -4380,6 +4778,20 @@
    "score": 2.0
   },
   {
+   "id": "4dbe8aecbbdb8c9f",
+   "title": "A better description of LSM trees",
+   "summary": "",
+   "published": "2026-12-07T19:28:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+     "published": "2026-12-07T19:28:19+00:00"
+    }
+   ],
+   "score": 3.92
+  },
+  {
    "id": "7c6e87c8ffebf590",
    "title": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
@@ -4433,7 +4845,7 @@
      "published": "2026-12-07T17:37:36+00:00"
     }
    ],
-   "score": 22.4
+   "score": 22.52
   },
   {
    "id": "d4327896f5ce6dfe",
@@ -4447,7 +4859,7 @@
      "published": "2026-12-07T15:39:06+00:00"
     }
    ],
-   "score": 12.0
+   "score": 12.1
   },
   {
    "id": "359cd52aceccb70d",
@@ -4517,7 +4929,7 @@
      "published": "2026-12-07T07:08:03+00:00"
     }
    ],
-   "score": 7.28
+   "score": 7.32
   },
   {
    "id": "dd995f433f891de6",
@@ -5728,7 +6140,7 @@
      "published": "2026-12-06T13:36:11+00:00"
     }
    ],
-   "score": 25.0
+   "score": 25.08
   },
   {
    "id": "58b91e16b6757d58",
@@ -5742,7 +6154,7 @@
      "published": "2026-12-06T02:30:00+00:00"
     }
    ],
-   "score": 4.279999999999999
+   "score": 4.3
   },
   {
    "id": "f9c8f6bb2c9b4463",
@@ -5784,7 +6196,7 @@
      "published": "2026-12-05T20:43:01+00:00"
     }
    ],
-   "score": 10.18
+   "score": 10.2
   },
   {
    "id": "aee7a0c119df9bdc",
@@ -5851,7 +6263,7 @@
      "published": "2026-12-05T17:24:50+00:00"
     }
    ],
-   "score": 49.28
+   "score": 49.3
   },
   {
    "id": "368beba93e28ac7b",
@@ -5865,7 +6277,7 @@
      "published": "2026-12-05T15:20:15+00:00"
     }
    ],
-   "score": 3.52
+   "score": 3.54
   },
   {
    "id": "726706c926d6a4b6",
@@ -5968,7 +6380,7 @@
      "published": "2026-12-05T01:56:13+00:00"
     }
    ],
-   "score": 11.280000000000001
+   "score": 11.3
   },
   {
    "id": "f85323e6db35d933",
@@ -5982,7 +6394,7 @@
      "published": "2026-12-05T00:32:42+00:00"
     }
    ],
-   "score": 18.34
+   "score": 18.36
   },
   {
    "id": "7d5f5749e8da202c",
@@ -5996,7 +6408,7 @@
      "published": "2026-12-04T22:28:51+00:00"
     }
    ],
-   "score": 9.26
+   "score": 9.280000000000001
   },
   {
    "id": "a936d5da864b1141",
@@ -6052,7 +6464,7 @@
      "published": "2026-12-04T19:32:35+00:00"
     }
    ],
-   "score": 5.720000000000001
+   "score": 5.74
   },
   {
    "id": "1cb78417896f91c9",
@@ -7296,30 +7708,6 @@
     }
    ],
    "score": 2.0
-  },
-  {
-   "id": "2b2bb87b4857660b",
-   "title": "The Nvidia scandal isn\u2019t slowing down",
-   "summary": "For years, Jensen Huang has had an almost unprecedented power to shape AI's advancement as Nvidia's CEO, cofounder, and president. As The Verge wrote last week, Nvidia's chips are \"the bedrock upon which advanced AI technology in the US is being built.\" Ever-increasing demand has consistently outpaced supply, leading AI CEOs to essentially bow at [\u2026]",
-   "published": "2026-12-03T23:15:00+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1031740/jensen-huang-nvidia-scandal-isnt-slowing-down",
-     "published": "2026-11-16T13:00:00+00:00"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-     "published": "2026-11-23T22:09:26+00:00"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-     "published": "2026-12-03T23:15:00+00:00"
-    }
-   ],
-   "score": 6.0
   },
   {
    "id": "dd6541651691b1f1",
@@ -8789,7 +9177,7 @@
      "published": "2026-12-02T20:28:54+00:00"
     }
    ],
-   "score": 19.74
+   "score": 19.76
   },
   {
    "id": "f2921a4160401be4",
@@ -11625,7 +12013,7 @@
      "published": "2026-11-30T18:49:06+00:00"
     }
    ],
-   "score": 8.3
+   "score": 8.32
   },
   {
    "id": "8ccbf7d917397cd6",
@@ -13752,20 +14140,6 @@
     }
    ],
    "score": 9.2
-  },
-  {
-   "id": "d3aa48daa62df585",
-   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "summary": "",
-   "published": "2026-11-26T05:05:36+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-     "published": "2026-11-26T05:05:36+00:00"
-    }
-   ],
-   "score": 2.0
   },
   {
    "id": "145b45c37f892f8a",
@@ -20814,16 +21188,11 @@
    "score": 2.0
   },
   {
-   "id": "6719652bbfeb0c04",
-   "title": "Anthropic to Seek $1.3T Valuation in IPO",
+   "id": "56c83c766ce13439",
+   "title": "Anthropic IPO",
    "summary": "",
    "published": "2026-11-18T23:30:09+00:00",
    "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.wsj.com/finance/stocks/anthropic-to-seek-1-3-trillion-valuation-in-ipo-8337b669",
-     "published": "2026-11-10T12:49:32+00:00"
-    },
     {
      "name": "Hacker News",
      "url": "https://ipo.anthropic.com/us/",
@@ -20835,7 +21204,7 @@
      "published": "2026-11-18T23:30:09+00:00"
     }
    ],
-   "score": 35.84
+   "score": 32.64
   },
   {
    "id": "b429cb510b698793",
@@ -20866,15 +21235,15 @@
    "score": 8.34
   },
   {
-   "id": "0b2e1c02de474f20",
-   "title": "Gemini 4 Carbon is now available",
+   "id": "4bad5afe01a19f79",
+   "title": "Introducing Gemini 4 Hydrogen",
    "summary": "",
    "published": "2026-11-18T21:35:43+00:00",
    "sources": [
     {
      "name": "Google DeepMind",
-     "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-     "published": "2026-11-10T16:03:47+00:00"
+     "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+     "published": "2026-11-12T18:00:50+00:00"
     },
     {
      "name": "Google DeepMind",
@@ -25111,20 +25480,6 @@
    "score": 2.94
   },
   {
-   "id": "4bad5afe01a19f79",
-   "title": "Introducing Gemini 4 Hydrogen",
-   "summary": "",
-   "published": "2026-11-12T18:00:50+00:00",
-   "sources": [
-    {
-     "name": "Google DeepMind",
-     "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-     "published": "2026-11-12T18:00:50+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
    "id": "459a57b4750adf48",
    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
    "summary": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
@@ -25526,300 +25881,6 @@
      "name": "Hugging Face",
      "url": "https://huggingface.co/blog/qvac/botpsy",
      "published": "2026-11-11T05:01:16+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "2855a6dd0b52b57a",
-   "title": "Show HN: Black Ops II statically recompiled to native ARM64 macOS",
-   "summary": "",
-   "published": "2026-11-11T04:56:47+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/adrbn/bo2-mac",
-     "published": "2026-11-11T04:56:47+00:00"
-    }
-   ],
-   "score": 5.08
-  },
-  {
-   "id": "8ca61cccea22d732",
-   "title": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
-   "summary": "",
-   "published": "2026-11-11T00:48:14+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus/",
-     "published": "2026-11-11T00:48:14+00:00"
-    }
-   ],
-   "score": 2.68
-  },
-  {
-   "id": "c0a7d49575128b5d",
-   "title": "LLMs Play Zachtronics' TIS-100",
-   "summary": "",
-   "published": "2026-11-11T00:37:05+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://tis-100.wincon.dev/",
-     "published": "2026-11-11T00:37:05+00:00"
-    }
-   ],
-   "score": 3.94
-  },
-  {
-   "id": "8c999d6885d24711",
-   "title": "JioStar\u2019s chief architect on AI discovery at 500M-user scale",
-   "summary": "JioStar\u2019s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
-   "published": "2026-11-11T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/jiostar-vijay-seshadri",
-     "published": "2026-11-11T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "d2296a64c0dc3b89",
-   "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-   "summary": "",
-   "published": "2026-11-11T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/token-pooling",
-     "published": "2026-11-11T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "9c66210f6a51f5ee",
-   "title": "The Surprising Effectiveness of Deleting Weights in LLM Post-Training",
-   "summary": "",
-   "published": "2026-11-10T22:44:49+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://arxiv.org/abs/2611.10866",
-     "published": "2026-11-10T22:44:49+00:00"
-    }
-   ],
-   "score": 2.62
-  },
-  {
-   "id": "ae3c6c28ceab44c4",
-   "title": "Tracking Anthropic-discovered vulnerabilities",
-   "summary": "",
-   "published": "2026-11-10T22:17:56+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
-     "published": "2026-11-10T22:17:56+00:00"
-    }
-   ],
-   "score": 11.22
-  },
-  {
-   "id": "ac5a661efbfd509d",
-   "title": "Gemini Intelligence: New features, on more devices",
-   "summary": "A man speaks into a phone. Text on the screen reads 'Gemini Intelligence'",
-   "published": "2026-11-10T19:00:00+00:00",
-   "sources": [
-    {
-     "name": "Google AI",
-     "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-     "published": "2026-11-10T19:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "03fce933b04b0d1b",
-   "title": "Businesses in ChatGPT \u2013 OpenAI",
-   "summary": "",
-   "published": "2026-11-10T18:10:40+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://openai.com/index/introducing-businesses-chatgpt/",
-     "published": "2026-11-10T18:10:40+00:00"
-    }
-   ],
-   "score": 2.76
-  },
-  {
-   "id": "3588ceed41552e46",
-   "title": "Work at the Frontier: AI's effect on freelance work",
-   "summary": "",
-   "published": "2026-11-10T18:02:54+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://openai.com/index/ai-effect-on-freelance-work",
-     "published": "2026-11-10T18:02:54+00:00"
-    }
-   ],
-   "score": 2.86
-  },
-  {
-   "id": "d760b43368eea2e7",
-   "title": "A rare glimpse inside the high-risk, high-reward Hormuz trade",
-   "summary": "",
-   "published": "2026-11-10T17:21:48+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.lloydslist.com/LL1158922/A-rare-glimpse-inside-the-highrisk-highreward-Hormuz-trade",
-     "published": "2026-11-10T17:21:48+00:00"
-    }
-   ],
-   "score": 4.140000000000001
-  },
-  {
-   "id": "9a6164117272b000",
-   "title": "TimeNet: Open-source data infrastructure for Temporal Foundation Models",
-   "summary": "",
-   "published": "2026-11-10T17:16:09+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/OpenTSLM/TimeNet",
-     "published": "2026-11-10T17:16:09+00:00"
-    }
-   ],
-   "score": 3.06
-  },
-  {
-   "id": "c5fffc8a0cbdc3d4",
-   "title": "We\u2019re bringing Adobe\u2019s creative and productivity tools closer to your everyday Google apps.",
-   "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini.",
-   "published": "2026-11-10T14:00:00+00:00",
-   "sources": [
-    {
-     "name": "Google AI",
-     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-     "published": "2026-11-10T14:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "8443aece1f924ab0",
-   "title": "Compress any LLM 3x in one click,near-lossless,in under 50 MB RAM",
-   "summary": "",
-   "published": "2026-11-10T13:51:51+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://neuracryption.com/research",
-     "published": "2026-11-10T13:51:51+00:00"
-    }
-   ],
-   "score": 2.68
-  },
-  {
-   "id": "155d33cae7267931",
-   "title": "Google Cloud launches Gemini for healthcare.",
-   "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout.",
-   "published": "2026-11-10T13:00:00+00:00",
-   "sources": [
-    {
-     "name": "Google AI",
-     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-     "published": "2026-11-10T13:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "252a67cf93cb8c8f",
-   "title": "Let over Lambda\u201350 Years of Lisp (2008)",
-   "summary": "",
-   "published": "2026-11-10T12:35:27+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://letoverlambda.com/",
-     "published": "2026-11-10T12:35:27+00:00"
-    }
-   ],
-   "score": 3.76
-  },
-  {
-   "id": "428ac4b42c0b5f39",
-   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-   "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal\u2019s core encryption.",
-   "published": "2026-11-10T12:02:28+00:00",
-   "sources": [
-    {
-     "name": "Google DeepMind",
-     "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-     "published": "2026-11-10T12:02:28+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "46ecb159c1535b09",
-   "title": "Helping caregivers use AI in everyday life",
-   "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-   "published": "2026-11-10T12:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-     "published": "2026-11-10T12:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "85a32fe1244f6425",
-   "title": "Anthropic launches roadshow for proposed initial public offering",
-   "summary": "",
-   "published": "2026-11-10T11:38:57+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.anthropic.com/news/roadshow-launch",
-     "published": "2026-11-10T11:38:57+00:00"
-    }
-   ],
-   "score": 2.62
-  },
-  {
-   "id": "51d2fad240453466",
-   "title": "Opening the datasets behind our AI weather models",
-   "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-   "published": "2026-11-10T11:13:04+00:00",
-   "sources": [
-    {
-     "name": "Google DeepMind",
-     "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-     "published": "2026-11-10T11:13:04+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "5ca4dc7b6d88cb31",
-   "title": "Introducing Businesses in ChatGPT",
-   "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-   "published": "2026-11-10T10:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/introducing-businesses-chatgpt",
-     "published": "2026-11-10T10:00:00+00:00"
     }
    ],
    "score": 2.0
