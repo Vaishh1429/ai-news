@@ -1,6 +1,39 @@
 {
- "generated": "2026-12-11T22:41:32.826598+00:00",
+ "generated": "2026-12-12T13:02:17.343865+00:00",
  "stories": [
+  {
+   "id": "c4d283eb67132a0e",
+   "title": "AI fan films have none of their low-budget predecessors\u2019 human charm",
+   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
+   "published": "2026-12-12T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+     "published": "2026-12-12T12:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "d6611e3edd57f223",
+   "title": "New updates to SynthID Detector",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "published": "2026-12-11T23:13:05+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+     "published": "2026-12-10T17:00:00+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+     "published": "2026-12-11T23:13:05+00:00"
+    }
+   ],
+   "score": 4.0
+  },
   {
    "id": "244a3e8cb4f170fa",
    "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
@@ -60,7 +93,7 @@
      "published": "2026-12-11T18:57:48+00:00"
     }
    ],
-   "score": 18.86
+   "score": 32.480000000000004
   },
   {
    "id": "b6eb3b962eace9aa",
@@ -88,7 +121,7 @@
      "published": "2026-12-11T17:12:56+00:00"
     }
    ],
-   "score": 4.98
+   "score": 6.24
   },
   {
    "id": "34b91454b0bcf045",
@@ -158,7 +191,7 @@
      "published": "2026-12-11T12:28:05+00:00"
     }
    ],
-   "score": 36.1
+   "score": 42.24
   },
   {
    "id": "27d1cb96a513b7d6",
@@ -172,7 +205,7 @@
      "published": "2026-12-11T09:13:04+00:00"
     }
    ],
-   "score": 4.38
+   "score": 4.46
   },
   {
    "id": "c5732a93a8de8dd0",
@@ -1526,7 +1559,7 @@
      "published": "2026-12-11T01:58:35+00:00"
     }
    ],
-   "score": 12.2
+   "score": 12.52
   },
   {
    "id": "f25beb4a6ff859c3",
@@ -1540,7 +1573,7 @@
      "published": "2026-12-11T01:42:06+00:00"
     }
    ],
-   "score": 6.92
+   "score": 7.0
   },
   {
    "id": "e9e709dd7903baff",
@@ -1701,20 +1734,6 @@
     }
    ],
    "score": 3.9
-  },
-  {
-   "id": "d6611e3edd57f223",
-   "title": "New updates to SynthID Detector",
-   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-   "published": "2026-12-10T17:00:00+00:00",
-   "sources": [
-    {
-     "name": "Google AI",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-     "published": "2026-12-10T17:00:00+00:00"
-    }
-   ],
-   "score": 2.0
   },
   {
    "id": "6f49eb95de113634",
@@ -3253,7 +3272,7 @@
      "published": "2026-12-09T21:02:22+00:00"
     }
    ],
-   "score": 7.26
+   "score": 7.28
   },
   {
    "id": "4fd2cc89ad01d2aa",
@@ -3281,7 +3300,7 @@
      "published": "2026-12-09T18:43:50+00:00"
     }
    ],
-   "score": 24.86
+   "score": 25.0
   },
   {
    "id": "f9f30098e3a72872",
@@ -4738,7 +4757,7 @@
      "published": "2026-12-08T18:09:27+00:00"
     }
    ],
-   "score": 13.84
+   "score": 13.86
   },
   {
    "id": "32a73805d6620782",
@@ -4988,16 +5007,11 @@
     },
     {
      "name": "arXiv cs.LG",
-     "url": "https://arxiv.org/abs/2612.06690",
-     "published": "2026-12-07T05:00:00+00:00"
-    },
-    {
-     "name": "arXiv cs.LG",
      "url": "https://arxiv.org/abs/2612.08429",
      "published": "2026-12-08T05:00:00+00:00"
     }
    ],
-   "score": 6.0
+   "score": 4.0
   },
   {
    "id": "fa1bed81f1cca149",
@@ -6176,7 +6190,7 @@
      "published": "2026-12-07T17:37:36+00:00"
     }
    ],
-   "score": 22.56
+   "score": 22.58
   },
   {
    "id": "d4327896f5ce6dfe",
@@ -6190,7 +6204,7 @@
      "published": "2026-12-07T15:39:06+00:00"
     }
    ],
-   "score": 12.12
+   "score": 12.14
   },
   {
    "id": "359cd52aceccb70d",
@@ -6928,6 +6942,20 @@
    "score": 2.0
   },
   {
+   "id": "9c77f8405c609e90",
+   "title": "Bridging the Gap Between Predictiveness and Steerability on Verifiable Tasks",
+   "summary": "arXiv:2612.06690v1 Announce Type: new Abstract: Activation steering usually builds its vector from activation statistics, such as the mean difference between activations on successful and failed outputs, on the premise that a direction that predicts success will also produce it. On the verifiable tasks we study, this premise often fails: directions built from activation statistics yield little imp",
+   "published": "2026-12-07T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.06690",
+     "published": "2026-12-07T05:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
    "id": "e3e19c2198f986e9",
    "title": "Conflict-Aware Neuro-Symbolic Fusion for Interpretable Multi-Omics Cancer Prognosis",
    "summary": "arXiv:2612.06695v1 Announce Type: new Abstract: Multimodal cancer prognosis integrates molecular and histopathological evidence, yet disagreement between modality-specific predictions remains poorly characterised. We present a conflict-aware neuro-symbolic framework to quantify patient-level disagreement, examine its biological associations, and assess constrained refinement.",
@@ -7650,7 +7678,7 @@
      "published": "2026-12-05T13:36:57+00:00"
     }
    ],
-   "score": 4.220000000000001
+   "score": 4.24
   },
   {
    "id": "fde640dfb22ccd82",
@@ -15344,7 +15372,7 @@
      "published": "2026-11-26T14:44:22+00:00"
     }
    ],
-   "score": 8.280000000000001
+   "score": 8.3
   },
   {
    "id": "02a088434703556c",
@@ -21216,11 +21244,21 @@
    "score": 13.6
   },
   {
-   "id": "d0946e26531ae61b",
-   "title": "Anthropic starts trading on Wall Street",
+   "id": "909b75797cd1319b",
+   "title": "Anthropic prices initial public offering",
    "summary": "Anthropic has officially gone public. It began trading on the Nasdaq under the ticker symbol \"ANT\" at $111.50 per share, up from its initial $83 per share price that put company's value at around $1.5 trillion.",
    "published": "2026-11-19T17:02:40+00:00",
    "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+     "published": "2026-11-18T23:30:09+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50562528",
+     "published": "2026-11-19T16:47:32+00:00"
+    },
     {
      "name": "The Verge AI",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
@@ -21232,7 +21270,7 @@
      "published": "2026-11-19T17:02:40+00:00"
     }
    ],
-   "score": 26.94
+   "score": 40.18
   },
   {
    "id": "c3e7758a237362e2",
@@ -21247,20 +21285,6 @@
     }
    ],
    "score": 2.0
-  },
-  {
-   "id": "2a92e8f73fe8e796",
-   "title": "Anthropic (ANT) stock lists at nearly $2T valuation",
-   "summary": "",
-   "published": "2026-11-19T16:47:32+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50562528",
-     "published": "2026-11-19T16:47:32+00:00"
-    }
-   ],
-   "score": 2.7800000000000002
   },
   {
    "id": "5d7ae07855bb5adc",
@@ -22386,25 +22410,6 @@
     }
    ],
    "score": 2.0
-  },
-  {
-   "id": "56c83c766ce13439",
-   "title": "Anthropic IPO",
-   "summary": "",
-   "published": "2026-11-18T23:30:09+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://ipo.anthropic.com/us/",
-     "published": "2026-11-12T11:46:41+00:00"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-     "published": "2026-11-18T23:30:09+00:00"
-    }
-   ],
-   "score": 32.64
   },
   {
    "id": "b429cb510b698793",
@@ -26790,104 +26795,6 @@
     }
    ],
    "score": 83.2
-  },
-  {
-   "id": "90d79223706ea3ab",
-   "title": "Gondola doubles revenue as its team builds more with Codex",
-   "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer\u2019s output by 50% and ChatGPT simplifying daily work.",
-   "published": "2026-11-12T12:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/customer-stories/gondola",
-     "published": "2026-11-12T12:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "0990939c7d6ea9f7",
-   "title": "Holiday Extras is rethinking what it can build with Codex",
-   "summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
-   "published": "2026-11-12T09:30:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-     "published": "2026-11-12T09:30:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "302bae7e66a483fc",
-   "title": "Torrents are perfect for model distribution",
-   "summary": "",
-   "published": "2026-11-12T07:20:22+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://pirateface.co/articles/every-ai-model-should-be-a-torrent",
-     "published": "2026-11-12T07:20:22+00:00"
-    }
-   ],
-   "score": 2.76
-  },
-  {
-   "id": "b06379671ede1f62",
-   "title": "Supporting research on AI and children\u2019s safety",
-   "summary": "OpenAI commits $2 million to research on AI and children\u2019s safety. The work supports shared tools to measure risks and opportunities for young people.",
-   "published": "2026-11-12T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/children-first-declaration",
-     "published": "2026-11-12T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "f28f90d2895a812c",
-   "title": "Gilbert + Tobin rethinks the business of law with AI",
-   "summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
-   "published": "2026-11-12T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-     "published": "2026-11-12T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "56dac742ff29ffe2",
-   "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-   "summary": "",
-   "published": "2026-11-12T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/3d-lora-finetuning",
-     "published": "2026-11-12T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "a045ec708b22e25e",
-   "title": "ChatGPT Ads increases its market presence in 44 countries",
-   "summary": "Aleph selected as ChatGPT Ads\u2019 exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies",
-   "published": "2026-11-12T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-     "published": "2026-11-12T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
   }
  ]
 }

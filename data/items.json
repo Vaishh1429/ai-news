@@ -1,77 +1,5 @@
 [
  {
-  "id": "b06379671ede1f62",
-  "source": "OpenAI",
-  "title": "Supporting research on AI and children\u2019s safety",
-  "url": "https://openai.com/index/children-first-declaration",
-  "published": "2026-11-12T00:00:00+00:00",
-  "summary": "OpenAI commits $2 million to research on AI and children\u2019s safety. The work supports shared tools to measure risks and opportunities for young people.",
-  "score": 0
- },
- {
-  "id": "f28f90d2895a812c",
-  "source": "OpenAI",
-  "title": "Gilbert + Tobin rethinks the business of law with AI",
-  "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-  "published": "2026-11-12T00:00:00+00:00",
-  "summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
-  "score": 0
- },
- {
-  "id": "56dac742ff29ffe2",
-  "source": "Hugging Face",
-  "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-  "url": "https://huggingface.co/blog/3d-lora-finetuning",
-  "published": "2026-11-12T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "a045ec708b22e25e",
-  "source": "OpenAI",
-  "title": "ChatGPT Ads increases its market presence in 44 countries",
-  "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-  "published": "2026-11-12T00:00:00+00:00",
-  "summary": "Aleph selected as ChatGPT Ads\u2019 exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies",
-  "score": 0
- },
- {
-  "id": "302bae7e66a483fc",
-  "source": "Hacker News",
-  "title": "Torrents are perfect for model distribution",
-  "url": "https://pirateface.co/articles/every-ai-model-should-be-a-torrent",
-  "published": "2026-11-12T07:20:22+00:00",
-  "summary": "",
-  "score": 38
- },
- {
-  "id": "0990939c7d6ea9f7",
-  "source": "OpenAI",
-  "title": "Holiday Extras is rethinking what it can build with Codex",
-  "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-  "published": "2026-11-12T09:30:00+00:00",
-  "summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
-  "score": 0
- },
- {
-  "id": "56c83c766ce13439",
-  "source": "Hacker News",
-  "title": "Anthropic IPO",
-  "url": "https://ipo.anthropic.com/us/",
-  "published": "2026-11-12T11:46:41+00:00",
-  "summary": "",
-  "score": 1009
- },
- {
-  "id": "90d79223706ea3ab",
-  "source": "OpenAI",
-  "title": "Gondola doubles revenue as its team builds more with Codex",
-  "url": "https://openai.com/business/customer-stories/gondola",
-  "published": "2026-11-12T12:00:00+00:00",
-  "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer\u2019s output by 50% and ChatGPT simplifying daily work.",
-  "score": 0
- },
- {
   "id": "8e60012da5d1451a",
   "source": "Hacker News",
   "title": "Jensen Huang resigns",
@@ -8718,7 +8646,7 @@
   "url": "http://themouseless.dev/vim/",
   "published": "2026-11-26T14:44:22+00:00",
   "summary": "",
-  "score": 314
+  "score": 315
  },
  {
   "id": "4fdce5f029afb0e4",
@@ -14109,7 +14037,7 @@
   "url": "https://kidger.site/thoughts/just-know-stuff/",
   "published": "2026-12-05T13:36:57+00:00",
   "summary": "",
-  "score": 111
+  "score": 112
  },
  {
   "id": "42f748cf326e1ba4",
@@ -15063,7 +14991,7 @@
   "url": "https://news.ycombinator.com/item?id=50796504",
   "published": "2026-12-07T15:39:06+00:00",
   "summary": "",
-  "score": 506
+  "score": 507
  },
  {
   "id": "86eb71a1d8c1e5ce",
@@ -15072,7 +15000,7 @@
   "url": "https://news.ycombinator.com/item?id=50797973",
   "published": "2026-12-07T17:37:36+00:00",
   "summary": "",
-  "score": 1028
+  "score": 1029
  },
  {
   "id": "be4a6b22ba43fe0b",
@@ -15981,7 +15909,7 @@
   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
   "published": "2026-12-08T18:09:27+00:00",
   "summary": "",
-  "score": 592
+  "score": 593
  },
  {
   "id": "4904b6c2b0b1d710",
@@ -16908,7 +16836,7 @@
   "url": "https://twitter.com/i/trending/2130681329087906197",
   "published": "2026-12-09T18:43:50+00:00",
   "summary": "",
-  "score": 1143
+  "score": 1150
  },
  {
   "id": "4fd2cc89ad01d2aa",
@@ -16926,7 +16854,7 @@
   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
   "published": "2026-12-09T21:02:22+00:00",
   "summary": "",
-  "score": 263
+  "score": 264
  },
  {
   "id": "7f620094f3e091db",
@@ -17943,7 +17871,7 @@
   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
   "published": "2026-12-11T01:42:06+00:00",
   "summary": "",
-  "score": 246
+  "score": 250
  },
  {
   "id": "d86e9e8183bb4da0",
@@ -17961,7 +17889,7 @@
   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
   "published": "2026-12-11T01:58:35+00:00",
   "summary": "",
-  "score": 510
+  "score": 526
  },
  {
   "id": "a593e3028c84c2e8",
@@ -18699,7 +18627,7 @@
   "url": "https://www.anthropic.com/news/risk-report-updates",
   "published": "2026-12-11T09:13:04+00:00",
   "summary": "",
-  "score": 119
+  "score": 123
  },
  {
   "id": "c1f06581091989c2",
@@ -18708,7 +18636,7 @@
   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
   "published": "2026-12-11T12:28:05+00:00",
   "summary": "",
-  "score": 1705
+  "score": 2012
  },
  {
   "id": "2e75e39e5d59c7fc",
@@ -18753,7 +18681,7 @@
   "url": "https://arxiv.org/abs/2509.24372",
   "published": "2026-12-11T17:12:56+00:00",
   "summary": "",
-  "score": 149
+  "score": 212
  },
  {
   "id": "b6eb3b962eace9aa",
@@ -18771,7 +18699,7 @@
   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
   "published": "2026-12-11T18:57:48+00:00",
   "summary": "",
-  "score": 843
+  "score": 1524
  },
  {
   "id": "a0beaac744c1327e",
@@ -18799,5 +18727,23 @@
   "published": "2026-12-11T21:12:51+00:00",
   "summary": "",
   "score": 43
+ },
+ {
+  "id": "1c8aad50fffc5ec1",
+  "source": "The Verge AI",
+  "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "published": "2026-12-11T23:13:05+00:00",
+  "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "c4d283eb67132a0e",
+  "source": "The Verge AI",
+  "title": "AI fan films have none of their low-budget predecessors\u2019 human charm",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+  "published": "2026-12-12T12:00:00+00:00",
+  "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
+  "score": 0
  }
 ]
