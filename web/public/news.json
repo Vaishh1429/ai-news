@@ -1,6 +1,20 @@
 {
- "generated": "2026-12-13T05:47:02.807538+00:00",
+ "generated": "2026-12-13T20:39:19.413355+00:00",
  "stories": [
+  {
+   "id": "d80592ee5eb63a91",
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "summary": "",
+   "published": "2026-12-13T19:06:06+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+     "published": "2026-12-13T19:06:06+00:00"
+    }
+   ],
+   "score": 4.66
+  },
   {
    "id": "2ad5f6db6efd4a70",
    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
@@ -18,7 +32,7 @@
      "published": "2026-12-12T22:48:46+00:00"
     }
    ],
-   "score": 11.96
+   "score": 12.08
   },
   {
    "id": "02c2a0890221bc37",
@@ -32,7 +46,7 @@
      "published": "2026-12-12T22:26:36+00:00"
     }
    ],
-   "score": 3.1
+   "score": 3.34
   },
   {
    "id": "838f173754f37c1b",
@@ -46,7 +60,7 @@
      "published": "2026-12-12T21:00:02+00:00"
     }
    ],
-   "score": 5.0600000000000005
+   "score": 6.04
   },
   {
    "id": "1221b6ac423178de",
@@ -74,7 +88,7 @@
      "published": "2026-12-12T18:43:23+00:00"
     }
    ],
-   "score": 3.3200000000000003
+   "score": 3.4
   },
   {
    "id": "672f85fba0411bbb",
@@ -88,7 +102,7 @@
      "published": "2026-12-12T18:11:14+00:00"
     }
    ],
-   "score": 12.46
+   "score": 14.18
   },
   {
    "id": "be3cd8a1227feda5",
@@ -149,7 +163,7 @@
      "published": "2026-12-11T22:04:24+00:00"
     }
    ],
-   "score": 3.8600000000000003
+   "score": 4.0600000000000005
   },
   {
    "id": "244a3e8cb4f170fa",
@@ -210,7 +224,7 @@
      "published": "2026-12-11T18:57:48+00:00"
     }
    ],
-   "score": 36.42
+   "score": 36.78
   },
   {
    "id": "b6eb3b962eace9aa",
@@ -238,7 +252,7 @@
      "published": "2026-12-11T17:12:56+00:00"
     }
    ],
-   "score": 6.46
+   "score": 6.48
   },
   {
    "id": "34b91454b0bcf045",
@@ -308,7 +322,7 @@
      "published": "2026-12-11T12:28:05+00:00"
     }
    ],
-   "score": 43.66
+   "score": 43.78
   },
   {
    "id": "27d1cb96a513b7d6",
@@ -322,7 +336,7 @@
      "published": "2026-12-11T09:13:04+00:00"
     }
    ],
-   "score": 4.5
+   "score": 4.52
   },
   {
    "id": "c5732a93a8de8dd0",
@@ -1676,7 +1690,7 @@
      "published": "2026-12-11T01:58:35+00:00"
     }
    ],
-   "score": 12.74
+   "score": 12.8
   },
   {
    "id": "f25beb4a6ff859c3",
@@ -1850,7 +1864,7 @@
      "published": "2026-12-10T17:04:23+00:00"
     }
    ],
-   "score": 3.9
+   "score": 3.94
   },
   {
    "id": "6f49eb95de113634",
@@ -2004,7 +2018,7 @@
      "published": "2026-12-10T09:25:20+00:00"
     }
    ],
-   "score": 2.76
+   "score": 2.7800000000000002
   },
   {
    "id": "2a964702e794a8be",
@@ -3417,7 +3431,7 @@
      "published": "2026-12-09T18:43:50+00:00"
     }
    ],
-   "score": 25.08
+   "score": 25.1
   },
   {
    "id": "f9f30098e3a72872",
@@ -3557,7 +3571,7 @@
      "published": "2026-12-09T14:23:33+00:00"
     }
    ],
-   "score": 18.98
+   "score": 19.0
   },
   {
    "id": "967ee173229c6bb6",
@@ -5052,7 +5066,7 @@
      "published": "2026-12-08T11:43:29+00:00"
     }
    ],
-   "score": 12.22
+   "score": 12.24
   },
   {
    "id": "f5057674b7581418",
@@ -6312,7 +6326,7 @@
      "published": "2026-12-07T17:37:36+00:00"
     }
    ],
-   "score": 22.58
+   "score": 22.62
   },
   {
    "id": "d4327896f5ce6dfe",
@@ -6326,7 +6340,7 @@
      "published": "2026-12-07T15:39:06+00:00"
     }
    ],
-   "score": 12.18
+   "score": 12.22
   },
   {
    "id": "359cd52aceccb70d",
@@ -7875,7 +7889,7 @@
      "published": "2026-12-04T22:01:24+00:00"
     }
    ],
-   "score": 6.92
+   "score": 6.94
   },
   {
    "id": "f893e76357e926d2",
@@ -9099,7 +9113,7 @@
      "published": "2026-12-04T00:55:48+00:00"
     }
    ],
-   "score": 19.8
+   "score": 19.82
   },
   {
    "id": "dbb2285f26a4166a",
@@ -13368,7 +13382,7 @@
      "published": "2026-11-30T21:27:13+00:00"
     }
    ],
-   "score": 9.879999999999999
+   "score": 9.9
   },
   {
    "id": "abd4926eaff0987e",
@@ -18591,25 +18605,15 @@
    "score": 3.44
   },
   {
-   "id": "627c324df106de1b",
-   "title": "What\u2019s really at stake in the Jensen Huang saga",
-   "summary": "One part of the saga surrounding Nvidia CEO Jensen Huang ended on Thursday, when Huang resigned from his position at the top of AI's most important company. But in the coming weeks and months, a much bigger story may be about to unfold.",
+   "id": "bd7cc537cd570a59",
+   "title": "Nvidia\u2019s board is reportedly \u2018not considering\u2019 hiring Jensen Huang back",
+   "summary": "Nvidia's board of directors \"isn't considering\" having Jensen Huang return as CEO, according to a report from CNBC. A source tells the outlet the board \"is focused on an investigation into Huang, and is not in discussions to bring him back.\" Since Huang's resignation last week, tech executives, along with current and former Nvidia employees, [\u2026]",
    "published": "2026-11-23T22:10:32+00:00",
    "sources": [
     {
      "name": "The Verge AI",
-     "url": "https://www.theverge.com/podcast/1032866/jensen-huang-nvidia-china-trump-vergecast",
-     "published": "2026-11-13T14:47:16+00:00"
-    },
-    {
-     "name": "The Verge AI",
      "url": "https://www.theverge.com/tech/1034501/nvidia-board-jensen-huang-not-bringing-back",
      "published": "2026-11-16T18:43:35+00:00"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
-     "published": "2026-11-16T23:17:34+00:00"
     },
     {
      "name": "The Verge AI",
@@ -18618,16 +18622,11 @@
     },
     {
      "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-     "published": "2026-11-23T19:57:18+00:00"
-    },
-    {
-     "name": "The Verge AI",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
      "published": "2026-11-23T22:10:32+00:00"
     }
    ],
-   "score": 12.0
+   "score": 6.0
   },
   {
    "id": "7e689a2455fd0b6d",
@@ -18712,6 +18711,25 @@
     }
    ],
    "score": 2.0
+  },
+  {
+   "id": "a59424729711a810",
+   "title": "Tech leaders are convinced that Jensen Huang\u2019s exit was a plot against him",
+   "summary": "Jensen Huang's stunning resignation from Nvidia after more than 33 years has sent shockwaves throughout the tech industry. Now prominent figures are calling for Huang's reinstatement, and many are also hopping on board with a theory spreading throughout Silicon Valley: that the scandal is the result of a plot against the former CEO.",
+   "published": "2026-11-23T19:57:18+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
+     "published": "2026-11-16T23:17:34+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
+     "published": "2026-11-23T19:57:18+00:00"
+    }
+   ],
+   "score": 4.0
   },
   {
    "id": "786a4f32021c11f8",
@@ -25336,23 +25354,18 @@
    "score": 2.0
   },
   {
-   "id": "5bf4951adbe9698d",
-   "title": "Introducing ChatGPT Wallet",
-   "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
+   "id": "25ab9fc0359754cb",
+   "title": "ChatGPT Wallet",
+   "summary": "",
    "published": "2026-11-16T15:17:56+00:00",
    "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/introducing-chatgpt-wallet",
-     "published": "2026-11-13T15:00:00+00:00"
-    },
     {
      "name": "Hacker News",
      "url": "https://openai.com/index/introducing-chatgpt-wallet/",
      "published": "2026-11-16T15:17:56+00:00"
     }
    ],
-   "score": 4.92
+   "score": 2.92
   },
   {
    "id": "7cc4bd0d8db8c788",
@@ -26629,104 +26642,6 @@
      "name": "The Verge AI",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
      "published": "2026-11-13T20:45:10+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "2427bacb74a96b4b",
-   "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-   "summary": "",
-   "published": "2026-11-13T18:00:39+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-     "published": "2026-11-13T18:00:39+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "d6f57ed8e4d13470",
-   "title": "OpenAI disbands its robotics team as its general models start running robots",
-   "summary": "",
-   "published": "2026-11-13T17:55:23+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
-     "published": "2026-11-13T17:55:23+00:00"
-    }
-   ],
-   "score": 5.62
-  },
-  {
-   "id": "8400bdfe1e2afd49",
-   "title": "XYBench: Helping with the problem behind the question",
-   "summary": "",
-   "published": "2026-11-13T17:02:35+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/allenai/xybench",
-     "published": "2026-11-13T17:02:35+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "05e9c023f427304e",
-   "title": "Amodei Says AI Will Cure Cancer in a Decade. Doctors Are Skeptical",
-   "summary": "",
-   "published": "2026-11-13T14:34:13+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.businessinsider.com/dario-amodei-anthropic-cancer-cure-ipo-roadshow-backlash-doctors-2026-11",
-     "published": "2026-11-13T14:34:13+00:00"
-    }
-   ],
-   "score": 2.68
-  },
-  {
-   "id": "40e78db6601d46e6",
-   "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-   "summary": "",
-   "published": "2026-11-13T14:05:22+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-     "published": "2026-11-13T14:05:22+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "cd9d1a105b69dd29",
-   "title": "Claude\u2019s Duet agent is a little neurotic and surprisingly helpful",
-   "summary": "Normally, the products I test don't offer to help me write up my experience with them. Duet is different.",
-   "published": "2026-11-13T14:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on",
-     "published": "2026-11-13T14:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "d1318183fe172893",
-   "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-   "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-   "published": "2026-11-13T08:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/customer-stories/shield",
-     "published": "2026-11-13T08:00:00+00:00"
     }
    ],
    "score": 2.0

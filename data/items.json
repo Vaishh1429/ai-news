@@ -1,86 +1,5 @@
 [
  {
-  "id": "d1318183fe172893",
-  "source": "OpenAI",
-  "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-  "url": "https://openai.com/business/customer-stories/shield",
-  "published": "2026-11-13T08:00:00+00:00",
-  "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-  "score": 0
- },
- {
-  "id": "cd9d1a105b69dd29",
-  "source": "The Verge AI",
-  "title": "Claude\u2019s Duet agent is a little neurotic and surprisingly helpful",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on",
-  "published": "2026-11-13T14:00:00+00:00",
-  "summary": "Normally, the products I test don't offer to help me write up my experience with them. Duet is different.",
-  "score": 0
- },
- {
-  "id": "40e78db6601d46e6",
-  "source": "Hugging Face",
-  "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-  "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-  "published": "2026-11-13T14:05:22+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "05e9c023f427304e",
-  "source": "Hacker News",
-  "title": "Amodei Says AI Will Cure Cancer in a Decade. Doctors Are Skeptical",
-  "url": "https://www.businessinsider.com/dario-amodei-anthropic-cancer-cure-ipo-roadshow-backlash-doctors-2026-11",
-  "published": "2026-11-13T14:34:13+00:00",
-  "summary": "",
-  "score": 34
- },
- {
-  "id": "627c324df106de1b",
-  "source": "The Verge AI",
-  "title": "What\u2019s really at stake in the Jensen Huang saga",
-  "url": "https://www.theverge.com/podcast/1032866/jensen-huang-nvidia-china-trump-vergecast",
-  "published": "2026-11-13T14:47:16+00:00",
-  "summary": "One part of the saga surrounding Nvidia CEO Jensen Huang ended on Thursday, when Huang resigned from his position at the top of AI's most important company. But in the coming weeks and months, a much bigger story may be about to unfold.",
-  "score": 0
- },
- {
-  "id": "5bf4951adbe9698d",
-  "source": "OpenAI",
-  "title": "Introducing ChatGPT Wallet",
-  "url": "https://openai.com/index/introducing-chatgpt-wallet",
-  "published": "2026-11-13T15:00:00+00:00",
-  "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-  "score": 0
- },
- {
-  "id": "8400bdfe1e2afd49",
-  "source": "Hugging Face",
-  "title": "XYBench: Helping with the problem behind the question",
-  "url": "https://huggingface.co/blog/allenai/xybench",
-  "published": "2026-11-13T17:02:35+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "d6f57ed8e4d13470",
-  "source": "Hacker News",
-  "title": "OpenAI disbands its robotics team as its general models start running robots",
-  "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
-  "published": "2026-11-13T17:55:23+00:00",
-  "summary": "",
-  "score": 181
- },
- {
-  "id": "2427bacb74a96b4b",
-  "source": "Hugging Face",
-  "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-  "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-  "published": "2026-11-13T18:00:39+00:00",
-  "summary": "",
-  "score": 0
- },
- {
   "id": "951c84561943a913",
   "source": "The Verge AI",
   "title": "ChatGPT Wallet lets OpenAI\u2019s Dots agents make purchases for you",
@@ -10149,7 +10068,7 @@
   "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
   "published": "2026-11-30T21:27:13+00:00",
   "summary": "",
-  "score": 394
+  "score": 395
  },
  {
   "id": "e093bb0035b60f22",
@@ -13002,7 +12921,7 @@
   "url": "https://drawsolve.com/blog/building-with-ai",
   "published": "2026-12-04T00:55:48+00:00",
   "summary": "",
-  "score": 890
+  "score": 891
  },
  {
   "id": "0f95fa92ee4c8daa",
@@ -13848,7 +13767,7 @@
   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
   "published": "2026-12-04T22:01:24+00:00",
   "summary": "",
-  "score": 246
+  "score": 247
  },
  {
   "id": "7d5f5749e8da202c",
@@ -14874,7 +14793,7 @@
   "url": "https://news.ycombinator.com/item?id=50796504",
   "published": "2026-12-07T15:39:06+00:00",
   "summary": "",
-  "score": 509
+  "score": 511
  },
  {
   "id": "86eb71a1d8c1e5ce",
@@ -14883,7 +14802,7 @@
   "url": "https://news.ycombinator.com/item?id=50797973",
   "published": "2026-12-07T17:37:36+00:00",
   "summary": "",
-  "score": 1029
+  "score": 1031
  },
  {
   "id": "be4a6b22ba43fe0b",
@@ -15684,7 +15603,7 @@
   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
   "published": "2026-12-08T11:43:29+00:00",
   "summary": "",
-  "score": 511
+  "score": 512
  },
  {
   "id": "5f2a21e9819a681e",
@@ -16620,7 +16539,7 @@
   "url": "https://news.ycombinator.com/item?id=50822944",
   "published": "2026-12-09T14:23:33+00:00",
   "summary": "",
-  "score": 849
+  "score": 850
  },
  {
   "id": "05cea067717200d7",
@@ -16719,7 +16638,7 @@
   "url": "https://twitter.com/i/trending/2130681329087906197",
   "published": "2026-12-09T18:43:50+00:00",
   "summary": "",
-  "score": 1154
+  "score": 1155
  },
  {
   "id": "4fd2cc89ad01d2aa",
@@ -17556,7 +17475,7 @@
   "url": "https://news.ycombinator.com/item?id=50835699",
   "published": "2026-12-10T09:25:20+00:00",
   "summary": "",
-  "score": 38
+  "score": 39
  },
  {
   "id": "869e6acd58c424da",
@@ -17664,7 +17583,7 @@
   "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
   "published": "2026-12-10T17:04:23+00:00",
   "summary": "",
-  "score": 95
+  "score": 97
  },
  {
   "id": "1bfd07aab824218a",
@@ -17772,7 +17691,7 @@
   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
   "published": "2026-12-11T01:58:35+00:00",
   "summary": "",
-  "score": 537
+  "score": 540
  },
  {
   "id": "a593e3028c84c2e8",
@@ -18510,7 +18429,7 @@
   "url": "https://www.anthropic.com/news/risk-report-updates",
   "published": "2026-12-11T09:13:04+00:00",
   "summary": "",
-  "score": 125
+  "score": 126
  },
  {
   "id": "c1f06581091989c2",
@@ -18519,7 +18438,7 @@
   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
   "published": "2026-12-11T12:28:05+00:00",
   "summary": "",
-  "score": 2083
+  "score": 2089
  },
  {
   "id": "2e75e39e5d59c7fc",
@@ -18564,7 +18483,7 @@
   "url": "https://arxiv.org/abs/2509.24372",
   "published": "2026-12-11T17:12:56+00:00",
   "summary": "",
-  "score": 223
+  "score": 224
  },
  {
   "id": "b6eb3b962eace9aa",
@@ -18582,7 +18501,7 @@
   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
   "published": "2026-12-11T18:57:48+00:00",
   "summary": "",
-  "score": 1721
+  "score": 1739
  },
  {
   "id": "a0beaac744c1327e",
@@ -18618,7 +18537,7 @@
   "url": "https://news.ycombinator.com/item?id=50859956",
   "published": "2026-12-11T22:04:24+00:00",
   "summary": "",
-  "score": 93
+  "score": 103
  },
  {
   "id": "1c8aad50fffc5ec1",
@@ -18654,7 +18573,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
   "published": "2026-12-12T18:11:14+00:00",
   "summary": "",
-  "score": 523
+  "score": 609
  },
  {
   "id": "1ef8b3daf4d5f40b",
@@ -18663,7 +18582,7 @@
   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
   "published": "2026-12-12T18:43:23+00:00",
   "summary": "",
-  "score": 66
+  "score": 70
  },
  {
   "id": "1221b6ac423178de",
@@ -18681,7 +18600,7 @@
   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
   "published": "2026-12-12T21:00:02+00:00",
   "summary": "",
-  "score": 153
+  "score": 202
  },
  {
   "id": "2ad5f6db6efd4a70",
@@ -18690,7 +18609,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
   "published": "2026-12-12T21:35:37+00:00",
   "summary": "",
-  "score": 115
+  "score": 121
  },
  {
   "id": "02c2a0890221bc37",
@@ -18699,7 +18618,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
   "published": "2026-12-12T22:26:36+00:00",
   "summary": "",
-  "score": 55
+  "score": 67
  },
  {
   "id": "05e71a1c0e213c28",
@@ -18709,5 +18628,14 @@
   "published": "2026-12-12T22:48:46+00:00",
   "summary": "",
   "score": 283
+ },
+ {
+  "id": "d80592ee5eb63a91",
+  "source": "Hacker News",
+  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "published": "2026-12-13T19:06:06+00:00",
+  "summary": "",
+  "score": 133
  }
 ]
