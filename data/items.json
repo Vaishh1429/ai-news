@@ -1,122 +1,5 @@
 [
  {
-  "id": "8e60012da5d1451a",
-  "source": "Hacker News",
-  "title": "Jensen Huang resigns",
-  "url": "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
-  "published": "2026-11-12T13:52:29+00:00",
-  "summary": "",
-  "score": 4060
- },
- {
-  "id": "5e16e201bbf4a5e4",
-  "source": "Hacker News",
-  "title": "20 Years of Pyrolog",
-  "url": "https://pypy.org/posts/2026/11/20-years-of-pyrolog.html",
-  "published": "2026-11-12T14:15:28+00:00",
-  "summary": "",
-  "score": 84
- },
- {
-  "id": "2bda7e0ad642bbec",
-  "source": "Hacker News",
-  "title": "30 years of Internet transfers with curl",
-  "url": "https://daniel.haxx.se/blog/2026/11/11/30-years-of-internet-transfers-with-curl/",
-  "published": "2026-11-12T14:31:32+00:00",
-  "summary": "",
-  "score": 42
- },
- {
-  "id": "6edaf29caa3e204c",
-  "source": "Hacker News",
-  "title": "I'm making LLMs work on small and old devices",
-  "url": "https://github.com/hyperionaidev/smolmaxxing/",
-  "published": "2026-11-12T15:23:10+00:00",
-  "summary": "",
-  "score": 486
- },
- {
-  "id": "089e249fb74d4122",
-  "source": "Hacker News",
-  "title": "Show HN: Apron Chat Protocol",
-  "url": "https://apron.chat/",
-  "published": "2026-11-12T16:52:31+00:00",
-  "summary": "",
-  "score": 66
- },
- {
-  "id": "98be2f67e679f7ff",
-  "source": "Hacker News",
-  "title": "AWS Lambda Web Functions keep billing memory ~7 minutes after the last request",
-  "url": "https://www.easel.sh/blog/lambda-web-functions-idle-memory",
-  "published": "2026-11-12T16:59:26+00:00",
-  "summary": "",
-  "score": 83
- },
- {
-  "id": "217499e0c25837fd",
-  "source": "Hacker News",
-  "title": "Show HN: Kapso \u2013 Iterative learning from enterprise data",
-  "url": "https://news.ycombinator.com/item?id=50471281",
-  "published": "2026-11-12T17:51:23+00:00",
-  "summary": "",
-  "score": 61
- },
- {
-  "id": "459a57b4750adf48",
-  "source": "Google AI",
-  "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-  "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-  "published": "2026-11-12T18:00:00+00:00",
-  "summary": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
-  "score": 0
- },
- {
-  "id": "4bad5afe01a19f79",
-  "source": "Google DeepMind",
-  "title": "Introducing Gemini 4 Hydrogen",
-  "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-  "published": "2026-11-12T18:00:50+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "738a5d1c3403d4b9",
-  "source": "Hacker News",
-  "title": "Distributed Ray Tracer",
-  "url": "https://ray.hatchet.run",
-  "published": "2026-11-12T19:06:23+00:00",
-  "summary": "",
-  "score": 47
- },
- {
-  "id": "a88bddb17214a029",
-  "source": "Hugging Face",
-  "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-  "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-  "published": "2026-11-12T19:07:35+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "5b0f73df89a6e310",
-  "source": "OpenAI",
-  "title": "How Amplitude ships product improvements in 1\u20132 days with OpenAI",
-  "url": "https://openai.com/business/customer-stories/amplitude",
-  "published": "2026-11-12T20:00:00+00:00",
-  "summary": "Built primarily on OpenAI models, Amplitude\u2019s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-  "score": 0
- },
- {
-  "id": "07356858caea4ddc",
-  "source": "MIT Tech Review AI",
-  "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-  "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-  "published": "2026-11-12T20:16:24+00:00",
-  "summary": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview on Thursday, even while an industry group claimed they were \u201cpotentially infeasible.\u201d Foster, a Democrat who serves on the Committee on\u2026",
-  "score": 0
- },
- {
   "id": "d1318183fe172893",
   "source": "OpenAI",
   "title": "Shield helps technicians hand off legacy portal work with OpenAI",
@@ -11148,7 +11031,7 @@
   "url": "https://www.argmin.net/p/cryptopocalypse",
   "published": "2026-12-01T15:37:49+00:00",
   "summary": "",
-  "score": 786
+  "score": 787
  },
  {
   "id": "bf788f7212a3f890",
@@ -14154,7 +14037,7 @@
   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
   "published": "2026-12-06T13:36:11+00:00",
   "summary": "",
-  "score": 1159
+  "score": 1162
  },
  {
   "id": "87d1cf356f2bc1e8",
@@ -14199,7 +14082,7 @@
   "url": "https://vectoral.com/blog/llm-honeypot-network",
   "published": "2026-12-06T20:02:17+00:00",
   "summary": "",
-  "score": 119
+  "score": 120
  },
  {
   "id": "597141b7e5cc75ae",
@@ -14991,7 +14874,7 @@
   "url": "https://news.ycombinator.com/item?id=50796504",
   "published": "2026-12-07T15:39:06+00:00",
   "summary": "",
-  "score": 507
+  "score": 509
  },
  {
   "id": "86eb71a1d8c1e5ce",
@@ -15909,7 +15792,7 @@
   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
   "published": "2026-12-08T18:09:27+00:00",
   "summary": "",
-  "score": 593
+  "score": 594
  },
  {
   "id": "4904b6c2b0b1d710",
@@ -16737,7 +16620,7 @@
   "url": "https://news.ycombinator.com/item?id=50822944",
   "published": "2026-12-09T14:23:33+00:00",
   "summary": "",
-  "score": 847
+  "score": 849
  },
  {
   "id": "05cea067717200d7",
@@ -16827,7 +16710,7 @@
   "url": "https://elm-lang.org/news/proofs-for-free",
   "published": "2026-12-09T18:22:51+00:00",
   "summary": "",
-  "score": 246
+  "score": 249
  },
  {
   "id": "5f4091683812d8c6",
@@ -16836,7 +16719,7 @@
   "url": "https://twitter.com/i/trending/2130681329087906197",
   "published": "2026-12-09T18:43:50+00:00",
   "summary": "",
-  "score": 1150
+  "score": 1154
  },
  {
   "id": "4fd2cc89ad01d2aa",
@@ -16854,7 +16737,7 @@
   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
   "published": "2026-12-09T21:02:22+00:00",
   "summary": "",
-  "score": 264
+  "score": 265
  },
  {
   "id": "7f620094f3e091db",
@@ -16926,7 +16809,7 @@
   "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
   "published": "2026-12-10T00:43:23+00:00",
   "summary": "",
-  "score": 138
+  "score": 146
  },
  {
   "id": "c33b33e73e250f26",
@@ -17871,7 +17754,7 @@
   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
   "published": "2026-12-11T01:42:06+00:00",
   "summary": "",
-  "score": 250
+  "score": 251
  },
  {
   "id": "d86e9e8183bb4da0",
@@ -17889,7 +17772,7 @@
   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
   "published": "2026-12-11T01:58:35+00:00",
   "summary": "",
-  "score": 526
+  "score": 537
  },
  {
   "id": "a593e3028c84c2e8",
@@ -18627,7 +18510,7 @@
   "url": "https://www.anthropic.com/news/risk-report-updates",
   "published": "2026-12-11T09:13:04+00:00",
   "summary": "",
-  "score": 123
+  "score": 125
  },
  {
   "id": "c1f06581091989c2",
@@ -18636,7 +18519,7 @@
   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
   "published": "2026-12-11T12:28:05+00:00",
   "summary": "",
-  "score": 2012
+  "score": 2083
  },
  {
   "id": "2e75e39e5d59c7fc",
@@ -18681,7 +18564,7 @@
   "url": "https://arxiv.org/abs/2509.24372",
   "published": "2026-12-11T17:12:56+00:00",
   "summary": "",
-  "score": 212
+  "score": 223
  },
  {
   "id": "b6eb3b962eace9aa",
@@ -18699,7 +18582,7 @@
   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
   "published": "2026-12-11T18:57:48+00:00",
   "summary": "",
-  "score": 1524
+  "score": 1721
  },
  {
   "id": "a0beaac744c1327e",
@@ -18729,6 +18612,15 @@
   "score": 43
  },
  {
+  "id": "3b1a8741b8ddc1c0",
+  "source": "Hacker News",
+  "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+  "url": "https://news.ycombinator.com/item?id=50859956",
+  "published": "2026-12-11T22:04:24+00:00",
+  "summary": "",
+  "score": 93
+ },
+ {
   "id": "1c8aad50fffc5ec1",
   "source": "The Verge AI",
   "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
@@ -18745,5 +18637,77 @@
   "published": "2026-12-12T12:00:00+00:00",
   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
   "score": 0
+ },
+ {
+  "id": "be3cd8a1227feda5",
+  "source": "The Verge AI",
+  "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
+  "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+  "published": "2026-12-12T17:24:57+00:00",
+  "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "672f85fba0411bbb",
+  "source": "Hacker News",
+  "title": "The abc conjecture [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+  "published": "2026-12-12T18:11:14+00:00",
+  "summary": "",
+  "score": 523
+ },
+ {
+  "id": "1ef8b3daf4d5f40b",
+  "source": "Hacker News",
+  "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+  "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+  "published": "2026-12-12T18:43:23+00:00",
+  "summary": "",
+  "score": 66
+ },
+ {
+  "id": "1221b6ac423178de",
+  "source": "The Verge AI",
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "published": "2026-12-12T19:13:02+00:00",
+  "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+  "score": 0
+ },
+ {
+  "id": "838f173754f37c1b",
+  "source": "Hacker News",
+  "title": "OpenAI reportedly sees major revenue slowdown",
+  "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+  "published": "2026-12-12T21:00:02+00:00",
+  "summary": "",
+  "score": 153
+ },
+ {
+  "id": "2ad5f6db6efd4a70",
+  "source": "Hacker News",
+  "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+  "published": "2026-12-12T21:35:37+00:00",
+  "summary": "",
+  "score": 115
+ },
+ {
+  "id": "02c2a0890221bc37",
+  "source": "Hacker News",
+  "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+  "published": "2026-12-12T22:26:36+00:00",
+  "summary": "",
+  "score": 55
+ },
+ {
+  "id": "05e71a1c0e213c28",
+  "source": "Hacker News",
+  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+  "url": "https://math.mit.edu/~drew/erh/",
+  "published": "2026-12-12T22:48:46+00:00",
+  "summary": "",
+  "score": 283
  }
 ]
