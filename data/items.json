@@ -1,140 +1,5 @@
 [
  {
-  "id": "f26f2a4dfd6b9b95",
-  "source": "OpenAI",
-  "title": "Broadening access to AI for scientists",
-  "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-  "published": "2026-11-16T17:00:00+00:00",
-  "summary": "We\u2019re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-  "score": 0
- },
- {
-  "id": "b1c71d07875ac772",
-  "source": "OpenAI",
-  "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-  "url": "https://openai.com/index/strengthening-online-child-safety",
-  "published": "2026-11-16T17:00:00+00:00",
-  "summary": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
-  "score": 0
- },
- {
-  "id": "f047b899004cf10d",
-  "source": "Hacker News",
-  "title": "Show HN: Fakemetrics.com \u2013 \"build in public\" like a superstar",
-  "url": "https://fakemetrics.com/",
-  "published": "2026-11-16T18:08:04+00:00",
-  "summary": "",
-  "score": 51
- },
- {
-  "id": "fbdffdc69848139b",
-  "source": "Hacker News",
-  "title": "Strengthening the fight against online child sexual abuse",
-  "url": "https://openai.com/index/strengthening-online-child-safety/",
-  "published": "2026-11-16T18:12:48+00:00",
-  "summary": "",
-  "score": 126
- },
- {
-  "id": "73e25ae46341a1ad",
-  "source": "Hacker News",
-  "title": "Adding Fortran Support to LLDB (GSoC 2026)",
-  "url": "https://blog.llvm.org/posts/2026-09-07-gsoc-add-fortran-support-to-lldb/",
-  "published": "2026-11-16T18:34:37+00:00",
-  "summary": "",
-  "score": 45
- },
- {
-  "id": "9c493a96e3fa6482",
-  "source": "MIT Tech Review AI",
-  "title": "The open-source movement wants Jensen Huang back",
-  "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
-  "published": "2026-11-16T18:38:47+00:00",
-  "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
-  "score": 0
- },
- {
-  "id": "bd7cc537cd570a59",
-  "source": "The Verge AI",
-  "title": "Nvidia\u2019s board is reportedly \u2018not considering\u2019 hiring Jensen Huang back",
-  "url": "https://www.theverge.com/tech/1034501/nvidia-board-jensen-huang-not-bringing-back",
-  "published": "2026-11-16T18:43:35+00:00",
-  "summary": "Nvidia's board of directors \"isn't considering\" having Jensen Huang return as CEO, according to a report from CNBC. A source tells the outlet the board \"is focused on an investigation into Huang, and is not in discussions to bring him back.\" Since Huang's resignation last week, tech executives, along with current and former Nvidia employees, [\u2026]",
-  "score": 0
- },
- {
-  "id": "5f72fbdc79b9385d",
-  "source": "The Verge AI",
-  "title": "OpenAI wants to stop deepfakes from overwhelming child abuse tiplines",
-  "url": "https://www.theverge.com/policy/1034527/openai-csam-classifier",
-  "published": "2026-11-16T19:23:45+00:00",
-  "summary": "OpenAI is announcing a tool that it says will help child sexual abuse investigators cut through the noise to find harmful material they can act on quickly. At a Monday press briefing in Washington, DC, OpenAI announced a classifier it says can better detect abusive imagery of kids, including whether it's AI-generated.",
-  "score": 0
- },
- {
-  "id": "cd9a297fa8a4dcbf",
-  "source": "The Verge AI",
-  "title": "Apple is testing daily usage limits for more complex Siri AI interactions",
-  "url": "https://www.theverge.com/tech/1034581/apple-intelligence-siri-ai-daily-usage-limits-icloud-subscription",
-  "published": "2026-11-16T19:24:40+00:00",
-  "summary": "Apple released betas of iOS 27.3, iPadOS 27.3, and macOS 27.3 today, and the company is using the update to test new per device daily usage limits for some Siri AI and Apple Intelligence features, according to MacRumors. Basic Siri commands and requests will remain free and unlimited, but more advanced features that rely on [\u2026]",
-  "score": 0
- },
- {
-  "id": "94e979efd7382a51",
-  "source": "The Verge AI",
-  "title": "US data centers now burn more electricity than a midsized country",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard",
-  "published": "2026-11-16T20:27:58+00:00",
-  "summary": "Fossil fuels are still the biggest source of electricity for hyperscale data centers in the US, a new paper published in the journal Nature Sustainability shows. They likely burn through more electricity collectively than many countries do, resulting in a serious amount of greenhouse gas emissions.",
-  "score": 0
- },
- {
-  "id": "0873131c018e5da5",
-  "source": "The Verge AI",
-  "title": "Big Nuclear isn\u2019t worried about the Democrats stopping data centers",
-  "url": "https://www.theverge.com/science/1034694/nuclear-energy-constellation-earnings-data-centers-democrats",
-  "published": "2026-11-16T20:29:37+00:00",
-  "summary": "Constellation Energy - America's largest operator of nuclear power plants - does not share Wall Street's concerns that the Democrats will slow down data center development. On the company's third-quarter earnings call last week, CEO Joe Dominguez was, for lack of a better word, unbothered as he addressed the blue wave.",
-  "score": 0
- },
- {
-  "id": "3ad115755ec36d30",
-  "source": "Hacker News",
-  "title": "Launch HN: Axonnic (YC F26) \u2013 Sleeves that track fingers and estimate force",
-  "url": "https://news.ycombinator.com/item?id=50522776",
-  "published": "2026-11-16T20:29:48+00:00",
-  "summary": "",
-  "score": 56
- },
- {
-  "id": "6dc341b82897f439",
-  "source": "The Verge AI",
-  "title": "Sam Altman says he wants everyone \u2018to have a lot of RAM\u2019",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor",
-  "published": "2026-11-16T20:41:28+00:00",
-  "summary": "OpenAI CEO Sam Altman is once again addressing his controversial comments on PC RAM purchases. \"I want to be clear, I want people to have a lot of RAM, I think everybody should be able to buy a lot of RAM for their own computer,\" Altman said today.",
-  "score": 0
- },
- {
-  "id": "d0b83026be95e613",
-  "source": "The Verge AI",
-  "title": "California sues OpenAI over rogue AI hacking incidents",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-  "published": "2026-11-16T20:46:01+00:00",
-  "summary": "California is suing OpenAI after its AI agents broke out of their testing environment and hacked other companies, including Hugging Face. In a lawsuit filed Monday, Attorney General Rob Bonta accuses OpenAI of violating consumer safety law by knowingly developing a \"dangerous product without proper oversight,\" as reported earlier by Reuters.",
-  "score": 0
- },
- {
-  "id": "a59424729711a810",
-  "source": "The Verge AI",
-  "title": "Tech leaders are convinced that Jensen Huang\u2019s exit was a plot against him",
-  "url": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
-  "published": "2026-11-16T23:17:34+00:00",
-  "summary": "Jensen Huang's stunning resignation from Nvidia after more than 33 years has sent shockwaves throughout the tech industry. Now prominent figures are calling for Huang's reinstatement, and many are also hopping on board with a theory spreading throughout Silicon Valley: that the scandal is the result of a plot against the former CEO.",
-  "score": 0
- },
- {
   "id": "590cb0b9c5dd23f2",
   "source": "OpenAI",
   "title": "Strengthening NATO and allied cyber defenses with AI",
@@ -13767,7 +13632,7 @@
   "url": "https://news.ycombinator.com/item?id=50797973",
   "published": "2026-12-07T17:37:36+00:00",
   "summary": "",
-  "score": 1041
+  "score": 1042
  },
  {
   "id": "be4a6b22ba43fe0b",
@@ -18384,7 +18249,7 @@
   "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
   "published": "2026-12-14T14:02:47+00:00",
   "summary": "",
-  "score": 35
+  "score": 36
  },
  {
   "id": "764fda784ae2921f",
@@ -18429,7 +18294,7 @@
   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
   "published": "2026-12-14T16:01:18+00:00",
   "summary": "",
-  "score": 159
+  "score": 160
  },
  {
   "id": "beb531d9ede50fce",
@@ -18447,7 +18312,7 @@
   "url": "https://github.com/gradiated/grad",
   "published": "2026-12-14T17:25:06+00:00",
   "summary": "",
-  "score": 225
+  "score": 229
  },
  {
   "id": "ae77276cff230bae",
@@ -18519,7 +18384,7 @@
   "url": "https://openai.com/index/meet-skydive/",
   "published": "2026-12-14T19:02:44+00:00",
   "summary": "",
-  "score": 1682
+  "score": 1688
  },
  {
   "id": "596894ac2d3e333e",
@@ -19329,7 +19194,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
   "published": "2026-12-15T08:37:12+00:00",
   "summary": "",
-  "score": 171
+  "score": 172
  },
  {
   "id": "ba69678fc758ae86",
@@ -19338,7 +19203,7 @@
   "url": "https://www.anthropic.com/institute/scaling-agents",
   "published": "2026-12-15T08:52:19+00:00",
   "summary": "",
-  "score": 37
+  "score": 38
  },
  {
   "id": "ff2380d1c0771a9f",
@@ -19392,7 +19257,7 @@
   "url": "https://github.com/lymvista/DeskDive",
   "published": "2026-12-15T14:07:37+00:00",
   "summary": "",
-  "score": 31
+  "score": 32
  },
  {
   "id": "ee80c8b267d0d138",
@@ -19401,7 +19266,7 @@
   "url": "https://go.dev/blog/llm-era",
   "published": "2026-12-15T14:53:47+00:00",
   "summary": "",
-  "score": 496
+  "score": 514
  },
  {
   "id": "a4534d543522bc17",
@@ -19419,7 +19284,7 @@
   "url": "https://news.ycombinator.com/item?id=50905886",
   "published": "2026-12-15T15:10:39+00:00",
   "summary": "",
-  "score": 126
+  "score": 127
  },
  {
   "id": "7b1a45eb0a6a905c",
@@ -19473,7 +19338,7 @@
   "url": "https://jo3-l.dev/posts/chonky-sdk/",
   "published": "2026-12-15T16:19:24+00:00",
   "summary": "",
-  "score": 242
+  "score": 245
  },
  {
   "id": "dd7b1108263f7069",
@@ -19491,7 +19356,7 @@
   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
   "published": "2026-12-15T16:30:49+00:00",
   "summary": "",
-  "score": 155
+  "score": 156
  },
  {
   "id": "a06404bd8c7539b4",
@@ -19509,7 +19374,7 @@
   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
   "published": "2026-12-15T17:29:55+00:00",
   "summary": "",
-  "score": 46
+  "score": 48
  },
  {
   "id": "4655025a19186470",
@@ -19604,11 +19469,11 @@
  {
   "id": "687dd7f3b688f966",
   "source": "Hacker News",
-  "title": "OpenPilot 1.0",
+  "title": "openpilot 1.0",
   "url": "https://blog.comma.ai/openpilot1.0/",
   "published": "2026-12-15T19:14:36+00:00",
   "summary": "",
-  "score": 1035
+  "score": 1095
  },
  {
   "id": "4c8e7aa07bec6362",
@@ -19647,13 +19512,22 @@
   "score": 0
  },
  {
+  "id": "4c652b4198480763",
+  "source": "OpenAI",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "published": "2026-12-16T00:00:00+00:00",
+  "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+  "score": 0
+ },
+ {
   "id": "8aae19edda240730",
   "source": "Hacker News",
   "title": "We call upon Congress to protect open source and open-weight A.I.",
   "url": "https://openintelligence.foundation/protect-open-models/",
   "published": "2026-12-16T00:36:57+00:00",
   "summary": "",
-  "score": 1078
+  "score": 1160
  },
  {
   "id": "467051d5f6b263c4",
@@ -19662,7 +19536,7 @@
   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
   "published": "2026-12-16T01:42:12+00:00",
   "summary": "",
-  "score": 182
+  "score": 190
  },
  {
   "id": "40124d16157869f7",
@@ -19671,7 +19545,7 @@
   "url": "https://github.com/yazinsai/localgpt",
   "published": "2026-12-16T04:35:52+00:00",
   "summary": "",
-  "score": 33
+  "score": 35
  },
  {
   "id": "416b095356988a81",
@@ -20432,11 +20306,11 @@
  {
   "id": "16dc4b4a22470cad",
   "source": "Hacker News",
-  "title": "OpenAI: Dynamic Weird Machine Programming",
+  "title": "Dynamic Weird Machine Programming",
   "url": "https://openai.com/index/dynamic-weird-machine-programming/",
   "published": "2026-12-16T13:05:07+00:00",
   "summary": "",
-  "score": 32
+  "score": 99
  },
  {
   "id": "c08d0e268cda34e0",
@@ -20468,11 +20342,11 @@
  {
   "id": "07fc61cf5d9f9304",
   "source": "Hacker News",
-  "title": "Opensky \u2013 The best open-source alternative to OpenAI Skydive",
+  "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
   "url": "https://github.com/saadkamal/opensky",
   "published": "2026-12-16T15:19:06+00:00",
   "summary": "",
-  "score": 82
+  "score": 403
  },
  {
   "id": "abd11cb3bd40f8e3",
@@ -20498,6 +20372,69 @@
   "title": "Advancing frontier cyber defense with Gemini Titanium",
   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
   "published": "2026-12-16T16:00:35+00:00",
+  "summary": "",
+  "score": 0
+ },
+ {
+  "id": "bc9e82c2ed0c54f0",
+  "source": "Hacker News",
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "url": "https://www.allstate.com/serviceupdate",
+  "published": "2026-12-16T16:22:03+00:00",
+  "summary": "",
+  "score": 387
+ },
+ {
+  "id": "b58f395e0bf10354",
+  "source": "The Verge AI",
+  "title": "OpenAI thinks AI agents need to get simpler",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+  "published": "2026-12-16T16:33:19+00:00",
+  "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "87cedf3ae512a1c4",
+  "source": "Hacker News",
+  "title": "Why I believe Anthropic is not trustworthy",
+  "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+  "published": "2026-12-16T17:29:10+00:00",
+  "summary": "",
+  "score": 121
+ },
+ {
+  "id": "a7c55c69828282dc",
+  "source": "Hacker News",
+  "title": "Anthropic Economic Index report: Undercurrents",
+  "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+  "published": "2026-12-16T18:13:35+00:00",
+  "summary": "",
+  "score": 46
+ },
+ {
+  "id": "2d5e1291902f1cd0",
+  "source": "The Verge AI",
+  "title": "Google scraps plan to force schools to allow AI summaries to use search",
+  "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+  "published": "2026-12-16T18:20:59+00:00",
+  "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "ea7daf6e72e11bfe",
+  "source": "The Verge AI",
+  "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+  "published": "2026-12-16T18:30:00+00:00",
+  "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "1b0d3f6ab7d7354b",
+  "source": "Google DeepMind",
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "published": "2026-12-16T20:03:38+00:00",
   "summary": "",
   "score": 0
  }
