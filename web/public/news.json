@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:39:09.585313+00:00",
+ "generated": "2026-12-17T03:57:51.310413+00:00",
  "stories": [
   {
    "id": "1b0d3f6ab7d7354b",
@@ -69,7 +69,7 @@
      "published": "2026-12-16T17:29:10+00:00"
     }
    ],
-   "score": 4.42
+   "score": 4.54
   },
   {
    "id": "b58f395e0bf10354",
@@ -97,7 +97,7 @@
      "published": "2026-12-16T16:22:03+00:00"
     }
    ],
-   "score": 9.74
+   "score": 10.9
   },
   {
    "id": "49d14c1f92e54aec",
@@ -149,7 +149,7 @@
      "published": "2026-12-16T15:19:06+00:00"
     }
    ],
-   "score": 12.7
+   "score": 13.78
   },
   {
    "id": "c2431685fe9b92cf",
@@ -205,7 +205,7 @@
      "published": "2026-12-16T13:05:07+00:00"
     }
    ],
-   "score": 3.98
+   "score": 4.02
   },
   {
    "id": "466db88afb323358",
@@ -1616,7 +1616,7 @@
      "published": "2026-12-16T04:35:52+00:00"
     }
    ],
-   "score": 2.7
+   "score": 2.7800000000000002
   },
   {
    "id": "467051d5f6b263c4",
@@ -1630,7 +1630,7 @@
      "published": "2026-12-16T01:42:12+00:00"
     }
    ],
-   "score": 5.8
+   "score": 5.859999999999999
   },
   {
    "id": "8aae19edda240730",
@@ -1644,7 +1644,7 @@
      "published": "2026-12-16T00:36:57+00:00"
     }
    ],
-   "score": 25.2
+   "score": 25.48
   },
   {
    "id": "bab42aca1526c7eb",
@@ -1733,7 +1733,7 @@
      "published": "2026-12-15T19:14:36+00:00"
     }
    ],
-   "score": 23.9
+   "score": 24.08
   },
   {
    "id": "4afa42db7b1f7a2c",
@@ -1915,7 +1915,7 @@
      "published": "2026-12-15T16:30:49+00:00"
     }
    ],
-   "score": 5.12
+   "score": 5.16
   },
   {
    "id": "dd7b1108263f7069",
@@ -1943,7 +1943,7 @@
      "published": "2026-12-15T16:19:24+00:00"
     }
    ],
-   "score": 6.9
+   "score": 6.92
   },
   {
    "id": "ee0c297df332f2fd",
@@ -2004,7 +2004,7 @@
      "published": "2026-12-15T15:15:41+00:00"
     }
    ],
-   "score": 9.26
+   "score": 9.32
   },
   {
    "id": "7b1a45eb0a6a905c",
@@ -2032,7 +2032,7 @@
      "published": "2026-12-15T15:10:39+00:00"
     }
    ],
-   "score": 4.54
+   "score": 4.5600000000000005
   },
   {
    "id": "a4534d543522bc17",
@@ -2060,7 +2060,7 @@
      "published": "2026-12-15T14:53:47+00:00"
     }
    ],
-   "score": 12.28
+   "score": 12.42
   },
   {
    "id": "77ed80f7ef22c572",
@@ -2149,7 +2149,7 @@
      "published": "2026-12-15T08:52:19+00:00"
     }
    ],
-   "score": 2.76
+   "score": 2.7800000000000002
   },
   {
    "id": "4be2f6ec4246bc84",
@@ -3472,7 +3472,7 @@
      "published": "2026-12-14T19:02:44+00:00"
     }
    ],
-   "score": 35.76
+   "score": 35.78
   },
   {
    "id": "a88f38f77d6d1d53",
@@ -3617,7 +3617,7 @@
      "published": "2026-12-14T16:01:18+00:00"
     }
    ],
-   "score": 5.2
+   "score": 5.220000000000001
   },
   {
    "id": "29cc152597bfaa9f",
@@ -5175,7 +5175,7 @@
      "published": "2026-12-11T17:12:56+00:00"
     }
    ],
-   "score": 6.62
+   "score": 6.64
   },
   {
    "id": "34b91454b0bcf045",
@@ -10754,7 +10754,7 @@
      "published": "2026-12-07T17:37:36+00:00"
     }
    ],
-   "score": 22.84
+   "score": 22.86
   },
   {
    "id": "d4327896f5ce6dfe",
@@ -29242,62 +29242,6 @@
      "name": "arXiv cs.CL",
      "url": "https://arxiv.org/abs/2611.18631",
      "published": "2026-11-17T05:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "851a72a5bbe14594",
-   "title": "Claude Mythos slashed software work to onboard AMD GPUs to around three days",
-   "summary": "",
-   "published": "2026-11-17T01:35:16+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
-     "published": "2026-11-17T01:35:16+00:00"
-    }
-   ],
-   "score": 3.1
-  },
-  {
-   "id": "590cb0b9c5dd23f2",
-   "title": "Strengthening NATO and allied cyber defenses with AI",
-   "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-   "published": "2026-11-17T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-     "published": "2026-11-17T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "58da9c66b1456ac9",
-   "title": "Introducing OpenAI for Chile",
-   "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-   "published": "2026-11-17T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/introducing-openai-for-chile",
-     "published": "2026-11-17T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "0604bc2b50fc0c3b",
-   "title": "Astra for Law leads in legal intelligence",
-   "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-   "published": "2026-11-17T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/astra-law-6-2",
-     "published": "2026-11-17T00:00:00+00:00"
     }
    ],
    "score": 2.0

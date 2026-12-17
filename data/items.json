@@ -1,41 +1,5 @@
 [
  {
-  "id": "590cb0b9c5dd23f2",
-  "source": "OpenAI",
-  "title": "Strengthening NATO and allied cyber defenses with AI",
-  "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-  "published": "2026-11-17T00:00:00+00:00",
-  "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-  "score": 0
- },
- {
-  "id": "58da9c66b1456ac9",
-  "source": "OpenAI",
-  "title": "Introducing OpenAI for Chile",
-  "url": "https://openai.com/index/introducing-openai-for-chile",
-  "published": "2026-11-17T00:00:00+00:00",
-  "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-  "score": 0
- },
- {
-  "id": "0604bc2b50fc0c3b",
-  "source": "OpenAI",
-  "title": "Astra for Law leads in legal intelligence",
-  "url": "https://openai.com/index/astra-law-6-2",
-  "published": "2026-11-17T00:00:00+00:00",
-  "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-  "score": 0
- },
- {
-  "id": "851a72a5bbe14594",
-  "source": "Hacker News",
-  "title": "Claude Mythos slashed software work to onboard AMD GPUs to around three days",
-  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
-  "published": "2026-11-17T01:35:16+00:00",
-  "summary": "",
-  "score": 55
- },
- {
   "id": "08135dc09a757c79",
   "source": "arXiv cs.LG",
   "title": "Check Token: Real-Time Self-Verification and Precise Truncation in LLM Reasoning",
@@ -13632,7 +13596,7 @@
   "url": "https://news.ycombinator.com/item?id=50797973",
   "published": "2026-12-07T17:37:36+00:00",
   "summary": "",
-  "score": 1042
+  "score": 1043
  },
  {
   "id": "be4a6b22ba43fe0b",
@@ -17313,7 +17277,7 @@
   "url": "https://arxiv.org/abs/2509.24372",
   "published": "2026-12-11T17:12:56+00:00",
   "summary": "",
-  "score": 231
+  "score": 232
  },
  {
   "id": "b6eb3b962eace9aa",
@@ -18294,7 +18258,7 @@
   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
   "published": "2026-12-14T16:01:18+00:00",
   "summary": "",
-  "score": 160
+  "score": 161
  },
  {
   "id": "beb531d9ede50fce",
@@ -18384,7 +18348,7 @@
   "url": "https://openai.com/index/meet-skydive/",
   "published": "2026-12-14T19:02:44+00:00",
   "summary": "",
-  "score": 1688
+  "score": 1689
  },
  {
   "id": "596894ac2d3e333e",
@@ -19194,7 +19158,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
   "published": "2026-12-15T08:37:12+00:00",
   "summary": "",
-  "score": 172
+  "score": 175
  },
  {
   "id": "ba69678fc758ae86",
@@ -19203,7 +19167,7 @@
   "url": "https://www.anthropic.com/institute/scaling-agents",
   "published": "2026-12-15T08:52:19+00:00",
   "summary": "",
-  "score": 38
+  "score": 39
  },
  {
   "id": "ff2380d1c0771a9f",
@@ -19266,7 +19230,7 @@
   "url": "https://go.dev/blog/llm-era",
   "published": "2026-12-15T14:53:47+00:00",
   "summary": "",
-  "score": 514
+  "score": 521
  },
  {
   "id": "a4534d543522bc17",
@@ -19284,7 +19248,7 @@
   "url": "https://news.ycombinator.com/item?id=50905886",
   "published": "2026-12-15T15:10:39+00:00",
   "summary": "",
-  "score": 127
+  "score": 128
  },
  {
   "id": "7b1a45eb0a6a905c",
@@ -19338,7 +19302,7 @@
   "url": "https://jo3-l.dev/posts/chonky-sdk/",
   "published": "2026-12-15T16:19:24+00:00",
   "summary": "",
-  "score": 245
+  "score": 246
  },
  {
   "id": "dd7b1108263f7069",
@@ -19356,7 +19320,7 @@
   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
   "published": "2026-12-15T16:30:49+00:00",
   "summary": "",
-  "score": 156
+  "score": 158
  },
  {
   "id": "a06404bd8c7539b4",
@@ -19473,7 +19437,7 @@
   "url": "https://blog.comma.ai/openpilot1.0/",
   "published": "2026-12-15T19:14:36+00:00",
   "summary": "",
-  "score": 1095
+  "score": 1104
  },
  {
   "id": "4c8e7aa07bec6362",
@@ -19527,7 +19491,7 @@
   "url": "https://openintelligence.foundation/protect-open-models/",
   "published": "2026-12-16T00:36:57+00:00",
   "summary": "",
-  "score": 1160
+  "score": 1174
  },
  {
   "id": "467051d5f6b263c4",
@@ -19536,7 +19500,7 @@
   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
   "published": "2026-12-16T01:42:12+00:00",
   "summary": "",
-  "score": 190
+  "score": 193
  },
  {
   "id": "40124d16157869f7",
@@ -19545,7 +19509,7 @@
   "url": "https://github.com/yazinsai/localgpt",
   "published": "2026-12-16T04:35:52+00:00",
   "summary": "",
-  "score": 35
+  "score": 39
  },
  {
   "id": "416b095356988a81",
@@ -20310,7 +20274,7 @@
   "url": "https://openai.com/index/dynamic-weird-machine-programming/",
   "published": "2026-12-16T13:05:07+00:00",
   "summary": "",
-  "score": 99
+  "score": 101
  },
  {
   "id": "c08d0e268cda34e0",
@@ -20346,7 +20310,7 @@
   "url": "https://github.com/saadkamal/opensky",
   "published": "2026-12-16T15:19:06+00:00",
   "summary": "",
-  "score": 403
+  "score": 457
  },
  {
   "id": "abd11cb3bd40f8e3",
@@ -20382,7 +20346,7 @@
   "url": "https://www.allstate.com/serviceupdate",
   "published": "2026-12-16T16:22:03+00:00",
   "summary": "",
-  "score": 387
+  "score": 445
  },
  {
   "id": "b58f395e0bf10354",
@@ -20400,7 +20364,7 @@
   "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
   "published": "2026-12-16T17:29:10+00:00",
   "summary": "",
-  "score": 121
+  "score": 127
  },
  {
   "id": "a7c55c69828282dc",
