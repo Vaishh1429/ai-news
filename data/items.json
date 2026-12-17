@@ -1,149 +1,5 @@
 [
  {
-  "id": "8c5b4e01285e983d",
-  "source": "Hacker News",
-  "title": "Regulatory Capture by Anthropic Through METR",
-  "url": "https://nitter.cf/kevinnbass/status/2099621874279817638",
-  "published": "2026-11-17T12:21:57+00:00",
-  "summary": "",
-  "score": 140
- },
- {
-  "id": "86f07be892b022f0",
-  "source": "MIT Tech Review AI",
-  "title": "Research Reports",
-  "url": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
-  "published": "2026-11-17T14:39:46+00:00",
-  "summary": "To access a report, click on the corresponding image below.",
-  "score": 0
- },
- {
-  "id": "9a971a5e364094cd",
-  "source": "Hacker News",
-  "title": "Show HN: An API for word timestamps from speech, 75% within 20ms",
-  "url": "https://quebec.yarn.so",
-  "published": "2026-11-17T15:16:45+00:00",
-  "summary": "",
-  "score": 82
- },
- {
-  "id": "39e9943447463a62",
-  "source": "Hacker News",
-  "title": "Show HN: TrnRT \u2013 An open-source LLM inference engine for AWS Trainium",
-  "url": "https://github.com/RunanywhereAI/trnrt",
-  "published": "2026-11-17T16:01:04+00:00",
-  "summary": "",
-  "score": 54
- },
- {
-  "id": "e0185595ee6eb2db",
-  "source": "The Verge AI",
-  "title": "Jensen Huang says he\u2019s willing to return as Nvidia CEO",
-  "url": "https://www.theverge.com/tech/1035420/jensen-huang-nvidia-return-as-ceo-statement",
-  "published": "2026-11-17T16:09:57+00:00",
-  "summary": "Jensen Huang, who resigned as Nvidia's CEO last week, would be willing to return as CEO if the company's board of directors wanted it, he said in a statement reported on by The Wall Street Journal. \"Since my departure, I've seen an outpouring of calls from Nvidia's employees, investors, business partners, and customers for me [\u2026]",
-  "score": 0
- },
- {
-  "id": "cb8293f821d94f0d",
-  "source": "The Verge AI",
-  "title": "The DOJ says it\u2019s investigating Megaspeed",
-  "url": "https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update",
-  "published": "2026-11-17T16:19:03+00:00",
-  "summary": "The Justice and Commerce Departments said that they are investigating Megaspeed, the Singapore-based data center company intertwined with the resignation of Nvidia CEO Jensen Huang, after reporting suggested an investigation had been halted last year. \"While we don't typically comment on ongoing investigations, it is in the public interest to provide the facts and address [\u2026]",
-  "score": 0
- },
- {
-  "id": "357d085ae06f4ca2",
-  "source": "Google AI",
-  "title": "Put Gemini to work for you",
-  "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-  "published": "2026-11-17T17:00:00+00:00",
-  "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
-  "score": 0
- },
- {
-  "id": "549a77347d5e1e5f",
-  "source": "OpenAI",
-  "title": "Introducing GPT-6.2 Astra and Sol",
-  "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-  "published": "2026-11-17T17:45:00+00:00",
-  "summary": "Introducing GPT\u20116.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-  "score": 0
- },
- {
-  "id": "725c967606cef490",
-  "source": "Hacker News",
-  "title": "GPT\u20116.2 Astra and Sol",
-  "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-  "published": "2026-11-17T17:46:43+00:00",
-  "summary": "",
-  "score": 1348
- },
- {
-  "id": "b8930a9a56df63fc",
-  "source": "Hacker News",
-  "title": "Not Everything Needs an LLM",
-  "url": "https://newsletter.posthog.com/p/decision-models",
-  "published": "2026-11-17T18:16:18+00:00",
-  "summary": "",
-  "score": 188
- },
- {
-  "id": "930d2827a809551f",
-  "source": "Hacker News",
-  "title": "MAI Code 2 and Code 2 Flash",
-  "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
-  "published": "2026-11-17T18:25:13+00:00",
-  "summary": "",
-  "score": 422
- },
- {
-  "id": "f9f203e067991655",
-  "source": "Hacker News",
-  "title": "Advancing computer-use agents for healthcare teams",
-  "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
-  "published": "2026-11-17T18:26:05+00:00",
-  "summary": "",
-  "score": 53
- },
- {
-  "id": "72284a47c9d975a2",
-  "source": "The Verge AI",
-  "title": "Google\u2019s Spark AI agent becomes \u2018Tasks\u2019 \u2014 and now it\u2019s free",
-  "url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
-  "published": "2026-11-17T18:58:01+00:00",
-  "summary": "Google is rebranding its Spark AI agent as \"Tasks\" and making it free to use. The feature, which is powered by Google's new Gemini 4 Hydrogen AI model, can do things like create meal plans, manage your calendar, and dig through your emails to find recurring expenses you might not need.",
-  "score": 0
- },
- {
-  "id": "ad7d3ed495e3c46f",
-  "source": "Hacker News",
-  "title": "Launch HN: StarSling (YC P25) \u2013 Self-improving CI for agent-volume repos",
-  "url": "https://starsling.dev",
-  "published": "2026-11-17T19:01:43+00:00",
-  "summary": "",
-  "score": 44
- },
- {
-  "id": "3e72391ba79d2c26",
-  "source": "Hacker News",
-  "title": "Launch HN: StarSling (YC P25) \u2013 Self-improving CI for agent-volume repos",
-  "url": "https://news.ycombinator.com/item?id=50536468",
-  "published": "2026-11-17T19:01:43+00:00",
-  "summary": "",
-  "score": 89
- },
- {
-  "id": "5eaf6a92f38a3220",
-  "source": "Hacker News",
-  "title": "Anthropic Paid Rubio's Ex-Chief of Staff's Firm $740k.it Lobbied His NSC",
-  "url": "https://www.zerohedge.com/political/anthropic-paid-rubios-ex-chief-staffs-firm-740000-after-jensen-memo-it-lobbied-his-nsc",
-  "published": "2026-11-17T19:08:45+00:00",
-  "summary": "",
-  "score": 101
- },
- {
   "id": "859fe7425ca0830b",
   "source": "The Verge AI",
   "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
@@ -12858,7 +12714,7 @@
   "url": "https://news.ycombinator.com/item?id=50797973",
   "published": "2026-12-07T17:37:36+00:00",
   "summary": "",
-  "score": 1043
+  "score": 1044
  },
  {
   "id": "be4a6b22ba43fe0b",
@@ -14712,7 +14568,7 @@
   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
   "published": "2026-12-09T21:02:22+00:00",
   "summary": "",
-  "score": 268
+  "score": 269
  },
  {
   "id": "7f620094f3e091db",
@@ -16557,7 +16413,7 @@
   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
   "published": "2026-12-11T18:57:48+00:00",
   "summary": "",
-  "score": 1777
+  "score": 1779
  },
  {
   "id": "a0beaac744c1327e",
@@ -17538,7 +17394,7 @@
   "url": "https://github.com/gradiated/grad",
   "published": "2026-12-14T17:25:06+00:00",
   "summary": "",
-  "score": 229
+  "score": 231
  },
  {
   "id": "ae77276cff230bae",
@@ -17610,7 +17466,7 @@
   "url": "https://openai.com/index/meet-skydive/",
   "published": "2026-12-14T19:02:44+00:00",
   "summary": "",
-  "score": 1692
+  "score": 1696
  },
  {
   "id": "596894ac2d3e333e",
@@ -18447,7 +18303,7 @@
   "url": "https://news.ycombinator.com/item?id=50903238",
   "published": "2026-12-15T10:40:41+00:00",
   "summary": "",
-  "score": 44
+  "score": 45
  },
  {
   "id": "f75bb34ebc0ef46f",
@@ -18483,7 +18339,7 @@
   "url": "https://github.com/lymvista/DeskDive",
   "published": "2026-12-15T14:07:37+00:00",
   "summary": "",
-  "score": 33
+  "score": 34
  },
  {
   "id": "ee80c8b267d0d138",
@@ -18492,7 +18348,7 @@
   "url": "https://go.dev/blog/llm-era",
   "published": "2026-12-15T14:53:47+00:00",
   "summary": "",
-  "score": 523
+  "score": 526
  },
  {
   "id": "a4534d543522bc17",
@@ -18564,7 +18420,7 @@
   "url": "https://jo3-l.dev/posts/chonky-sdk/",
   "published": "2026-12-15T16:19:24+00:00",
   "summary": "",
-  "score": 247
+  "score": 249
  },
  {
   "id": "dd7b1108263f7069",
@@ -18699,7 +18555,7 @@
   "url": "https://blog.comma.ai/openpilot1.0/",
   "published": "2026-12-15T19:14:36+00:00",
   "summary": "",
-  "score": 1109
+  "score": 1119
  },
  {
   "id": "4c8e7aa07bec6362",
@@ -18753,7 +18609,7 @@
   "url": "https://openintelligence.foundation/protect-open-models/",
   "published": "2026-12-16T00:36:57+00:00",
   "summary": "",
-  "score": 1194
+  "score": 1216
  },
  {
   "id": "467051d5f6b263c4",
@@ -18762,7 +18618,7 @@
   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
   "published": "2026-12-16T01:42:12+00:00",
   "summary": "",
-  "score": 194
+  "score": 199
  },
  {
   "id": "40124d16157869f7",
@@ -19536,7 +19392,7 @@
   "url": "https://openai.com/index/dynamic-weird-machine-programming/",
   "published": "2026-12-16T13:05:07+00:00",
   "summary": "",
-  "score": 105
+  "score": 107
  },
  {
   "id": "c08d0e268cda34e0",
@@ -19572,7 +19428,7 @@
   "url": "https://github.com/saadkamal/opensky",
   "published": "2026-12-16T15:19:06+00:00",
   "summary": "",
-  "score": 534
+  "score": 585
  },
  {
   "id": "abd11cb3bd40f8e3",
@@ -19608,7 +19464,7 @@
   "url": "https://www.allstate.com/serviceupdate",
   "published": "2026-12-16T16:22:03+00:00",
   "summary": "",
-  "score": 509
+  "score": 546
  },
  {
   "id": "b58f395e0bf10354",
@@ -19635,7 +19491,7 @@
   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
   "published": "2026-12-16T18:13:35+00:00",
   "summary": "",
-  "score": 47
+  "score": 48
  },
  {
   "id": "2d5e1291902f1cd0",
@@ -19674,13 +19530,31 @@
   "score": 0
  },
  {
+  "id": "2521eacaea280db2",
+  "source": "Hugging Face",
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "published": "2026-12-17T00:00:00+00:00",
+  "summary": "",
+  "score": 0
+ },
+ {
+  "id": "824bc9422260b81c",
+  "source": "Hugging Face",
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "url": "https://huggingface.co/blog/smolswarm",
+  "published": "2026-12-17T00:00:00+00:00",
+  "summary": "",
+  "score": 0
+ },
+ {
   "id": "1243c73f50743c18",
   "source": "Hacker News",
   "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
   "published": "2026-12-17T04:20:49+00:00",
   "summary": "",
-  "score": 272
+  "score": 291
  },
  {
   "id": "21ab988c4ce4ca76",
@@ -20409,6 +20283,105 @@
   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
   "published": "2026-12-17T09:40:09+00:00",
   "summary": "It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+  "score": 0
+ },
+ {
+  "id": "beea060f09140f09",
+  "source": "The Verge AI",
+  "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
+  "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+  "published": "2026-12-17T13:30:00+00:00",
+  "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "9536f9f14d7960b7",
+  "source": "Google AI",
+  "title": "What artists taught us about creative tools in 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+  "published": "2026-12-17T14:00:00+00:00",
+  "summary": "Scrolling collage of various artistic works",
+  "score": 0
+ },
+ {
+  "id": "0fefa541990cf9bd",
+  "source": "The Verge AI",
+  "title": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
+  "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+  "published": "2026-12-17T15:00:00+00:00",
+  "summary": "Today, I\u2019m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group.",
+  "score": 0
+ },
+ {
+  "id": "7379159793efdd5e",
+  "source": "OpenAI",
+  "title": "Global post-election report",
+  "url": "https://openai.com/index/global-post-election-report",
+  "published": "2026-12-17T17:00:00+00:00",
+  "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+  "score": 0
+ },
+ {
+  "id": "68b223ca4c39b4c8",
+  "source": "Google AI",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "published": "2026-12-17T17:00:00+00:00",
+  "summary": "EmbeddingGemma for Biomedicine",
+  "score": 0
+ },
+ {
+  "id": "839530fbda4853bd",
+  "source": "Google AI",
+  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "published": "2026-12-17T17:00:00+00:00",
+  "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights.",
+  "score": 0
+ },
+ {
+  "id": "98485e87b11cdb2c",
+  "source": "Hacker News",
+  "title": "Claude Conjectures",
+  "url": "https://www.anthropic.com/conjectures",
+  "published": "2026-12-17T17:05:34+00:00",
+  "summary": "",
+  "score": 227
+ },
+ {
+  "id": "f4110be563fa6a85",
+  "source": "Hugging Face",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "published": "2026-12-17T17:52:43+00:00",
+  "summary": "",
+  "score": 0
+ },
+ {
+  "id": "bd3f7bc849b7ce60",
+  "source": "The Verge AI",
+  "title": "You can use Claude to dictate text in other apps and websites now",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+  "published": "2026-12-17T18:12:25+00:00",
+  "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "314173d4f39dbf75",
+  "source": "The Verge AI",
+  "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+  "published": "2026-12-17T18:53:08+00:00",
+  "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe.",
+  "score": 0
+ },
+ {
+  "id": "826ff95d406e8277",
+  "source": "Hugging Face",
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "published": "2026-12-17T19:24:18+00:00",
+  "summary": "",
   "score": 0
  }
 ]
