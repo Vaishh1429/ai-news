@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-17T19:28:31.250571+00:00",
+ "generated": "2026-12-18T00:03:42.136330+00:00",
  "stories": [
+  {
+   "id": "59f1bf3e6f68d026",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "summary": "",
+   "published": "2026-12-17T22:51:03+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+     "published": "2026-12-17T22:51:03+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "cdc41b42f54c7b29",
+   "title": "Congress found a guy they\u2019re madder at than Jensen Huang",
+   "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat.",
+   "published": "2026-12-17T21:56:23+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+     "published": "2026-12-17T21:56:23+00:00"
+    }
+   ],
+   "score": 2.0
+  },
   {
    "id": "826ff95d406e8277",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -69,7 +97,7 @@
      "published": "2026-12-17T17:05:34+00:00"
     }
    ],
-   "score": 6.54
+   "score": 10.84
   },
   {
    "id": "7379159793efdd5e",
@@ -126,6 +154,20 @@
     }
    ],
    "score": 2.0
+  },
+  {
+   "id": "ef284b6edbe46d7c",
+   "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+   "summary": "",
+   "published": "2026-12-17T14:31:16+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://openii.gs/",
+     "published": "2026-12-17T14:31:16+00:00"
+    }
+   ],
+   "score": 2.86
   },
   {
    "id": "9536f9f14d7960b7",
@@ -1553,7 +1595,7 @@
      "published": "2026-12-17T04:20:49+00:00"
     }
    ],
-   "score": 7.82
+   "score": 8.2
   },
   {
    "id": "3bf7f4bcfffbb288",
@@ -1665,7 +1707,7 @@
      "published": "2026-12-16T17:29:10+00:00"
     }
    ],
-   "score": 4.7
+   "score": 4.720000000000001
   },
   {
    "id": "b58f395e0bf10354",
@@ -1693,7 +1735,7 @@
      "published": "2026-12-16T16:22:03+00:00"
     }
    ],
-   "score": 12.92
+   "score": 12.96
   },
   {
    "id": "49d14c1f92e54aec",
@@ -1745,7 +1787,7 @@
      "published": "2026-12-16T15:19:06+00:00"
     }
    ],
-   "score": 16.380000000000003
+   "score": 16.48
   },
   {
    "id": "c2431685fe9b92cf",
@@ -1801,7 +1843,7 @@
      "published": "2026-12-16T13:05:07+00:00"
     }
    ],
-   "score": 4.140000000000001
+   "score": 4.16
   },
   {
    "id": "466db88afb323358",
@@ -3039,7 +3081,7 @@
      "published": "2026-12-16T01:42:12+00:00"
     }
    ],
-   "score": 5.98
+   "score": 6.0
   },
   {
    "id": "8aae19edda240730",
@@ -3053,7 +3095,7 @@
      "published": "2026-12-16T00:36:57+00:00"
     }
    ],
-   "score": 26.32
+   "score": 26.46
   },
   {
    "id": "bab42aca1526c7eb",
@@ -3142,7 +3184,7 @@
      "published": "2026-12-15T19:14:36+00:00"
     }
    ],
-   "score": 24.38
+   "score": 24.44
   },
   {
    "id": "4afa42db7b1f7a2c",
@@ -3296,7 +3338,7 @@
      "published": "2026-12-15T17:29:55+00:00"
     }
    ],
-   "score": 2.96
+   "score": 2.98
   },
   {
    "id": "a06404bd8c7539b4",
@@ -3324,7 +3366,7 @@
      "published": "2026-12-15T16:30:49+00:00"
     }
    ],
-   "score": 5.18
+   "score": 5.2
   },
   {
    "id": "dd7b1108263f7069",
@@ -3352,7 +3394,7 @@
      "published": "2026-12-15T16:19:24+00:00"
     }
    ],
-   "score": 6.98
+   "score": 7.0
   },
   {
    "id": "ee0c297df332f2fd",
@@ -4852,7 +4894,7 @@
      "published": "2026-12-14T19:02:44+00:00"
     }
    ],
-   "score": 35.92
+   "score": 35.94
   },
   {
    "id": "a88f38f77d6d1d53",
@@ -9562,7 +9604,7 @@
      "published": "2026-12-09T14:23:33+00:00"
     }
    ],
-   "score": 19.06
+   "score": 19.08
   },
   {
    "id": "967ee173229c6bb6",
@@ -9710,6 +9752,25 @@
     }
    ],
    "score": 8.0
+  },
+  {
+   "id": "d8426ea410b654a1",
+   "title": "MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference",
+   "summary": "arXiv:2612.02874v1 Announce Type: new Abstract: MLPs impose substantial inference cost in Transformers by applying a full, high-capacity transformation to every token. Deployed workloads revisit recurring regions of the MLP input space, which creates an opportunity for compute reuse beyond exact-match caching.",
+   "published": "2026-12-09T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.02874",
+     "published": "2026-12-03T05:00:00+00:00"
+    },
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.12081",
+     "published": "2026-12-09T05:00:00+00:00"
+    }
+   ],
+   "score": 4.0
   },
   {
    "id": "0ec687fb925d925a",
@@ -10240,20 +10301,6 @@
     {
      "name": "arXiv cs.LG",
      "url": "https://arxiv.org/abs/2612.12062",
-     "published": "2026-12-09T05:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "9c01a942900ac6fb",
-   "title": "Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100",
-   "summary": "arXiv:2612.12081v1 Announce Type: new Abstract: Sparse weight matrices can reduce the cost of a transformer's MLP, which holds most of the model's weights. However, a dense kernel still stores, reads, and multiplies every zero, so a sparse model runs no faster than the dense original.",
-   "published": "2026-12-09T05:00:00+00:00",
-   "sources": [
-    {
-     "name": "arXiv cs.LG",
-     "url": "https://arxiv.org/abs/2612.12081",
      "published": "2026-12-09T05:00:00+00:00"
     }
    ],
@@ -15043,25 +15090,6 @@
     }
    ],
    "score": 2.0
-  },
-  {
-   "id": "af1852b4c46dc30e",
-   "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-   "summary": "arXiv:2612.02874v1 Announce Type: new Abstract: MLPs impose substantial inference cost in Transformers by applying a full, high-capacity transformation to every token. Deployed workloads revisit recurring regions of the MLP input space, which creates an opportunity for compute reuse beyond exact-match caching.",
-   "published": "2026-12-03T05:00:00+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/moe-expert-streaming",
-     "published": "2026-11-18T00:00:00+00:00"
-    },
-    {
-     "name": "arXiv cs.LG",
-     "url": "https://arxiv.org/abs/2612.02874",
-     "published": "2026-12-03T05:00:00+00:00"
-    }
-   ],
-   "score": 4.0
   },
   {
    "id": "c7ed9f6afe58633e",
@@ -29124,90 +29152,6 @@
     }
    ],
    "score": 3.4
-  },
-  {
-   "id": "6cab9c8cd38347e3",
-   "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-   "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro\u2019s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-   "published": "2026-11-18T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-     "published": "2026-11-18T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "c7d3ecb006439a13",
-   "title": "Advancing chip design with OpenAI models",
-   "summary": "OpenAI models optimized circuits used in Jalape\u00f1o silicon and improved RISC\u2011V core designs, showing progress in AI-assisted chip design with GPT\u20116 Astra.",
-   "published": "2026-11-18T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-     "published": "2026-11-18T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "679cee5ea1466f1f",
-   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-   "summary": "",
-   "published": "2026-11-18T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/rumble-2-flash",
-     "published": "2026-11-18T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "19bce111d0ee6096",
-   "title": "Satya Nadella says he\u2019s AGI-pilled now",
-   "summary": "Microsoft CEO Satya Nadella says he's AGI-pilled, at least when it comes to how AI might make startling changes to the structure of the economy and how politics might change because of it. \"I am AGI-pilled in the sense that at an economy level, what is the political economy's organization around AGI?\" he asked at [\u2026]",
-   "published": "2026-11-17T23:41:18+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
-     "published": "2026-11-17T23:41:18+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "7465bbc4c963251d",
-   "title": "Nvidia\u2019s Q3 earnings hit the mark, without mentioning the whole Jensen Huang thing",
-   "summary": "Interim Nvidia CEO Colette Kress announced the company's Q3 earnings on Tuesday, without initially mentioning former CEO Jensen Huang or the details of his departure, or possible attempt at a return. On the earnings call accompanying the release, board chair Harvey Jones kicked things off by saying the board \"does not intend to reinstate Huang [\u2026]",
-   "published": "2026-11-17T21:40:59+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1036032/nvidia-q3-2027-jensen-huang",
-     "published": "2026-11-17T21:40:59+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "859fe7425ca0830b",
-   "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
-   "summary": "Instagram is filled with people posting deepfaked content - including, as of late, from one of Meta's most prominent executives. Earlier in November, Alexandr Wang, Meta's chief AI officer, shared a short clip to promote Muse, the company's consumer AI agent.",
-   "published": "2026-11-17T21:00:55+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
-     "published": "2026-11-17T21:00:55+00:00"
-    }
-   ],
-   "score": 2.0
   }
  ]
 }

@@ -1,68 +1,5 @@
 [
  {
-  "id": "859fe7425ca0830b",
-  "source": "The Verge AI",
-  "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
-  "url": "https://www.theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
-  "published": "2026-11-17T21:00:55+00:00",
-  "summary": "Instagram is filled with people posting deepfaked content - including, as of late, from one of Meta's most prominent executives. Earlier in November, Alexandr Wang, Meta's chief AI officer, shared a short clip to promote Muse, the company's consumer AI agent.",
-  "score": 0
- },
- {
-  "id": "7465bbc4c963251d",
-  "source": "The Verge AI",
-  "title": "Nvidia\u2019s Q3 earnings hit the mark, without mentioning the whole Jensen Huang thing",
-  "url": "https://www.theverge.com/tech/1036032/nvidia-q3-2027-jensen-huang",
-  "published": "2026-11-17T21:40:59+00:00",
-  "summary": "Interim Nvidia CEO Colette Kress announced the company's Q3 earnings on Tuesday, without initially mentioning former CEO Jensen Huang or the details of his departure, or possible attempt at a return. On the earnings call accompanying the release, board chair Harvey Jones kicked things off by saying the board \"does not intend to reinstate Huang [\u2026]",
-  "score": 0
- },
- {
-  "id": "19bce111d0ee6096",
-  "source": "The Verge AI",
-  "title": "Satya Nadella says he\u2019s AGI-pilled now",
-  "url": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
-  "published": "2026-11-17T23:41:18+00:00",
-  "summary": "Microsoft CEO Satya Nadella says he's AGI-pilled, at least when it comes to how AI might make startling changes to the structure of the economy and how politics might change because of it. \"I am AGI-pilled in the sense that at an economy level, what is the political economy's organization around AGI?\" he asked at [\u2026]",
-  "score": 0
- },
- {
-  "id": "6cab9c8cd38347e3",
-  "source": "OpenAI",
-  "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-  "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-  "published": "2026-11-18T00:00:00+00:00",
-  "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro\u2019s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-  "score": 0
- },
- {
-  "id": "c7d3ecb006439a13",
-  "source": "OpenAI",
-  "title": "Advancing chip design with OpenAI models",
-  "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-  "published": "2026-11-18T00:00:00+00:00",
-  "summary": "OpenAI models optimized circuits used in Jalape\u00f1o silicon and improved RISC\u2011V core designs, showing progress in AI-assisted chip design with GPT\u20116 Astra.",
-  "score": 0
- },
- {
-  "id": "af1852b4c46dc30e",
-  "source": "Hugging Face",
-  "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-  "url": "https://huggingface.co/blog/moe-expert-streaming",
-  "published": "2026-11-18T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "679cee5ea1466f1f",
-  "source": "Hugging Face",
-  "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-  "url": "https://huggingface.co/blog/rumble-2-flash",
-  "published": "2026-11-18T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
   "id": "d7d27f4b54e77533",
   "source": "Hacker News",
   "title": "Show HN: An ASCII cell aquarium for your terminal",
@@ -14451,7 +14388,7 @@
   "url": "https://news.ycombinator.com/item?id=50822944",
   "published": "2026-12-09T14:23:33+00:00",
   "summary": "",
-  "score": 853
+  "score": 854
  },
  {
   "id": "05cea067717200d7",
@@ -17466,7 +17403,7 @@
   "url": "https://openai.com/index/meet-skydive/",
   "published": "2026-12-14T19:02:44+00:00",
   "summary": "",
-  "score": 1696
+  "score": 1697
  },
  {
   "id": "596894ac2d3e333e",
@@ -18420,7 +18357,7 @@
   "url": "https://jo3-l.dev/posts/chonky-sdk/",
   "published": "2026-12-15T16:19:24+00:00",
   "summary": "",
-  "score": 249
+  "score": 250
  },
  {
   "id": "dd7b1108263f7069",
@@ -18438,7 +18375,7 @@
   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
   "published": "2026-12-15T16:30:49+00:00",
   "summary": "",
-  "score": 159
+  "score": 160
  },
  {
   "id": "a06404bd8c7539b4",
@@ -18456,7 +18393,7 @@
   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
   "published": "2026-12-15T17:29:55+00:00",
   "summary": "",
-  "score": 48
+  "score": 49
  },
  {
   "id": "4655025a19186470",
@@ -18555,7 +18492,7 @@
   "url": "https://blog.comma.ai/openpilot1.0/",
   "published": "2026-12-15T19:14:36+00:00",
   "summary": "",
-  "score": 1119
+  "score": 1122
  },
  {
   "id": "4c8e7aa07bec6362",
@@ -18609,7 +18546,7 @@
   "url": "https://openintelligence.foundation/protect-open-models/",
   "published": "2026-12-16T00:36:57+00:00",
   "summary": "",
-  "score": 1216
+  "score": 1223
  },
  {
   "id": "467051d5f6b263c4",
@@ -18618,7 +18555,7 @@
   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
   "published": "2026-12-16T01:42:12+00:00",
   "summary": "",
-  "score": 199
+  "score": 200
  },
  {
   "id": "40124d16157869f7",
@@ -19392,7 +19329,7 @@
   "url": "https://openai.com/index/dynamic-weird-machine-programming/",
   "published": "2026-12-16T13:05:07+00:00",
   "summary": "",
-  "score": 107
+  "score": 108
  },
  {
   "id": "c08d0e268cda34e0",
@@ -19428,7 +19365,7 @@
   "url": "https://github.com/saadkamal/opensky",
   "published": "2026-12-16T15:19:06+00:00",
   "summary": "",
-  "score": 585
+  "score": 590
  },
  {
   "id": "abd11cb3bd40f8e3",
@@ -19464,7 +19401,7 @@
   "url": "https://www.allstate.com/serviceupdate",
   "published": "2026-12-16T16:22:03+00:00",
   "summary": "",
-  "score": 546
+  "score": 548
  },
  {
   "id": "b58f395e0bf10354",
@@ -19482,7 +19419,7 @@
   "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
   "published": "2026-12-16T17:29:10+00:00",
   "summary": "",
-  "score": 135
+  "score": 136
  },
  {
   "id": "a7c55c69828282dc",
@@ -19554,7 +19491,7 @@
   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
   "published": "2026-12-17T04:20:49+00:00",
   "summary": "",
-  "score": 291
+  "score": 310
  },
  {
   "id": "21ab988c4ce4ca76",
@@ -20304,6 +20241,15 @@
   "score": 0
  },
  {
+  "id": "ef284b6edbe46d7c",
+  "source": "Hacker News",
+  "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+  "url": "https://openii.gs/",
+  "published": "2026-12-17T14:31:16+00:00",
+  "summary": "",
+  "score": 43
+ },
+ {
   "id": "0fefa541990cf9bd",
   "source": "The Verge AI",
   "title": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
@@ -20346,7 +20292,7 @@
   "url": "https://www.anthropic.com/conjectures",
   "published": "2026-12-17T17:05:34+00:00",
   "summary": "",
-  "score": 227
+  "score": 442
  },
  {
   "id": "f4110be563fa6a85",
@@ -20381,6 +20327,24 @@
   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
   "published": "2026-12-17T19:24:18+00:00",
+  "summary": "",
+  "score": 0
+ },
+ {
+  "id": "cdc41b42f54c7b29",
+  "source": "The Verge AI",
+  "title": "Congress found a guy they\u2019re madder at than Jensen Huang",
+  "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "published": "2026-12-17T21:56:23+00:00",
+  "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat.",
+  "score": 0
+ },
+ {
+  "id": "59f1bf3e6f68d026",
+  "source": "Hugging Face",
+  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "published": "2026-12-17T22:51:03+00:00",
   "summary": "",
   "score": 0
  }
