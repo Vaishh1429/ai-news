@@ -1,68 +1,5 @@
 [
  {
-  "id": "fdfefb89d61360e3",
-  "source": "The Verge AI",
-  "title": "Canva adds an AI \u2018off\u2019 button",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
-  "published": "2026-11-19T12:30:00+00:00",
-  "summary": "Canva will now allow you to turn off its generative AI features. With this change, you can disable the graphic design platform's array of AI tools, such as its AI photo-extending Magic Expand feature, as well as turn off the ability to generate images with its Canva chatbot.",
-  "score": 0
- },
- {
-  "id": "029ded4e9a8f172f",
-  "source": "The Verge AI",
-  "title": "I let Apple\u2019s always-listening AI summarize my life for two weeks",
-  "url": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
-  "published": "2026-11-19T13:00:00+00:00",
-  "summary": "Was it worth it? I've been asking myself this quite a bit over the last month or so while testing both the Amazon Bee Frontier and Siri Recap on the Apple Watch Ultra 4.",
-  "score": 0
- },
- {
-  "id": "749c670c97387dc6",
-  "source": "Hacker News",
-  "title": "OpenAI still has a WebRTC Problem",
-  "url": "https://moq.dev/blog/webrtc-is-still-the-problem/",
-  "published": "2026-11-19T14:20:08+00:00",
-  "summary": "",
-  "score": 101
- },
- {
-  "id": "0b3a38ae0a194f39",
-  "source": "The Verge AI",
-  "title": "With the biggest IPO of all time, Anthropic\u2019s \u2018good guy\u2019 reputation is on the line",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
-  "published": "2026-11-19T14:25:37+00:00",
-  "summary": "Today is a new beginning for Anthropic: a years-in-the-making IPO that beat out SpaceX for most valuable of all time, having raised $81.3 billion and set an important precedent for the other public AI lab debuts to come. But it's not simply a financial milestone.",
-  "score": 0
- },
- {
-  "id": "153eadaaf7dceb6d",
-  "source": "Hacker News",
-  "title": "Show HN: Fast deterministic natural language search for OpenStreetMap data",
-  "url": "https://hippomaps.ch/?q=cafes+by+the+Limmat+100+m+from+the+lake+in+zurich#map=15.02/47.36708/8.54935",
-  "published": "2026-11-19T15:16:02+00:00",
-  "summary": "",
-  "score": 142
- },
- {
-  "id": "2600860578f34aa5",
-  "source": "The Verge AI",
-  "title": "ChatGPT can transcribe as you speak now with Live Dictation",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation",
-  "published": "2026-11-19T15:16:45+00:00",
-  "summary": "ChatGPT can receive audio prompts from your microphone faster now with a Live Dictation feature that transcribes as you speak, rather than waiting until you finish recording. It's rolling out now globally on all ChatGPT plans on the web, desktop app, and iOS and Android apps.",
-  "score": 0
- },
- {
-  "id": "c5a788d7efb7df80",
-  "source": "Hacker News",
-  "title": "Show HN: Watch weight-space programming in action with WebGPU",
-  "url": "https://tabbyml.github.io/weight-space-playground/",
-  "published": "2026-11-19T15:32:47+00:00",
-  "summary": "",
-  "score": 40
- },
- {
   "id": "5098d22408063b73",
   "source": "Hacker News",
   "title": "Inside PyPy: First Contact with RPython",
@@ -9969,7 +9906,7 @@
   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
   "published": "2026-12-06T13:36:11+00:00",
   "summary": "",
-  "score": 1167
+  "score": 1168
  },
  {
   "id": "87d1cf356f2bc1e8",
@@ -16476,7 +16413,7 @@
   "url": "https://news.ycombinator.com/item?id=50905886",
   "published": "2026-12-15T15:10:39+00:00",
   "summary": "",
-  "score": 130
+  "score": 131
  },
  {
   "id": "7b1a45eb0a6a905c",
@@ -16503,7 +16440,7 @@
   "url": "https://arxiv.org/abs/2612.19018",
   "published": "2026-12-15T15:44:26+00:00",
   "summary": "",
-  "score": 57
+  "score": 58
  },
  {
   "id": "ba2aeecae33d96a7",
@@ -16665,7 +16602,7 @@
   "url": "https://blog.comma.ai/openpilot1.0/",
   "published": "2026-12-15T19:14:36+00:00",
   "summary": "",
-  "score": 1128
+  "score": 1131
  },
  {
   "id": "4c8e7aa07bec6362",
@@ -17592,7 +17529,7 @@
   "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
   "published": "2026-12-16T17:29:10+00:00",
   "summary": "",
-  "score": 138
+  "score": 139
  },
  {
   "id": "a7c55c69828282dc",
@@ -17664,7 +17601,7 @@
   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
   "published": "2026-12-17T04:20:49+00:00",
   "summary": "",
-  "score": 330
+  "score": 331
  },
  {
   "id": "21ab988c4ce4ca76",
@@ -18474,7 +18411,7 @@
   "url": "https://www.anthropic.com/conjectures",
   "published": "2026-12-17T17:05:34+00:00",
   "summary": "",
-  "score": 670
+  "score": 671
  },
  {
   "id": "f4110be563fa6a85",
@@ -19338,7 +19275,7 @@
   "url": "https://github.com/web-casa/divemakeup",
   "published": "2026-12-18T05:30:04+00:00",
   "summary": "",
-  "score": 289
+  "score": 292
  },
  {
   "id": "5dc4fb0b6588d04e",
@@ -19410,7 +19347,7 @@
   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
   "published": "2026-12-18T16:04:39+00:00",
   "summary": "",
-  "score": 442
+  "score": 462
  },
  {
   "id": "5a77f8cdd42ca010",
@@ -19419,7 +19356,7 @@
   "url": "https://github.com/anthropics/rattle",
   "published": "2026-12-18T16:15:01+00:00",
   "summary": "",
-  "score": 681
+  "score": 748
  },
  {
   "id": "ad67aa4b8280fae6",
@@ -19428,7 +19365,7 @@
   "url": "https://news.ycombinator.com/item?id=50953555",
   "published": "2026-12-18T16:31:04+00:00",
   "summary": "",
-  "score": 83
+  "score": 90
  },
  {
   "id": "54092eafef1c44ac",
@@ -19437,7 +19374,7 @@
   "url": "https://github.com/emberian/swarmholler",
   "published": "2026-12-18T18:04:36+00:00",
   "summary": "",
-  "score": 304
+  "score": 329
  },
  {
   "id": "d2f963af8d6bf8f7",
@@ -19464,7 +19401,7 @@
   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
   "published": "2026-12-18T23:17:24+00:00",
   "summary": "",
-  "score": 479
+  "score": 531
  },
  {
   "id": "1e81f7a864f175c4",
@@ -19473,7 +19410,7 @@
   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "published": "2026-12-19T01:45:19+00:00",
   "summary": "",
-  "score": 540
+  "score": 629
  },
  {
   "id": "550f5b152a1e19b5",
@@ -19482,7 +19419,7 @@
   "url": "https://news.ycombinator.com/item?id=50960937",
   "published": "2026-12-19T03:07:18+00:00",
   "summary": "",
-  "score": 259
+  "score": 350
  },
  {
   "id": "a123c3cfef3407c9",
@@ -19491,6 +19428,51 @@
   "url": "https://opendingo.com/research/2026-11-popular-websites",
   "published": "2026-12-19T05:17:10+00:00",
   "summary": "",
-  "score": 287
+  "score": 338
+ },
+ {
+  "id": "628588c4c4ef8887",
+  "source": "The Verge AI",
+  "title": "Our favorite Installer things of 2026",
+  "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+  "published": "2026-12-19T13:00:00+00:00",
+  "summary": "Hi, friends! Welcome to Installer No.",
+  "score": 0
+ },
+ {
+  "id": "4980d15ecb357811",
+  "source": "Hacker News",
+  "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+  "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+  "published": "2026-12-19T13:39:22+00:00",
+  "summary": "",
+  "score": 118
+ },
+ {
+  "id": "e6d959b1ae835dec",
+  "source": "The Verge AI",
+  "title": "Of course AI can\u2019t make GTA VI",
+  "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+  "published": "2026-12-19T14:00:00+00:00",
+  "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "c8674f293dc35d69",
+  "source": "Hacker News",
+  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+  "url": "https://twitter.com/mark_k/status/2134189805395120497",
+  "published": "2026-12-19T14:06:24+00:00",
+  "summary": "",
+  "score": 376
+ },
+ {
+  "id": "62ac0a4ffafce5f9",
+  "source": "The Verge AI",
+  "title": "The year AI got better, and the backlash got worse",
+  "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "published": "2026-12-19T15:00:00+00:00",
+  "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
+  "score": 0
  }
 ]

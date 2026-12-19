@@ -1,6 +1,76 @@
 {
- "generated": "2026-12-19T11:15:11.912678+00:00",
+ "generated": "2026-12-19T16:17:31.942419+00:00",
  "stories": [
+  {
+   "id": "62ac0a4ffafce5f9",
+   "title": "The year AI got better, and the backlash got worse",
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
+   "published": "2026-12-19T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "published": "2026-12-19T15:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "c8674f293dc35d69",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "summary": "",
+   "published": "2026-12-19T14:06:24+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/mark_k/status/2134189805395120497",
+     "published": "2026-12-19T14:06:24+00:00"
+    }
+   ],
+   "score": 9.52
+  },
+  {
+   "id": "e6d959b1ae835dec",
+   "title": "Of course AI can\u2019t make GTA VI",
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [\u2026]",
+   "published": "2026-12-19T14:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+     "published": "2026-12-19T14:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "4980d15ecb357811",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "summary": "",
+   "published": "2026-12-19T13:39:22+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+     "published": "2026-12-19T13:39:22+00:00"
+    }
+   ],
+   "score": 4.359999999999999
+  },
+  {
+   "id": "628588c4c4ef8887",
+   "title": "Our favorite Installer things of 2026",
+   "summary": "Hi, friends! Welcome to Installer No.",
+   "published": "2026-12-19T13:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+     "published": "2026-12-19T13:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
   {
    "id": "a123c3cfef3407c9",
    "title": "\u201cReject all\u201d didn\u2019t stop tracking on popular websites where the click worked",
@@ -13,7 +83,7 @@
      "published": "2026-12-19T05:17:10+00:00"
     }
    ],
-   "score": 7.74
+   "score": 8.76
   },
   {
    "id": "550f5b152a1e19b5",
@@ -27,7 +97,7 @@
      "published": "2026-12-19T03:07:18+00:00"
     }
    ],
-   "score": 7.18
+   "score": 9.0
   },
   {
    "id": "1e81f7a864f175c4",
@@ -41,7 +111,7 @@
      "published": "2026-12-19T01:45:19+00:00"
     }
    ],
-   "score": 12.8
+   "score": 14.58
   },
   {
    "id": "5a77f8cdd42ca010",
@@ -60,7 +130,7 @@
      "published": "2026-12-18T23:17:24+00:00"
     }
    ],
-   "score": 27.2
+   "score": 29.58
   },
   {
    "id": "250fe17bbcbb989e",
@@ -107,7 +177,7 @@
      "published": "2026-12-18T18:04:36+00:00"
     }
    ],
-   "score": 8.08
+   "score": 8.58
   },
   {
    "id": "ad67aa4b8280fae6",
@@ -121,7 +191,7 @@
      "published": "2026-12-18T16:31:04+00:00"
     }
    ],
-   "score": 3.66
+   "score": 3.8
   },
   {
    "id": "3aeade938fbaf241",
@@ -140,7 +210,7 @@
      "published": "2026-12-18T16:04:39+00:00"
     }
    ],
-   "score": 12.84
+   "score": 13.24
   },
   {
    "id": "2311d667b1478598",
@@ -248,7 +318,7 @@
      "published": "2026-12-18T05:30:04+00:00"
     }
    ],
-   "score": 24.64
+   "score": 24.7
   },
   {
    "id": "e86c773126ef292a",
@@ -1752,7 +1822,7 @@
      "published": "2026-12-17T17:05:34+00:00"
     }
    ],
-   "score": 15.4
+   "score": 15.42
   },
   {
    "id": "7379159793efdd5e",
@@ -3135,7 +3205,7 @@
      "published": "2026-12-17T04:20:49+00:00"
     }
    ],
-   "score": 8.6
+   "score": 8.620000000000001
   },
   {
    "id": "3bf7f4bcfffbb288",
@@ -3247,7 +3317,7 @@
      "published": "2026-12-16T17:29:10+00:00"
     }
    ],
-   "score": 4.76
+   "score": 4.779999999999999
   },
   {
    "id": "b58f395e0bf10354",
@@ -4676,7 +4746,7 @@
      "published": "2026-12-15T19:14:36+00:00"
     }
    ],
-   "score": 24.56
+   "score": 24.62
   },
   {
    "id": "4afa42db7b1f7a2c",
@@ -4928,7 +4998,7 @@
      "published": "2026-12-15T15:44:26+00:00"
     }
    ],
-   "score": 3.1399999999999997
+   "score": 3.16
   },
   {
    "id": "baeb5cb495d6877f",
@@ -4975,7 +5045,7 @@
      "published": "2026-12-15T15:10:39+00:00"
     }
    ],
-   "score": 4.6
+   "score": 4.62
   },
   {
    "id": "a4534d543522bc17",
@@ -14660,7 +14730,7 @@
      "published": "2026-12-06T13:36:11+00:00"
     }
    ],
-   "score": 25.34
+   "score": 25.36
   },
   {
    "id": "58b91e16b6757d58",
@@ -27841,104 +27911,6 @@
     }
    ],
    "score": 3.4
-  },
-  {
-   "id": "c5a788d7efb7df80",
-   "title": "Show HN: Watch weight-space programming in action with WebGPU",
-   "summary": "",
-   "published": "2026-11-19T15:32:47+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://tabbyml.github.io/weight-space-playground/",
-     "published": "2026-11-19T15:32:47+00:00"
-    }
-   ],
-   "score": 2.8
-  },
-  {
-   "id": "2600860578f34aa5",
-   "title": "ChatGPT can transcribe as you speak now with Live Dictation",
-   "summary": "ChatGPT can receive audio prompts from your microphone faster now with a Live Dictation feature that transcribes as you speak, rather than waiting until you finish recording. It's rolling out now globally on all ChatGPT plans on the web, desktop app, and iOS and Android apps.",
-   "published": "2026-11-19T15:16:45+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation",
-     "published": "2026-11-19T15:16:45+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "153eadaaf7dceb6d",
-   "title": "Show HN: Fast deterministic natural language search for OpenStreetMap data",
-   "summary": "",
-   "published": "2026-11-19T15:16:02+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://hippomaps.ch/?q=cafes+by+the+Limmat+100+m+from+the+lake+in+zurich#map=15.02/47.36708/8.54935",
-     "published": "2026-11-19T15:16:02+00:00"
-    }
-   ],
-   "score": 4.84
-  },
-  {
-   "id": "0b3a38ae0a194f39",
-   "title": "With the biggest IPO of all time, Anthropic\u2019s \u2018good guy\u2019 reputation is on the line",
-   "summary": "Today is a new beginning for Anthropic: a years-in-the-making IPO that beat out SpaceX for most valuable of all time, having raised $81.3 billion and set an important precedent for the other public AI lab debuts to come. But it's not simply a financial milestone.",
-   "published": "2026-11-19T14:25:37+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
-     "published": "2026-11-19T14:25:37+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "749c670c97387dc6",
-   "title": "OpenAI still has a WebRTC Problem",
-   "summary": "",
-   "published": "2026-11-19T14:20:08+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://moq.dev/blog/webrtc-is-still-the-problem/",
-     "published": "2026-11-19T14:20:08+00:00"
-    }
-   ],
-   "score": 4.02
-  },
-  {
-   "id": "029ded4e9a8f172f",
-   "title": "I let Apple\u2019s always-listening AI summarize my life for two weeks",
-   "summary": "Was it worth it? I've been asking myself this quite a bit over the last month or so while testing both the Amazon Bee Frontier and Siri Recap on the Apple Watch Ultra 4.",
-   "published": "2026-11-19T13:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
-     "published": "2026-11-19T13:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "fdfefb89d61360e3",
-   "title": "Canva adds an AI \u2018off\u2019 button",
-   "summary": "Canva will now allow you to turn off its generative AI features. With this change, you can disable the graphic design platform's array of AI tools, such as its AI photo-extending Magic Expand feature, as well as turn off the ability to generate images with its Canva chatbot.",
-   "published": "2026-11-19T12:30:00+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
-     "published": "2026-11-19T12:30:00+00:00"
-    }
-   ],
-   "score": 2.0
   }
  ]
 }
