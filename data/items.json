@@ -1,113 +1,5 @@
 [
  {
-  "id": "5098d22408063b73",
-  "source": "Hacker News",
-  "title": "Inside PyPy: First Contact with RPython",
-  "url": "https://bernsteinbear.com/blog/inside-pypy-first-contact-with-rpython/",
-  "published": "2026-11-19T16:26:51+00:00",
-  "summary": "",
-  "score": 70
- },
- {
-  "id": "5d7ae07855bb5adc",
-  "source": "Hacker News",
-  "title": "Launch HN: Onlook (YC W25) \u2013 An open-source developer tool for designers",
-  "url": "https://github.com/onlook-dev/onlook/",
-  "published": "2026-11-19T16:34:04+00:00",
-  "summary": "",
-  "score": 125
- },
- {
-  "id": "2a92e8f73fe8e796",
-  "source": "Hacker News",
-  "title": "Anthropic (ANT) stock lists at nearly $2T valuation",
-  "url": "https://news.ycombinator.com/item?id=50562528",
-  "published": "2026-11-19T16:47:32+00:00",
-  "summary": "",
-  "score": 39
- },
- {
-  "id": "d0946e26531ae61b",
-  "source": "The Verge AI",
-  "title": "Anthropic starts trading on Wall Street",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
-  "published": "2026-11-19T16:52:01+00:00",
-  "summary": "Anthropic has officially gone public. It began trading on the Nasdaq under the ticker symbol \"ANT\" at $111.50 per share, up from its initial $83 per share price that put company's value at around $1.5 trillion.",
-  "score": 0
- },
- {
-  "id": "c3e7758a237362e2",
-  "source": "Google AI",
-  "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-  "published": "2026-11-19T17:00:00+00:00",
-  "summary": "Walter Isaacson joins Google to discuss how history\u2019s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-  "score": 0
- },
- {
-  "id": "450b4071a471de36",
-  "source": "Hacker News",
-  "title": "Anthropic\u2019s Nasdaq debut",
-  "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
-  "published": "2026-11-19T17:02:40+00:00",
-  "summary": "",
-  "score": 1147
- },
- {
-  "id": "122be7cf5dd94362",
-  "source": "Hacker News",
-  "title": "Claude solves two open problems in the physics of black holes",
-  "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-  "published": "2026-11-19T17:30:44+00:00",
-  "summary": "",
-  "score": 580
- },
- {
-  "id": "57728669e04868ae",
-  "source": "Google AI",
-  "title": "Introducing Tool Retrieval in the Gemini API",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-  "published": "2026-11-19T18:00:00+00:00",
-  "summary": "Gemini spark on a space background",
-  "score": 0
- },
- {
-  "id": "a628e3d51eab8a75",
-  "source": "The Verge AI",
-  "title": "Gemini on Mac can now use your computer",
-  "url": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
-  "published": "2026-11-19T18:21:13+00:00",
-  "summary": "Google's Gemini app for macOS now has computer use, meaning it can help you \"get multi-step tasks done across your local files, desktop apps, and the web,\" the company says. Google suggests the feature might be useful for things like speeding up workflows, filling in forms, making presentations, and listing items for sale.",
-  "score": 0
- },
- {
-  "id": "87c903673df20405",
-  "source": "Hacker News",
-  "title": "No Bailout for the AI Bubble, Anthropic IPO Protesters Say",
-  "url": "https://www.techpolicy.press/no-bailout-for-the-ai-bubble-anthropic-ipo-protesters-say/",
-  "published": "2026-11-19T18:42:13+00:00",
-  "summary": "",
-  "score": 51
- },
- {
-  "id": "6900f6014b2aa0cd",
-  "source": "The Verge AI",
-  "title": "Google is putting AI chats right on the homepage",
-  "url": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
-  "published": "2026-11-19T20:05:06+00:00",
-  "summary": "Google is updating its homepage to include AI searches. In a post on X, Google's vice president of product, Robby Stein, shows how you can now open a collapsible sidebar to view and continue your AI chats.",
-  "score": 0
- },
- {
-  "id": "b0341a0ae375085e",
-  "source": "The Verge AI",
-  "title": "Meta\u2019s Muse Charm might cost $300",
-  "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-  "published": "2026-11-19T20:22:17+00:00",
-  "summary": "Meta is planning to price the Muse Charm, a little gadget with a screen that lets you chat with your Muse AI agent, at $300, according to The Information. CEO Mark Zuckerberg revealed the gadget earlier this year and said the company expected to ship the Charm \"in time for the holidays in December,\" but [\u2026]",
-  "score": 0
- },
- {
   "id": "74e2df77898470ff",
   "source": "The Verge AI",
   "title": "A brief history of Nvidia\u2019s recent stock fluctuations",
@@ -14397,7 +14289,7 @@
   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
   "published": "2026-12-11T12:28:05+00:00",
   "summary": "",
-  "score": 2110
+  "score": 2111
  },
  {
   "id": "2e75e39e5d59c7fc",
@@ -15513,7 +15405,7 @@
   "url": "https://openai.com/index/meet-skydive/",
   "published": "2026-12-14T19:02:44+00:00",
   "summary": "",
-  "score": 1699
+  "score": 1700
  },
  {
   "id": "596894ac2d3e333e",
@@ -16656,7 +16548,7 @@
   "url": "https://openintelligence.foundation/protect-open-models/",
   "published": "2026-12-16T00:36:57+00:00",
   "summary": "",
-  "score": 1238
+  "score": 1239
  },
  {
   "id": "467051d5f6b263c4",
@@ -17601,7 +17493,7 @@
   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
   "published": "2026-12-17T04:20:49+00:00",
   "summary": "",
-  "score": 331
+  "score": 332
  },
  {
   "id": "21ab988c4ce4ca76",
@@ -18375,7 +18267,7 @@
   "url": "https://www.impulselabs.ai/",
   "published": "2026-12-17T15:08:05+00:00",
   "summary": "",
-  "score": 31
+  "score": 32
  },
  {
   "id": "7379159793efdd5e",
@@ -18456,7 +18348,7 @@
   "url": "https://whiteboard.build/",
   "published": "2026-12-17T19:35:30+00:00",
   "summary": "",
-  "score": 62
+  "score": 63
  },
  {
   "id": "cdc41b42f54c7b29",
@@ -19275,7 +19167,7 @@
   "url": "https://github.com/web-casa/divemakeup",
   "published": "2026-12-18T05:30:04+00:00",
   "summary": "",
-  "score": 292
+  "score": 293
  },
  {
   "id": "5dc4fb0b6588d04e",
@@ -19284,7 +19176,7 @@
   "url": "https://arxiv.org/abs/2612.28743",
   "published": "2026-12-18T07:55:04+00:00",
   "summary": "",
-  "score": 61
+  "score": 64
  },
  {
   "id": "d7e1ba763c15f50e",
@@ -19347,7 +19239,7 @@
   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
   "published": "2026-12-18T16:04:39+00:00",
   "summary": "",
-  "score": 462
+  "score": 468
  },
  {
   "id": "5a77f8cdd42ca010",
@@ -19356,7 +19248,7 @@
   "url": "https://github.com/anthropics/rattle",
   "published": "2026-12-18T16:15:01+00:00",
   "summary": "",
-  "score": 748
+  "score": 787
  },
  {
   "id": "ad67aa4b8280fae6",
@@ -19365,7 +19257,7 @@
   "url": "https://news.ycombinator.com/item?id=50953555",
   "published": "2026-12-18T16:31:04+00:00",
   "summary": "",
-  "score": 90
+  "score": 93
  },
  {
   "id": "54092eafef1c44ac",
@@ -19374,7 +19266,7 @@
   "url": "https://github.com/emberian/swarmholler",
   "published": "2026-12-18T18:04:36+00:00",
   "summary": "",
-  "score": 329
+  "score": 344
  },
  {
   "id": "d2f963af8d6bf8f7",
@@ -19401,7 +19293,7 @@
   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
   "published": "2026-12-18T23:17:24+00:00",
   "summary": "",
-  "score": 531
+  "score": 549
  },
  {
   "id": "1e81f7a864f175c4",
@@ -19410,7 +19302,7 @@
   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "published": "2026-12-19T01:45:19+00:00",
   "summary": "",
-  "score": 629
+  "score": 699
  },
  {
   "id": "550f5b152a1e19b5",
@@ -19419,7 +19311,7 @@
   "url": "https://news.ycombinator.com/item?id=50960937",
   "published": "2026-12-19T03:07:18+00:00",
   "summary": "",
-  "score": 350
+  "score": 391
  },
  {
   "id": "a123c3cfef3407c9",
@@ -19428,7 +19320,16 @@
   "url": "https://opendingo.com/research/2026-11-popular-websites",
   "published": "2026-12-19T05:17:10+00:00",
   "summary": "",
-  "score": 338
+  "score": 351
+ },
+ {
+  "id": "8e43121a6f6e3f78",
+  "source": "Hacker News",
+  "title": "Show HN: ML News \u2013 Hacker News for machine learning related content",
+  "url": "https://mlnews.fyi/",
+  "published": "2026-12-19T07:25:36+00:00",
+  "summary": "",
+  "score": 32
  },
  {
   "id": "628588c4c4ef8887",
@@ -19446,7 +19347,7 @@
   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
   "published": "2026-12-19T13:39:22+00:00",
   "summary": "",
-  "score": 118
+  "score": 306
  },
  {
   "id": "e6d959b1ae835dec",
@@ -19464,7 +19365,7 @@
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "published": "2026-12-19T14:06:24+00:00",
   "summary": "",
-  "score": 376
+  "score": 1418
  },
  {
   "id": "62ac0a4ffafce5f9",
@@ -19474,5 +19375,32 @@
   "published": "2026-12-19T15:00:00+00:00",
   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
   "score": 0
+ },
+ {
+  "id": "682b1e9d3210ded1",
+  "source": "Hacker News",
+  "title": "Why Anthropic is in panic now",
+  "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+  "published": "2026-12-19T16:39:31+00:00",
+  "summary": "",
+  "score": 44
+ },
+ {
+  "id": "2c39a11c4d8d5249",
+  "source": "Hacker News",
+  "title": "Brilliant Computer Chip Din\u00e9 Weaving",
+  "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+  "published": "2026-12-19T17:58:06+00:00",
+  "summary": "",
+  "score": 73
+ },
+ {
+  "id": "dbac23fc743de97b",
+  "source": "Hacker News",
+  "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+  "url": "https://news.ycombinator.com/item?id=50968353",
+  "published": "2026-12-19T18:29:30+00:00",
+  "summary": "",
+  "score": 433
  }
 ]
