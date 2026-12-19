@@ -1,23 +1,5 @@
 [
  {
-  "id": "74e2df77898470ff",
-  "source": "The Verge AI",
-  "title": "A brief history of Nvidia\u2019s recent stock fluctuations",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1038063/nvidia-stock-market-price-earnings",
-  "published": "2026-11-19T21:59:35+00:00",
-  "summary": "\"We've got this,\" Colette Kress, interim CEO of Nvidia, said Tuesday night as she closed out the embattled chip company's third quarter earnings call. By Thursday, the company's stock price was hovering at around $150 per share, a nearly 40 percent drop from its all-time high on October 6th, and wiping out a brief post-earnings [\u2026]",
-  "score": 0
- },
- {
-  "id": "a22c687c439c6aed",
-  "source": "The Verge AI",
-  "title": "Apple is hiring engineers to build its own AI agent",
-  "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-  "published": "2026-11-19T22:31:41+00:00",
-  "summary": "Apple is working on its own AI agent that can perform a range of tasks for you, including browsing the web, working across apps, writing code, and calling services. That's according to a now-removed job listing spotted by Bloomberg, which said Apple is looking for an engineer to lead the creation of an agentic AI [\u2026]",
-  "score": 0
- },
- {
   "id": "f4784c30400364a2",
   "source": "OpenAI",
   "title": "Can AI help scientists identify promising drug candidates?",
@@ -16494,7 +16476,7 @@
   "url": "https://blog.comma.ai/openpilot1.0/",
   "published": "2026-12-15T19:14:36+00:00",
   "summary": "",
-  "score": 1131
+  "score": 1132
  },
  {
   "id": "4c8e7aa07bec6362",
@@ -17493,7 +17475,7 @@
   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
   "published": "2026-12-17T04:20:49+00:00",
   "summary": "",
-  "score": 332
+  "score": 333
  },
  {
   "id": "21ab988c4ce4ca76",
@@ -18303,7 +18285,7 @@
   "url": "https://www.anthropic.com/conjectures",
   "published": "2026-12-17T17:05:34+00:00",
   "summary": "",
-  "score": 671
+  "score": 673
  },
  {
   "id": "f4110be563fa6a85",
@@ -18412,6 +18394,15 @@
   "published": "2026-12-18T00:00:00+00:00",
   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
   "score": 0
+ },
+ {
+  "id": "aafd7d4c318d36e3",
+  "source": "Hacker News",
+  "title": "FLAME: Modified LAME MP3 encoder",
+  "url": "https://github.com/marcoarment/flame",
+  "published": "2026-12-18T01:47:45+00:00",
+  "summary": "",
+  "score": 84
  },
  {
   "id": "51ece29d8d93b458",
@@ -19239,7 +19230,7 @@
   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
   "published": "2026-12-18T16:04:39+00:00",
   "summary": "",
-  "score": 468
+  "score": 470
  },
  {
   "id": "5a77f8cdd42ca010",
@@ -19248,7 +19239,7 @@
   "url": "https://github.com/anthropics/rattle",
   "published": "2026-12-18T16:15:01+00:00",
   "summary": "",
-  "score": 787
+  "score": 792
  },
  {
   "id": "ad67aa4b8280fae6",
@@ -19257,7 +19248,7 @@
   "url": "https://news.ycombinator.com/item?id=50953555",
   "published": "2026-12-18T16:31:04+00:00",
   "summary": "",
-  "score": 93
+  "score": 96
  },
  {
   "id": "54092eafef1c44ac",
@@ -19266,7 +19257,7 @@
   "url": "https://github.com/emberian/swarmholler",
   "published": "2026-12-18T18:04:36+00:00",
   "summary": "",
-  "score": 344
+  "score": 353
  },
  {
   "id": "d2f963af8d6bf8f7",
@@ -19293,7 +19284,7 @@
   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
   "published": "2026-12-18T23:17:24+00:00",
   "summary": "",
-  "score": 549
+  "score": 560
  },
  {
   "id": "1e81f7a864f175c4",
@@ -19302,7 +19293,7 @@
   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "published": "2026-12-19T01:45:19+00:00",
   "summary": "",
-  "score": 699
+  "score": 747
  },
  {
   "id": "550f5b152a1e19b5",
@@ -19311,7 +19302,7 @@
   "url": "https://news.ycombinator.com/item?id=50960937",
   "published": "2026-12-19T03:07:18+00:00",
   "summary": "",
-  "score": 391
+  "score": 398
  },
  {
   "id": "a123c3cfef3407c9",
@@ -19320,7 +19311,7 @@
   "url": "https://opendingo.com/research/2026-11-popular-websites",
   "published": "2026-12-19T05:17:10+00:00",
   "summary": "",
-  "score": 351
+  "score": 357
  },
  {
   "id": "8e43121a6f6e3f78",
@@ -19329,7 +19320,7 @@
   "url": "https://mlnews.fyi/",
   "published": "2026-12-19T07:25:36+00:00",
   "summary": "",
-  "score": 32
+  "score": 33
  },
  {
   "id": "628588c4c4ef8887",
@@ -19347,7 +19338,7 @@
   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
   "published": "2026-12-19T13:39:22+00:00",
   "summary": "",
-  "score": 306
+  "score": 319
  },
  {
   "id": "e6d959b1ae835dec",
@@ -19365,7 +19356,7 @@
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "published": "2026-12-19T14:06:24+00:00",
   "summary": "",
-  "score": 1418
+  "score": 1841
  },
  {
   "id": "62ac0a4ffafce5f9",
@@ -19377,30 +19368,39 @@
   "score": 0
  },
  {
+  "id": "e7e93725e8b8b903",
+  "source": "Hacker News",
+  "title": "Linux in the Land of LLMs [video]",
+  "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+  "published": "2026-12-19T16:08:32+00:00",
+  "summary": "",
+  "score": 47
+ },
+ {
   "id": "682b1e9d3210ded1",
   "source": "Hacker News",
   "title": "Why Anthropic is in panic now",
   "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
   "published": "2026-12-19T16:39:31+00:00",
   "summary": "",
-  "score": 44
+  "score": 45
  },
  {
   "id": "2c39a11c4d8d5249",
   "source": "Hacker News",
-  "title": "Brilliant Computer Chip Din\u00e9 Weaving",
+  "title": "Brilliant computer chip Din\u00e9 weaving",
   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
   "published": "2026-12-19T17:58:06+00:00",
   "summary": "",
-  "score": 73
+  "score": 117
  },
  {
   "id": "dbac23fc743de97b",
   "source": "Hacker News",
-  "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+  "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
   "url": "https://news.ycombinator.com/item?id=50968353",
   "published": "2026-12-19T18:29:30+00:00",
   "summary": "",
-  "score": 433
+  "score": 929
  }
 ]
