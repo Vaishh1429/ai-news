@@ -1,104 +1,5 @@
 [
  {
-  "id": "0c3c8b23c6caec3f",
-  "source": "Google DeepMind",
-  "title": "Introducing Gemini 4 Neon",
-  "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-  "published": "2026-11-18T21:35:43+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "10efd2d033faf6b0",
-  "source": "Google DeepMind",
-  "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-  "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-  "published": "2026-11-18T21:35:43+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "f00d83341f65cba8",
-  "source": "Hacker News",
-  "title": "LLM assisted reverse engineering",
-  "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
-  "published": "2026-11-18T22:29:13+00:00",
-  "summary": "",
-  "score": 317
- },
- {
-  "id": "b429cb510b698793",
-  "source": "The Verge AI",
-  "title": "The nation\u2019s largest school districts consider ditching Google Search",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
-  "published": "2026-11-18T23:18:35+00:00",
-  "summary": "New York, Los Angeles, and Chicago schools are considering Google alternatives after the company said it will disable Search for schools that opt out of its AI features, according to The New York Times. Starting next year, schools will not have the option to disable Gemini-powered features without also disabling Search.",
-  "score": 0
- },
- {
-  "id": "909b75797cd1319b",
-  "source": "Hacker News",
-  "title": "Anthropic prices initial public offering",
-  "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-  "published": "2026-11-18T23:30:09+00:00",
-  "summary": "",
-  "score": 423
- },
- {
-  "id": "4b08ec50268e04a4",
-  "source": "OpenAI",
-  "title": "Deploying Daybreak Red",
-  "url": "https://openai.com/business/learn/deploying-daybreak-red",
-  "published": "2026-11-19T00:00:00+00:00",
-  "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-  "score": 0
- },
- {
-  "id": "cb99e2baa62e7866",
-  "source": "OpenAI",
-  "title": "See PR scans in action",
-  "url": "https://openai.com/business/learn/pr-scans-demo",
-  "published": "2026-11-19T00:00:00+00:00",
-  "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-  "score": 0
- },
- {
-  "id": "e29ac258c013c12c",
-  "source": "OpenAI",
-  "title": "Explore the Codex Security Plugin",
-  "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-  "published": "2026-11-19T00:00:00+00:00",
-  "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-  "score": 0
- },
- {
-  "id": "a2fb00344062975f",
-  "source": "OpenAI",
-  "title": "Get started with Daybreak Blue",
-  "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-  "published": "2026-11-19T00:00:00+00:00",
-  "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-  "score": 0
- },
- {
-  "id": "7d99e1aa81cc1163",
-  "source": "Hacker News",
-  "title": "Previous-Token Prediction Based LLM Inversion for Prompt Reconstruction",
-  "url": "https://arxiv.org/abs/2607.29378",
-  "published": "2026-11-19T01:27:02+00:00",
-  "summary": "",
-  "score": 48
- },
- {
-  "id": "5f16696a8573af30",
-  "source": "Hacker News",
-  "title": "Ask HN: Tips for transitioning from web development to embedded/firmware?",
-  "url": "https://news.ycombinator.com/item?id=50555002",
-  "published": "2026-11-19T01:37:45+00:00",
-  "summary": "",
-  "score": 153
- },
- {
   "id": "68f14fafc9ad693d",
   "source": "arXiv cs.LG",
   "title": "Neural Network-Based Modeling of Hysteretic Systems: From Prandtl and Preisach Neural Networks to Neuro-Madelung and Neuroplastic Continuous Models",
@@ -12453,7 +12354,7 @@
   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
   "published": "2026-12-08T11:43:29+00:00",
   "summary": "",
-  "score": 515
+  "score": 516
  },
  {
   "id": "5f2a21e9819a681e",
@@ -17313,7 +17214,7 @@
   "url": "https://news.ycombinator.com/item?id=50905886",
   "published": "2026-12-15T15:10:39+00:00",
   "summary": "",
-  "score": 129
+  "score": 130
  },
  {
   "id": "7b1a45eb0a6a905c",
@@ -18375,7 +18276,7 @@
   "url": "https://github.com/saadkamal/opensky",
   "published": "2026-12-16T15:19:06+00:00",
   "summary": "",
-  "score": 602
+  "score": 606
  },
  {
   "id": "abd11cb3bd40f8e3",
@@ -19257,7 +19158,7 @@
   "url": "https://openii.gs/",
   "published": "2026-12-17T14:31:16+00:00",
   "summary": "",
-  "score": 62
+  "score": 64
  },
  {
   "id": "0fefa541990cf9bd",
@@ -19311,7 +19212,7 @@
   "url": "https://www.anthropic.com/conjectures",
   "published": "2026-12-17T17:05:34+00:00",
   "summary": "",
-  "score": 663
+  "score": 664
  },
  {
   "id": "f4110be563fa6a85",
@@ -19356,7 +19257,7 @@
   "url": "https://whiteboard.build/",
   "published": "2026-12-17T19:35:30+00:00",
   "summary": "",
-  "score": 59
+  "score": 61
  },
  {
   "id": "cdc41b42f54c7b29",
@@ -19392,6 +19293,33 @@
   "url": "https://openai.com/index/market-beyond-your-means",
   "published": "2026-12-18T00:00:00+00:00",
   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+  "score": 0
+ },
+ {
+  "id": "82e2ef08ecd121b5",
+  "source": "OpenAI",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "published": "2026-12-18T00:00:00+00:00",
+  "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+  "score": 0
+ },
+ {
+  "id": "d0c14dbf5a76a849",
+  "source": "OpenAI",
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "url": "https://openai.com/business/customer-stories/qodo",
+  "published": "2026-12-18T00:00:00+00:00",
+  "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+  "score": 0
+ },
+ {
+  "id": "d89c0cd582d77935",
+  "source": "OpenAI",
+  "title": "From better models to faster inference with Etched",
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "published": "2026-12-18T00:00:00+00:00",
+  "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
   "score": 0
  },
  {
@@ -20139,7 +20067,7 @@
   "url": "https://github.com/web-casa/divemakeup",
   "published": "2026-12-18T05:30:04+00:00",
   "summary": "",
-  "score": 263
+  "score": 276
  },
  {
   "id": "5dc4fb0b6588d04e",
@@ -20175,7 +20103,7 @@
   "url": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
   "published": "2026-12-18T08:39:28+00:00",
   "summary": "",
-  "score": 41
+  "score": 43
  },
  {
   "id": "7937d54a3be5daec",
@@ -20211,7 +20139,7 @@
   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
   "published": "2026-12-18T16:04:39+00:00",
   "summary": "",
-  "score": 334
+  "score": 410
  },
  {
   "id": "5a77f8cdd42ca010",
@@ -20220,7 +20148,16 @@
   "url": "https://github.com/anthropics/rattle",
   "published": "2026-12-18T16:15:01+00:00",
   "summary": "",
-  "score": 442
+  "score": 591
+ },
+ {
+  "id": "ad67aa4b8280fae6",
+  "source": "Hacker News",
+  "title": "Ask HN: Intentional Typos on HN?",
+  "url": "https://news.ycombinator.com/item?id=50953555",
+  "published": "2026-12-18T16:31:04+00:00",
+  "summary": "",
+  "score": 72
  },
  {
   "id": "54092eafef1c44ac",
@@ -20229,6 +20166,42 @@
   "url": "https://github.com/emberian/swarmholler",
   "published": "2026-12-18T18:04:36+00:00",
   "summary": "",
-  "score": 118
+  "score": 223
+ },
+ {
+  "id": "d2f963af8d6bf8f7",
+  "source": "The Verge AI",
+  "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+  "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "published": "2026-12-18T22:37:33+00:00",
+  "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "2fe628f83eba969f",
+  "source": "The Verge AI",
+  "title": "ChatGPT\u2019s Skydive voice control is now on Windows",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "published": "2026-12-18T23:04:08+00:00",
+  "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "3cb3ef82214d06f8",
+  "source": "Hacker News",
+  "title": "Three bugs in Anthropic's verified Rattle parser",
+  "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "published": "2026-12-18T23:17:24+00:00",
+  "summary": "",
+  "score": 304
+ },
+ {
+  "id": "1e81f7a864f175c4",
+  "source": "Hacker News",
+  "title": "Expanding our safeguards on AI research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "published": "2026-12-19T01:45:19+00:00",
+  "summary": "",
+  "score": 73
  }
 ]

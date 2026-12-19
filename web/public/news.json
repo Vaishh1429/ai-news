@@ -1,6 +1,72 @@
 {
- "generated": "2026-12-18T21:27:03.525206+00:00",
+ "generated": "2026-12-19T03:12:20.273407+00:00",
  "stories": [
+  {
+   "id": "1e81f7a864f175c4",
+   "title": "Expanding our safeguards on AI research",
+   "summary": "",
+   "published": "2026-12-19T01:45:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "published": "2026-12-19T01:45:19+00:00"
+    }
+   ],
+   "score": 3.46
+  },
+  {
+   "id": "5a77f8cdd42ca010",
+   "title": "Anthropic's Rattle Language",
+   "summary": "",
+   "published": "2026-12-18T23:17:24+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/anthropics/rattle",
+     "published": "2026-12-18T16:15:01+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+     "published": "2026-12-18T23:17:24+00:00"
+    }
+   ],
+   "score": 21.9
+  },
+  {
+   "id": "250fe17bbcbb989e",
+   "title": "Meet Skydive",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "published": "2026-12-18T23:04:08+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/meet-skydive",
+     "published": "2026-12-14T18:00:00+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "published": "2026-12-18T23:04:08+00:00"
+    }
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "d2f963af8d6bf8f7",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [\u2026]",
+   "published": "2026-12-18T22:37:33+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+     "published": "2026-12-18T22:37:33+00:00"
+    }
+   ],
+   "score": 2.0
+  },
   {
    "id": "54092eafef1c44ac",
    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
@@ -13,21 +79,21 @@
      "published": "2026-12-18T18:04:36+00:00"
     }
    ],
-   "score": 4.359999999999999
+   "score": 6.46
   },
   {
-   "id": "5a77f8cdd42ca010",
-   "title": "Anthropic's Rattle Language",
+   "id": "ad67aa4b8280fae6",
+   "title": "Ask HN: Intentional Typos on HN?",
    "summary": "",
-   "published": "2026-12-18T16:15:01+00:00",
+   "published": "2026-12-18T16:31:04+00:00",
    "sources": [
     {
      "name": "Hacker News",
-     "url": "https://github.com/anthropics/rattle",
-     "published": "2026-12-18T16:15:01+00:00"
+     "url": "https://news.ycombinator.com/item?id=50953555",
+     "published": "2026-12-18T16:31:04+00:00"
     }
    ],
-   "score": 10.84
+   "score": 3.44
   },
   {
    "id": "3aeade938fbaf241",
@@ -46,7 +112,7 @@
      "published": "2026-12-18T16:04:39+00:00"
     }
    ],
-   "score": 10.68
+   "score": 12.2
   },
   {
    "id": "2311d667b1478598",
@@ -102,7 +168,7 @@
      "published": "2026-12-18T08:39:28+00:00"
     }
    ],
-   "score": 2.82
+   "score": 2.86
   },
   {
    "id": "d7e1ba763c15f50e",
@@ -154,7 +220,7 @@
      "published": "2026-12-18T05:30:04+00:00"
     }
    ],
-   "score": 24.02
+   "score": 24.36
   },
   {
    "id": "e86c773126ef292a",
@@ -1553,6 +1619,48 @@
    "score": 2.0
   },
   {
+   "id": "82e2ef08ecd121b5",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "published": "2026-12-18T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+     "published": "2026-12-18T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "d0c14dbf5a76a849",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "published": "2026-12-18T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/qodo",
+     "published": "2026-12-18T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "d89c0cd582d77935",
+   "title": "From better models to faster inference with Etched",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "published": "2026-12-18T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/faster-inference-with-etched",
+     "published": "2026-12-18T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
    "id": "59f1bf3e6f68d026",
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
    "summary": "",
@@ -1592,7 +1700,7 @@
      "published": "2026-12-17T19:35:30+00:00"
     }
    ],
-   "score": 3.1799999999999997
+   "score": 3.2199999999999998
   },
   {
    "id": "826ff95d406e8277",
@@ -1662,7 +1770,7 @@
      "published": "2026-12-17T17:05:34+00:00"
     }
    ],
-   "score": 15.26
+   "score": 15.28
   },
   {
    "id": "7379159793efdd5e",
@@ -1746,7 +1854,7 @@
      "published": "2026-12-17T14:31:16+00:00"
     }
    ],
-   "score": 3.24
+   "score": 3.2800000000000002
   },
   {
    "id": "9536f9f14d7960b7",
@@ -4919,7 +5027,7 @@
      "published": "2026-12-15T15:10:39+00:00"
     }
    ],
-   "score": 4.58
+   "score": 4.6
   },
   {
    "id": "a4534d543522bc17",
@@ -6384,20 +6492,6 @@
      "name": "MIT Tech Review AI",
      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
      "published": "2026-12-14T18:07:49+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "250fe17bbcbb989e",
-   "title": "Meet Skydive",
-   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-   "published": "2026-12-14T18:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/meet-skydive",
-     "published": "2026-12-14T18:00:00+00:00"
     }
    ],
    "score": 2.0
@@ -12317,7 +12411,7 @@
      "published": "2026-12-08T11:43:29+00:00"
     }
    ],
-   "score": 12.3
+   "score": 12.32
   },
   {
    "id": "f5057674b7581418",
@@ -27714,21 +27808,11 @@
    "score": 13.6
   },
   {
-   "id": "909b75797cd1319b",
-   "title": "Anthropic prices initial public offering",
+   "id": "d0946e26531ae61b",
+   "title": "Anthropic starts trading on Wall Street",
    "summary": "Anthropic has officially gone public. It began trading on the Nasdaq under the ticker symbol \"ANT\" at $111.50 per share, up from its initial $83 per share price that put company's value at around $1.5 trillion.",
    "published": "2026-11-19T17:02:40+00:00",
    "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-     "published": "2026-11-18T23:30:09+00:00"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50562528",
-     "published": "2026-11-19T16:47:32+00:00"
-    },
     {
      "name": "The Verge AI",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
@@ -27740,7 +27824,7 @@
      "published": "2026-11-19T17:02:40+00:00"
     }
    ],
-   "score": 40.18
+   "score": 26.94
   },
   {
    "id": "c3e7758a237362e2",
@@ -27755,6 +27839,20 @@
     }
    ],
    "score": 2.0
+  },
+  {
+   "id": "2a92e8f73fe8e796",
+   "title": "Anthropic (ANT) stock lists at nearly $2T valuation",
+   "summary": "",
+   "published": "2026-11-19T16:47:32+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50562528",
+     "published": "2026-11-19T16:47:32+00:00"
+    }
+   ],
+   "score": 2.7800000000000002
   },
   {
    "id": "5d7ae07855bb5adc",
@@ -28746,146 +28844,6 @@
      "name": "arXiv cs.CL",
      "url": "https://arxiv.org/abs/2611.24844",
      "published": "2026-11-19T05:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "5f16696a8573af30",
-   "title": "Ask HN: Tips for transitioning from web development to embedded/firmware?",
-   "summary": "",
-   "published": "2026-11-19T01:37:45+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50555002",
-     "published": "2026-11-19T01:37:45+00:00"
-    }
-   ],
-   "score": 5.0600000000000005
-  },
-  {
-   "id": "7d99e1aa81cc1163",
-   "title": "Previous-Token Prediction Based LLM Inversion for Prompt Reconstruction",
-   "summary": "",
-   "published": "2026-11-19T01:27:02+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://arxiv.org/abs/2607.29378",
-     "published": "2026-11-19T01:27:02+00:00"
-    }
-   ],
-   "score": 2.96
-  },
-  {
-   "id": "4b08ec50268e04a4",
-   "title": "Deploying Daybreak Red",
-   "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-   "published": "2026-11-19T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/learn/deploying-daybreak-red",
-     "published": "2026-11-19T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "cb99e2baa62e7866",
-   "title": "See PR scans in action",
-   "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-   "published": "2026-11-19T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/learn/pr-scans-demo",
-     "published": "2026-11-19T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "e29ac258c013c12c",
-   "title": "Explore the Codex Security Plugin",
-   "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-   "published": "2026-11-19T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-     "published": "2026-11-19T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "a2fb00344062975f",
-   "title": "Get started with Daybreak Blue",
-   "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-   "published": "2026-11-19T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-     "published": "2026-11-19T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "b429cb510b698793",
-   "title": "The nation\u2019s largest school districts consider ditching Google Search",
-   "summary": "New York, Los Angeles, and Chicago schools are considering Google alternatives after the company said it will disable Search for schools that opt out of its AI features, according to The New York Times. Starting next year, schools will not have the option to disable Gemini-powered features without also disabling Search.",
-   "published": "2026-11-18T23:18:35+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
-     "published": "2026-11-18T23:18:35+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "f00d83341f65cba8",
-   "title": "LLM assisted reverse engineering",
-   "summary": "",
-   "published": "2026-11-18T22:29:13+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
-     "published": "2026-11-18T22:29:13+00:00"
-    }
-   ],
-   "score": 8.34
-  },
-  {
-   "id": "0c3c8b23c6caec3f",
-   "title": "Introducing Gemini 4 Neon",
-   "summary": "",
-   "published": "2026-11-18T21:35:43+00:00",
-   "sources": [
-    {
-     "name": "Google DeepMind",
-     "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-     "published": "2026-11-18T21:35:43+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "10efd2d033faf6b0",
-   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "summary": "",
-   "published": "2026-11-18T21:35:43+00:00",
-   "sources": [
-    {
-     "name": "Google DeepMind",
-     "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-     "published": "2026-11-18T21:35:43+00:00"
     }
    ],
    "score": 2.0
