@@ -1,41 +1,5 @@
 [
  {
-  "id": "f4784c30400364a2",
-  "source": "OpenAI",
-  "title": "Can AI help scientists identify promising drug candidates?",
-  "url": "https://openai.com/index/introducing-medchembench",
-  "published": "2026-11-20T00:00:00+00:00",
-  "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-  "score": 0
- },
- {
-  "id": "211fbe8009a45ecd",
-  "source": "Hugging Face",
-  "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-  "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-  "published": "2026-11-20T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "d15c45643214b444",
-  "source": "OpenAI",
-  "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-  "url": "https://openai.com/business/customer-stories/hebbia",
-  "published": "2026-11-20T00:00:00+00:00",
-  "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-  "score": 0
- },
- {
-  "id": "80d31a6dee298bbd",
-  "source": "Hugging Face",
-  "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-  "url": "https://huggingface.co/blog/inkling2mini",
-  "published": "2026-11-20T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
   "id": "a795e4602321d379",
   "source": "arXiv cs.CL",
   "title": "LLM Complexity: Towards a Computational Complexity View of Large Language Model Inference",
@@ -14271,7 +14235,7 @@
   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
   "published": "2026-12-11T12:28:05+00:00",
   "summary": "",
-  "score": 2111
+  "score": 2112
  },
  {
   "id": "2e75e39e5d59c7fc",
@@ -16530,7 +16494,7 @@
   "url": "https://openintelligence.foundation/protect-open-models/",
   "published": "2026-12-16T00:36:57+00:00",
   "summary": "",
-  "score": 1239
+  "score": 1240
  },
  {
   "id": "467051d5f6b263c4",
@@ -17475,7 +17439,7 @@
   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
   "published": "2026-12-17T04:20:49+00:00",
   "summary": "",
-  "score": 333
+  "score": 334
  },
  {
   "id": "21ab988c4ce4ca76",
@@ -18330,7 +18294,7 @@
   "url": "https://whiteboard.build/",
   "published": "2026-12-17T19:35:30+00:00",
   "summary": "",
-  "score": 63
+  "score": 65
  },
  {
   "id": "cdc41b42f54c7b29",
@@ -18402,7 +18366,7 @@
   "url": "https://github.com/marcoarment/flame",
   "published": "2026-12-18T01:47:45+00:00",
   "summary": "",
-  "score": 84
+  "score": 134
  },
  {
   "id": "51ece29d8d93b458",
@@ -19158,7 +19122,7 @@
   "url": "https://github.com/web-casa/divemakeup",
   "published": "2026-12-18T05:30:04+00:00",
   "summary": "",
-  "score": 293
+  "score": 294
  },
  {
   "id": "5dc4fb0b6588d04e",
@@ -19167,7 +19131,7 @@
   "url": "https://arxiv.org/abs/2612.28743",
   "published": "2026-12-18T07:55:04+00:00",
   "summary": "",
-  "score": 64
+  "score": 65
  },
  {
   "id": "d7e1ba763c15f50e",
@@ -19194,7 +19158,7 @@
   "url": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
   "published": "2026-12-18T08:39:28+00:00",
   "summary": "",
-  "score": 44
+  "score": 46
  },
  {
   "id": "7937d54a3be5daec",
@@ -19230,7 +19194,7 @@
   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
   "published": "2026-12-18T16:04:39+00:00",
   "summary": "",
-  "score": 470
+  "score": 473
  },
  {
   "id": "5a77f8cdd42ca010",
@@ -19239,7 +19203,7 @@
   "url": "https://github.com/anthropics/rattle",
   "published": "2026-12-18T16:15:01+00:00",
   "summary": "",
-  "score": 792
+  "score": 798
  },
  {
   "id": "ad67aa4b8280fae6",
@@ -19257,7 +19221,7 @@
   "url": "https://github.com/emberian/swarmholler",
   "published": "2026-12-18T18:04:36+00:00",
   "summary": "",
-  "score": 353
+  "score": 356
  },
  {
   "id": "d2f963af8d6bf8f7",
@@ -19284,7 +19248,7 @@
   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
   "published": "2026-12-18T23:17:24+00:00",
   "summary": "",
-  "score": 560
+  "score": 565
  },
  {
   "id": "1e81f7a864f175c4",
@@ -19293,7 +19257,7 @@
   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "published": "2026-12-19T01:45:19+00:00",
   "summary": "",
-  "score": 747
+  "score": 761
  },
  {
   "id": "550f5b152a1e19b5",
@@ -19302,7 +19266,7 @@
   "url": "https://news.ycombinator.com/item?id=50960937",
   "published": "2026-12-19T03:07:18+00:00",
   "summary": "",
-  "score": 398
+  "score": 402
  },
  {
   "id": "a123c3cfef3407c9",
@@ -19311,7 +19275,7 @@
   "url": "https://opendingo.com/research/2026-11-popular-websites",
   "published": "2026-12-19T05:17:10+00:00",
   "summary": "",
-  "score": 357
+  "score": 364
  },
  {
   "id": "8e43121a6f6e3f78",
@@ -19338,7 +19302,7 @@
   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
   "published": "2026-12-19T13:39:22+00:00",
   "summary": "",
-  "score": 319
+  "score": 323
  },
  {
   "id": "e6d959b1ae835dec",
@@ -19356,7 +19320,7 @@
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "published": "2026-12-19T14:06:24+00:00",
   "summary": "",
-  "score": 1841
+  "score": 2094
  },
  {
   "id": "62ac0a4ffafce5f9",
@@ -19374,7 +19338,7 @@
   "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
   "published": "2026-12-19T16:08:32+00:00",
   "summary": "",
-  "score": 47
+  "score": 70
  },
  {
   "id": "682b1e9d3210ded1",
@@ -19383,7 +19347,7 @@
   "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
   "published": "2026-12-19T16:39:31+00:00",
   "summary": "",
-  "score": 45
+  "score": 48
  },
  {
   "id": "2c39a11c4d8d5249",
@@ -19392,7 +19356,7 @@
   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
   "published": "2026-12-19T17:58:06+00:00",
   "summary": "",
-  "score": 117
+  "score": 142
  },
  {
   "id": "dbac23fc743de97b",
@@ -19401,6 +19365,15 @@
   "url": "https://news.ycombinator.com/item?id=50968353",
   "published": "2026-12-19T18:29:30+00:00",
   "summary": "",
-  "score": 929
+  "score": 1148
+ },
+ {
+  "id": "1718d8664132d383",
+  "source": "Hacker News",
+  "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over \u211a",
+  "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+  "published": "2026-12-20T01:22:26+00:00",
+  "summary": "",
+  "score": 69
  }
 ]
