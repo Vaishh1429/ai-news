@@ -1,6 +1,62 @@
 {
- "generated": "2026-12-20T08:53:52.983162+00:00",
+ "generated": "2026-12-20T14:59:11.059109+00:00",
  "stories": [
+  {
+   "id": "293a93e68933a7aa",
+   "title": "Block Anthropic traffic from your websites",
+   "summary": "",
+   "published": "2026-12-20T12:37:23+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/LEXUGE/robotic",
+     "published": "2026-12-20T12:37:23+00:00"
+    }
+   ],
+   "score": 11.92
+  },
+  {
+   "id": "c42d35410246bad7",
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.",
+   "published": "2026-12-20T11:59:15+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "published": "2026-12-20T11:59:15+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "fb54b814ab50558d",
+   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+   "summary": "",
+   "published": "2026-12-20T11:13:15+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+     "published": "2026-12-20T11:13:15+00:00"
+    }
+   ],
+   "score": 6.86
+  },
+  {
+   "id": "d8bb5bc31996eba1",
+   "title": "Show HN: A web browser for going down rabbit holes",
+   "summary": "",
+   "published": "2026-12-20T09:50:06+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50975131",
+     "published": "2026-12-20T09:50:06+00:00"
+    }
+   ],
+   "score": 5.359999999999999
+  },
   {
    "id": "53b2031ed3417b77",
    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
@@ -18,7 +74,7 @@
      "published": "2026-12-20T01:22:26+00:00"
     }
    ],
-   "score": 10.559999999999999
+   "score": 12.06
   },
   {
    "id": "dbac23fc743de97b",
@@ -32,7 +88,7 @@
      "published": "2026-12-19T18:29:30+00:00"
     }
    ],
-   "score": 30.7
+   "score": 34.86
   },
   {
    "id": "2c39a11c4d8d5249",
@@ -46,7 +102,7 @@
      "published": "2026-12-19T17:58:06+00:00"
     }
    ],
-   "score": 5.3
+   "score": 5.58
   },
   {
    "id": "682b1e9d3210ded1",
@@ -60,7 +116,7 @@
      "published": "2026-12-19T16:39:31+00:00"
     }
    ],
-   "score": 3.02
+   "score": 3.06
   },
   {
    "id": "e7e93725e8b8b903",
@@ -74,7 +130,7 @@
      "published": "2026-12-19T16:08:32+00:00"
     }
    ],
-   "score": 3.58
+   "score": 3.7199999999999998
   },
   {
    "id": "62ac0a4ffafce5f9",
@@ -102,7 +158,7 @@
      "published": "2026-12-19T14:06:24+00:00"
     }
    ],
-   "score": 49.68
+   "score": 55.1
   },
   {
    "id": "e6d959b1ae835dec",
@@ -130,7 +186,7 @@
      "published": "2026-12-19T13:39:22+00:00"
     }
    ],
-   "score": 8.66
+   "score": 8.8
   },
   {
    "id": "628588c4c4ef8887",
@@ -158,7 +214,7 @@
      "published": "2026-12-19T07:25:36+00:00"
     }
    ],
-   "score": 2.66
+   "score": 2.68
   },
   {
    "id": "a123c3cfef3407c9",
@@ -172,7 +228,7 @@
      "published": "2026-12-19T05:17:10+00:00"
     }
    ],
-   "score": 9.36
+   "score": 9.440000000000001
   },
   {
    "id": "550f5b152a1e19b5",
@@ -186,7 +242,7 @@
      "published": "2026-12-19T03:07:18+00:00"
     }
    ],
-   "score": 10.26
+   "score": 10.52
   },
   {
    "id": "1e81f7a864f175c4",
@@ -200,7 +256,7 @@
      "published": "2026-12-19T01:45:19+00:00"
     }
    ],
-   "score": 17.6
+   "score": 17.84
   },
   {
    "id": "5a77f8cdd42ca010",
@@ -219,7 +275,7 @@
      "published": "2026-12-18T23:17:24+00:00"
     }
    ],
-   "score": 31.5
+   "score": 31.58
   },
   {
    "id": "250fe17bbcbb989e",
@@ -266,7 +322,7 @@
      "published": "2026-12-18T21:51:21+00:00"
     }
    ],
-   "score": 2.64
+   "score": 2.66
   },
   {
    "id": "54092eafef1c44ac",
@@ -280,7 +336,7 @@
      "published": "2026-12-18T18:04:36+00:00"
     }
    ],
-   "score": 9.2
+   "score": 9.24
   },
   {
    "id": "ad67aa4b8280fae6",
@@ -313,7 +369,7 @@
      "published": "2026-12-18T16:04:39+00:00"
     }
    ],
-   "score": 13.52
+   "score": 13.54
   },
   {
    "id": "2311d667b1478598",
@@ -421,7 +477,7 @@
      "published": "2026-12-18T05:30:04+00:00"
     }
    ],
-   "score": 24.88
+   "score": 24.9
   },
   {
    "id": "e86c773126ef292a",
@@ -1744,7 +1800,7 @@
      "published": "2026-12-18T01:47:45+00:00"
     }
    ],
-   "score": 5.7
+   "score": 6.38
   },
   {
    "id": "2bce7c1a02278a90",
@@ -2066,7 +2122,7 @@
      "published": "2026-12-17T08:42:05+00:00"
     }
    ],
-   "score": 2.84
+   "score": 2.92
   },
   {
    "id": "6b33e51bcb2414f6",
@@ -3366,7 +3422,7 @@
      "published": "2026-12-17T04:20:49+00:00"
     }
    ],
-   "score": 8.719999999999999
+   "score": 8.74
   },
   {
    "id": "3bf7f4bcfffbb288",
@@ -4837,7 +4893,7 @@
      "published": "2026-12-16T00:36:57+00:00"
     }
    ],
-   "score": 26.82
+   "score": 26.86
   },
   {
    "id": "bab42aca1526c7eb",
@@ -5309,7 +5365,7 @@
      "published": "2026-12-15T10:40:41+00:00"
     }
    ],
-   "score": 2.92
+   "score": 2.94
   },
   {
    "id": "ff2380d1c0771a9f",
@@ -6735,7 +6791,7 @@
      "published": "2026-12-14T17:25:06+00:00"
     }
    ],
-   "score": 6.62
+   "score": 6.64
   },
   {
    "id": "05cea067717200d7",
@@ -8014,7 +8070,7 @@
      "published": "2026-12-13T19:06:06+00:00"
     }
    ],
-   "score": 11.04
+   "score": 11.06
   },
   {
    "id": "2ad5f6db6efd4a70",
@@ -8033,7 +8089,7 @@
      "published": "2026-12-12T22:48:46+00:00"
     }
    ],
-   "score": 12.14
+   "score": 12.16
   },
   {
    "id": "02c2a0890221bc37",
@@ -8103,7 +8159,7 @@
      "published": "2026-12-12T18:11:14+00:00"
     }
    ],
-   "score": 14.68
+   "score": 14.7
   },
   {
    "id": "be3cd8a1227feda5",
@@ -27191,23 +27247,18 @@
    "score": 3.34
   },
   {
-   "id": "3ea993db7e3c60d1",
+   "id": "a53e8ede7ebdf855",
    "title": "Combatting adversarial distillation",
-   "summary": "OpenAI\u2019s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+   "summary": "",
    "published": "2026-11-20T20:11:14+00:00",
    "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/combatting-adversarial-distillation",
-     "published": "2026-11-20T10:00:00+00:00"
-    },
     {
      "name": "Hacker News",
      "url": "https://openai.com/index/combatting-adversarial-distillation/",
      "published": "2026-11-20T20:11:14+00:00"
     }
    ],
-   "score": 4.68
+   "score": 2.68
   },
   {
    "id": "3a0cb236fd3220da",
@@ -27261,62 +27312,6 @@
      "name": "The Verge AI",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
      "published": "2026-11-20T16:34:13+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "299291fdd5181a56",
-   "title": "The week everything fell apart",
-   "summary": "There was a dayslong Outlook outage. A nationwide ground stop for only the second time in 25 years.",
-   "published": "2026-11-20T14:06:59+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/podcast/1038419/outage-outlook-ground-stop-tech-failure-vergecast",
-     "published": "2026-11-20T14:06:59+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "d77b5546421e2909",
-   "title": "Llms.txt and MCP didn't move the needle",
-   "summary": "",
-   "published": "2026-11-20T14:00:23+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://backpackforlaravel.com/articles/opinions/llms-txt-and-mcp-didn-t-move-the-needle-for-us-here-s-what-did",
-     "published": "2026-11-20T14:00:23+00:00"
-    }
-   ],
-   "score": 2.62
-  },
-  {
-   "id": "fd2811614640e90d",
-   "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic\u2019s second day",
-   "summary": "",
-   "published": "2026-11-20T13:29:59+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-     "published": "2026-11-20T13:29:59+00:00"
-    }
-   ],
-   "score": 12.66
-  },
-  {
-   "id": "779ccf54081cfd88",
-   "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-   "summary": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to learn more about the user are \"undermining Signal's ability to independently guarantee privacy,\" Signal president [\u2026]",
-   "published": "2026-11-20T12:30:47+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-     "published": "2026-11-20T12:30:47+00:00"
     }
    ],
    "score": 2.0

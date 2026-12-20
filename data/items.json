@@ -1,50 +1,5 @@
 [
  {
-  "id": "3ea993db7e3c60d1",
-  "source": "OpenAI",
-  "title": "Combatting adversarial distillation",
-  "url": "https://openai.com/index/combatting-adversarial-distillation",
-  "published": "2026-11-20T10:00:00+00:00",
-  "summary": "OpenAI\u2019s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-  "score": 0
- },
- {
-  "id": "779ccf54081cfd88",
-  "source": "The Verge AI",
-  "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-  "published": "2026-11-20T12:30:47+00:00",
-  "summary": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to learn more about the user are \"undermining Signal's ability to independently guarantee privacy,\" Signal president [\u2026]",
-  "score": 0
- },
- {
-  "id": "fd2811614640e90d",
-  "source": "Hacker News",
-  "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic\u2019s second day",
-  "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-  "published": "2026-11-20T13:29:59+00:00",
-  "summary": "",
-  "score": 533
- },
- {
-  "id": "d77b5546421e2909",
-  "source": "Hacker News",
-  "title": "Llms.txt and MCP didn't move the needle",
-  "url": "https://backpackforlaravel.com/articles/opinions/llms-txt-and-mcp-didn-t-move-the-needle-for-us-here-s-what-did",
-  "published": "2026-11-20T14:00:23+00:00",
-  "summary": "",
-  "score": 31
- },
- {
-  "id": "299291fdd5181a56",
-  "source": "The Verge AI",
-  "title": "The week everything fell apart",
-  "url": "https://www.theverge.com/podcast/1038419/outage-outlook-ground-stop-tech-failure-vergecast",
-  "published": "2026-11-20T14:06:59+00:00",
-  "summary": "There was a dayslong Outlook outage. A nationwide ground stop for only the second time in 25 years.",
-  "score": 0
- },
- {
   "id": "859ee3ec8c206bcf",
   "source": "The Verge AI",
   "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
@@ -14010,7 +13965,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
   "published": "2026-12-12T18:11:14+00:00",
   "summary": "",
-  "score": 634
+  "score": 635
  },
  {
   "id": "1ef8b3daf4d5f40b",
@@ -14046,7 +14001,7 @@
   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
   "published": "2026-12-12T21:35:37+00:00",
   "summary": "",
-  "score": 124
+  "score": 125
  },
  {
   "id": "02c2a0890221bc37",
@@ -14073,7 +14028,7 @@
   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
   "published": "2026-12-13T19:06:06+00:00",
   "summary": "",
-  "score": 452
+  "score": 453
  },
  {
   "id": "b4412a361374b1d6",
@@ -14919,7 +14874,7 @@
   "url": "https://github.com/gradiated/grad",
   "published": "2026-12-14T17:25:06+00:00",
   "summary": "",
-  "score": 231
+  "score": 232
  },
  {
   "id": "ae77276cff230bae",
@@ -15828,7 +15783,7 @@
   "url": "https://news.ycombinator.com/item?id=50903238",
   "published": "2026-12-15T10:40:41+00:00",
   "summary": "",
-  "score": 46
+  "score": 47
  },
  {
   "id": "f75bb34ebc0ef46f",
@@ -16134,7 +16089,7 @@
   "url": "https://openintelligence.foundation/protect-open-models/",
   "published": "2026-12-16T00:36:57+00:00",
   "summary": "",
-  "score": 1241
+  "score": 1243
  },
  {
   "id": "467051d5f6b263c4",
@@ -17079,7 +17034,7 @@
   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
   "published": "2026-12-17T04:20:49+00:00",
   "summary": "",
-  "score": 336
+  "score": 337
  },
  {
   "id": "21ab988c4ce4ca76",
@@ -17808,7 +17763,7 @@
   "url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
   "published": "2026-12-17T08:42:05+00:00",
   "summary": "",
-  "score": 42
+  "score": 46
  },
  {
   "id": "ae85e8ca46ca3597",
@@ -18015,7 +17970,7 @@
   "url": "https://github.com/marcoarment/flame",
   "published": "2026-12-18T01:47:45+00:00",
   "summary": "",
-  "score": 185
+  "score": 219
  },
  {
   "id": "51ece29d8d93b458",
@@ -18771,7 +18726,7 @@
   "url": "https://github.com/web-casa/divemakeup",
   "published": "2026-12-18T05:30:04+00:00",
   "summary": "",
-  "score": 298
+  "score": 299
  },
  {
   "id": "5dc4fb0b6588d04e",
@@ -18843,7 +18798,7 @@
   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
   "published": "2026-12-18T16:04:39+00:00",
   "summary": "",
-  "score": 476
+  "score": 477
  },
  {
   "id": "5a77f8cdd42ca010",
@@ -18852,7 +18807,7 @@
   "url": "https://github.com/anthropics/rattle",
   "published": "2026-12-18T16:15:01+00:00",
   "summary": "",
-  "score": 804
+  "score": 806
  },
  {
   "id": "ad67aa4b8280fae6",
@@ -18870,7 +18825,7 @@
   "url": "https://github.com/emberian/swarmholler",
   "published": "2026-12-18T18:04:36+00:00",
   "summary": "",
-  "score": 360
+  "score": 362
  },
  {
   "id": "e3e34fc67c47688a",
@@ -18879,7 +18834,7 @@
   "url": "https://news.ycombinator.com/item?id=50957838",
   "published": "2026-12-18T21:51:21+00:00",
   "summary": "",
-  "score": 32
+  "score": 33
  },
  {
   "id": "d2f963af8d6bf8f7",
@@ -18906,7 +18861,7 @@
   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
   "published": "2026-12-18T23:17:24+00:00",
   "summary": "",
-  "score": 571
+  "score": 573
  },
  {
   "id": "1e81f7a864f175c4",
@@ -18915,7 +18870,7 @@
   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "published": "2026-12-19T01:45:19+00:00",
   "summary": "",
-  "score": 780
+  "score": 792
  },
  {
   "id": "550f5b152a1e19b5",
@@ -18924,7 +18879,7 @@
   "url": "https://news.ycombinator.com/item?id=50960937",
   "published": "2026-12-19T03:07:18+00:00",
   "summary": "",
-  "score": 413
+  "score": 426
  },
  {
   "id": "a123c3cfef3407c9",
@@ -18933,7 +18888,7 @@
   "url": "https://opendingo.com/research/2026-11-popular-websites",
   "published": "2026-12-19T05:17:10+00:00",
   "summary": "",
-  "score": 368
+  "score": 372
  },
  {
   "id": "8e43121a6f6e3f78",
@@ -18942,7 +18897,7 @@
   "url": "https://mlnews.fyi/",
   "published": "2026-12-19T07:25:36+00:00",
   "summary": "",
-  "score": 33
+  "score": 34
  },
  {
   "id": "628588c4c4ef8887",
@@ -18960,7 +18915,7 @@
   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
   "published": "2026-12-19T13:39:22+00:00",
   "summary": "",
-  "score": 333
+  "score": 340
  },
  {
   "id": "e6d959b1ae835dec",
@@ -18978,7 +18933,7 @@
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "published": "2026-12-19T14:06:24+00:00",
   "summary": "",
-  "score": 2384
+  "score": 2655
  },
  {
   "id": "62ac0a4ffafce5f9",
@@ -18996,7 +18951,7 @@
   "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
   "published": "2026-12-19T16:08:32+00:00",
   "summary": "",
-  "score": 79
+  "score": 86
  },
  {
   "id": "682b1e9d3210ded1",
@@ -19005,7 +18960,7 @@
   "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
   "published": "2026-12-19T16:39:31+00:00",
   "summary": "",
-  "score": 51
+  "score": 53
  },
  {
   "id": "2c39a11c4d8d5249",
@@ -19014,7 +18969,7 @@
   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
   "published": "2026-12-19T17:58:06+00:00",
   "summary": "",
-  "score": 165
+  "score": 179
  },
  {
   "id": "dbac23fc743de97b",
@@ -19023,7 +18978,7 @@
   "url": "https://news.ycombinator.com/item?id=50968353",
   "published": "2026-12-19T18:29:30+00:00",
   "summary": "",
-  "score": 1435
+  "score": 1643
  },
  {
   "id": "53b2031ed3417b77",
@@ -19032,7 +18987,7 @@
   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
   "published": "2026-12-20T00:59:15+00:00",
   "summary": "",
-  "score": 245
+  "score": 320
  },
  {
   "id": "1718d8664132d383",
@@ -19042,5 +18997,41 @@
   "published": "2026-12-20T01:22:26+00:00",
   "summary": "",
   "score": 83
+ },
+ {
+  "id": "d8bb5bc31996eba1",
+  "source": "Hacker News",
+  "title": "Show HN: A web browser for going down rabbit holes",
+  "url": "https://news.ycombinator.com/item?id=50975131",
+  "published": "2026-12-20T09:50:06+00:00",
+  "summary": "",
+  "score": 168
+ },
+ {
+  "id": "fb54b814ab50558d",
+  "source": "Hacker News",
+  "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+  "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+  "published": "2026-12-20T11:13:15+00:00",
+  "summary": "",
+  "score": 243
+ },
+ {
+  "id": "c42d35410246bad7",
+  "source": "The Verge AI",
+  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "published": "2026-12-20T11:59:15+00:00",
+  "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.",
+  "score": 0
+ },
+ {
+  "id": "293a93e68933a7aa",
+  "source": "Hacker News",
+  "title": "Block Anthropic traffic from your websites",
+  "url": "https://github.com/LEXUGE/robotic",
+  "published": "2026-12-20T12:37:23+00:00",
+  "summary": "",
+  "score": 496
  }
 ]
