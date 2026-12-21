@@ -1,41 +1,5 @@
 [
  {
-  "id": "a53e8ede7ebdf855",
-  "source": "Hacker News",
-  "title": "Combatting adversarial distillation",
-  "url": "https://openai.com/index/combatting-adversarial-distillation/",
-  "published": "2026-11-20T20:11:14+00:00",
-  "summary": "",
-  "score": 34
- },
- {
-  "id": "6f232f6bc5905fbc",
-  "source": "Hacker News",
-  "title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
-  "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
-  "published": "2026-11-20T21:18:46+00:00",
-  "summary": "",
-  "score": 67
- },
- {
-  "id": "956f406f46c11332",
-  "source": "Hacker News",
-  "title": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
-  "url": "https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models",
-  "published": "2026-11-20T22:18:20+00:00",
-  "summary": "",
-  "score": 56
- },
- {
-  "id": "35f854dd7615d7ab",
-  "source": "Hacker News",
-  "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
-  "url": "https://news.ycombinator.com/item?id=50583761",
-  "published": "2026-11-20T23:18:32+00:00",
-  "summary": "",
-  "score": 759
- },
- {
   "id": "6ec7e83ef4a3ec87",
   "source": "arXiv cs.LG",
   "title": "PsyWorld: Profile-Conditioned World Modeling for Human Behavior Prediction",
@@ -16872,7 +16836,7 @@
   "url": "https://github.com/saadkamal/opensky",
   "published": "2026-12-16T15:19:06+00:00",
   "summary": "",
-  "score": 610
+  "score": 611
  },
  {
   "id": "abd11cb3bd40f8e3",
@@ -16998,7 +16962,7 @@
   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
   "published": "2026-12-17T04:20:49+00:00",
   "summary": "",
-  "score": 340
+  "score": 341
  },
  {
   "id": "21ab988c4ce4ca76",
@@ -17727,7 +17691,7 @@
   "url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
   "published": "2026-12-17T08:42:05+00:00",
   "summary": "",
-  "score": 50
+  "score": 51
  },
  {
   "id": "ae85e8ca46ca3597",
@@ -17817,7 +17781,7 @@
   "url": "https://www.anthropic.com/conjectures",
   "published": "2026-12-17T17:05:34+00:00",
   "summary": "",
-  "score": 674
+  "score": 675
  },
  {
   "id": "f4110be563fa6a85",
@@ -17934,7 +17898,7 @@
   "url": "https://github.com/marcoarment/flame",
   "published": "2026-12-18T01:47:45+00:00",
   "summary": "",
-  "score": 237
+  "score": 245
  },
  {
   "id": "51ece29d8d93b458",
@@ -18762,7 +18726,7 @@
   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
   "published": "2026-12-18T16:04:39+00:00",
   "summary": "",
-  "score": 479
+  "score": 480
  },
  {
   "id": "5a77f8cdd42ca010",
@@ -18771,7 +18735,7 @@
   "url": "https://github.com/anthropics/rattle",
   "published": "2026-12-18T16:15:01+00:00",
   "summary": "",
-  "score": 808
+  "score": 810
  },
  {
   "id": "ad67aa4b8280fae6",
@@ -18825,7 +18789,7 @@
   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
   "published": "2026-12-18T23:17:24+00:00",
   "summary": "",
-  "score": 579
+  "score": 581
  },
  {
   "id": "1e81f7a864f175c4",
@@ -18834,7 +18798,7 @@
   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "published": "2026-12-19T01:45:19+00:00",
   "summary": "",
-  "score": 802
+  "score": 809
  },
  {
   "id": "550f5b152a1e19b5",
@@ -18843,7 +18807,7 @@
   "url": "https://news.ycombinator.com/item?id=50960937",
   "published": "2026-12-19T03:07:18+00:00",
   "summary": "",
-  "score": 435
+  "score": 441
  },
  {
   "id": "a123c3cfef3407c9",
@@ -18879,7 +18843,7 @@
   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
   "published": "2026-12-19T13:39:22+00:00",
   "summary": "",
-  "score": 345
+  "score": 347
  },
  {
   "id": "e6d959b1ae835dec",
@@ -18897,7 +18861,7 @@
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "published": "2026-12-19T14:06:24+00:00",
   "summary": "",
-  "score": 2801
+  "score": 2848
  },
  {
   "id": "62ac0a4ffafce5f9",
@@ -18915,7 +18879,7 @@
   "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
   "published": "2026-12-19T16:08:32+00:00",
   "summary": "",
-  "score": 92
+  "score": 95
  },
  {
   "id": "682b1e9d3210ded1",
@@ -18933,7 +18897,7 @@
   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
   "published": "2026-12-19T17:58:06+00:00",
   "summary": "",
-  "score": 181
+  "score": 185
  },
  {
   "id": "dbac23fc743de97b",
@@ -18942,7 +18906,7 @@
   "url": "https://news.ycombinator.com/item?id=50968353",
   "published": "2026-12-19T18:29:30+00:00",
   "summary": "",
-  "score": 1750
+  "score": 1817
  },
  {
   "id": "53b2031ed3417b77",
@@ -18951,7 +18915,7 @@
   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
   "published": "2026-12-20T00:59:15+00:00",
   "summary": "",
-  "score": 353
+  "score": 375
  },
  {
   "id": "1718d8664132d383",
@@ -18960,7 +18924,7 @@
   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
   "published": "2026-12-20T01:22:26+00:00",
   "summary": "",
-  "score": 84
+  "score": 86
  },
  {
   "id": "d8bb5bc31996eba1",
@@ -18978,7 +18942,7 @@
   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
   "published": "2026-12-20T11:13:15+00:00",
   "summary": "",
-  "score": 466
+  "score": 645
  },
  {
   "id": "c42d35410246bad7",
@@ -18996,6 +18960,33 @@
   "url": "https://github.com/LEXUGE/robotic",
   "published": "2026-12-20T12:37:23+00:00",
   "summary": "",
-  "score": 1165
+  "score": 1357
+ },
+ {
+  "id": "0e93bf8cba15dc12",
+  "source": "Hacker News",
+  "title": "Is Anthropic OK?",
+  "url": "https://twitter.com/edwinarbus/status/2134350677040374067",
+  "published": "2026-12-20T13:57:40+00:00",
+  "summary": "",
+  "score": 33
+ },
+ {
+  "id": "ea0203c31001a7a3",
+  "source": "Hacker News",
+  "title": "Please consider making Rattle private",
+  "url": "https://github.com/anthropics/rattle/issues/1307",
+  "published": "2026-12-20T17:55:52+00:00",
+  "summary": "",
+  "score": 64
+ },
+ {
+  "id": "1fb5f51d35397efd",
+  "source": "Hacker News",
+  "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+  "url": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+  "published": "2026-12-20T19:14:21+00:00",
+  "summary": "",
+  "score": 34
  }
 ]
