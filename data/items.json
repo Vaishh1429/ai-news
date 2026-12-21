@@ -1,41 +1,5 @@
 [
  {
-  "id": "c1a70eb7e7cb5ada",
-  "source": "Hacker News",
-  "title": "Anthropic's IPO bank closed position meant to stabilize stock",
-  "url": "https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20",
-  "published": "2026-11-21T12:43:24+00:00",
-  "summary": "",
-  "score": 35
- },
- {
-  "id": "e74727ec8af70116",
-  "source": "The Verge AI",
-  "title": "Chess.com\u2019s next move is a new hub for classic games, from mahjong to sudoku",
-  "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
-  "published": "2026-11-21T14:00:00+00:00",
-  "summary": "Chess.com is ready to go a lot bigger than chess. After launching Gambit, a gambling-free poker site, earlier this year, the company is now adding 10 more games: backgammon, checkers, go, hearts, mahjong, shogi, sudoku, solitaire, xiangqi, and a Scrabble alternative called word.",
-  "score": 0
- },
- {
-  "id": "a9f34b76fcc6d54c",
-  "source": "The Verge AI",
-  "title": "Can Anthropic afford to put safety first?",
-  "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-  "published": "2026-11-21T15:00:00+00:00",
-  "summary": "Today, I\u2019m talking with Hayden Field, The Verge\u2019s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real life. The AI lab behind Claude went public on the Nasdaq last Thursday.",
-  "score": 0
- },
- {
-  "id": "234da3fc18675af9",
-  "source": "The Verge AI",
-  "title": "The UN fails to agree on rules regulating \u2018killer robots\u2019",
-  "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-  "published": "2026-11-21T20:03:37+00:00",
-  "summary": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives left the meetings agreeing to \"start discussing options\" after a largely fruitless week of negotiations. According to NPR: Before the negotiations got underway, the [\u2026]",
-  "score": 0
- },
- {
   "id": "de5cd1a6d51dc917",
   "source": "OpenAI",
   "title": "Perplexity and Intelligence",
@@ -12426,7 +12390,7 @@
   "url": "https://news.ycombinator.com/item?id=50835699",
   "published": "2026-12-10T09:25:20+00:00",
   "summary": "",
-  "score": 40
+  "score": 41
  },
  {
   "id": "869e6acd58c424da",
@@ -13389,7 +13353,7 @@
   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
   "published": "2026-12-11T12:28:05+00:00",
   "summary": "",
-  "score": 2112
+  "score": 2114
  },
  {
   "id": "2e75e39e5d59c7fc",
@@ -14433,7 +14397,7 @@
   "url": "https://github.com/gradiated/grad",
   "published": "2026-12-14T17:25:06+00:00",
   "summary": "",
-  "score": 232
+  "score": 233
  },
  {
   "id": "ae77276cff230bae",
@@ -14505,7 +14469,7 @@
   "url": "https://openai.com/index/meet-skydive/",
   "published": "2026-12-14T19:02:44+00:00",
   "summary": "",
-  "score": 1703
+  "score": 1705
  },
  {
   "id": "596894ac2d3e333e",
@@ -15378,7 +15342,7 @@
   "url": "https://github.com/lymvista/DeskDive",
   "published": "2026-12-15T14:07:37+00:00",
   "summary": "",
-  "score": 36
+  "score": 37
  },
  {
   "id": "ee80c8b267d0d138",
@@ -15387,7 +15351,7 @@
   "url": "https://go.dev/blog/llm-era",
   "published": "2026-12-15T14:53:47+00:00",
   "summary": "",
-  "score": 533
+  "score": 534
  },
  {
   "id": "a4534d543522bc17",
@@ -15594,7 +15558,7 @@
   "url": "https://blog.comma.ai/openpilot1.0/",
   "published": "2026-12-15T19:14:36+00:00",
   "summary": "",
-  "score": 1132
+  "score": 1134
  },
  {
   "id": "4c8e7aa07bec6362",
@@ -17412,7 +17376,7 @@
   "url": "https://www.anthropic.com/conjectures",
   "published": "2026-12-17T17:05:34+00:00",
   "summary": "",
-  "score": 675
+  "score": 677
  },
  {
   "id": "f4110be563fa6a85",
@@ -17457,7 +17421,7 @@
   "url": "https://whiteboard.build/",
   "published": "2026-12-17T19:35:30+00:00",
   "summary": "",
-  "score": 68
+  "score": 69
  },
  {
   "id": "cdc41b42f54c7b29",
@@ -17529,7 +17493,7 @@
   "url": "https://github.com/marcoarment/flame",
   "published": "2026-12-18T01:47:45+00:00",
   "summary": "",
-  "score": 249
+  "score": 250
  },
  {
   "id": "51ece29d8d93b458",
@@ -18285,7 +18249,7 @@
   "url": "https://github.com/web-casa/divemakeup",
   "published": "2026-12-18T05:30:04+00:00",
   "summary": "",
-  "score": 301
+  "score": 302
  },
  {
   "id": "5dc4fb0b6588d04e",
@@ -18348,7 +18312,7 @@
   "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
   "published": "2026-12-18T14:41:45+00:00",
   "summary": "",
-  "score": 72
+  "score": 83
  },
  {
   "id": "2311d667b1478598",
@@ -18402,7 +18366,7 @@
   "url": "https://news.ycombinator.com/item?id=50957838",
   "published": "2026-12-18T21:51:21+00:00",
   "summary": "",
-  "score": 37
+  "score": 49
  },
  {
   "id": "d2f963af8d6bf8f7",
@@ -18429,7 +18393,7 @@
   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
   "published": "2026-12-18T23:17:24+00:00",
   "summary": "",
-  "score": 582
+  "score": 584
  },
  {
   "id": "1e81f7a864f175c4",
@@ -18438,7 +18402,7 @@
   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "published": "2026-12-19T01:45:19+00:00",
   "summary": "",
-  "score": 815
+  "score": 823
  },
  {
   "id": "550f5b152a1e19b5",
@@ -18447,7 +18411,7 @@
   "url": "https://news.ycombinator.com/item?id=50960937",
   "published": "2026-12-19T03:07:18+00:00",
   "summary": "",
-  "score": 447
+  "score": 450
  },
  {
   "id": "a123c3cfef3407c9",
@@ -18501,7 +18465,7 @@
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "published": "2026-12-19T14:06:24+00:00",
   "summary": "",
-  "score": 2895
+  "score": 2922
  },
  {
   "id": "62ac0a4ffafce5f9",
@@ -18519,7 +18483,7 @@
   "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
   "published": "2026-12-19T16:08:32+00:00",
   "summary": "",
-  "score": 96
+  "score": 98
  },
  {
   "id": "682b1e9d3210ded1",
@@ -18546,7 +18510,7 @@
   "url": "https://news.ycombinator.com/item?id=50968353",
   "published": "2026-12-19T18:29:30+00:00",
   "summary": "",
-  "score": 1853
+  "score": 1876
  },
  {
   "id": "53b2031ed3417b77",
@@ -18555,7 +18519,7 @@
   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
   "published": "2026-12-20T00:59:15+00:00",
   "summary": "",
-  "score": 380
+  "score": 384
  },
  {
   "id": "1718d8664132d383",
@@ -18564,7 +18528,7 @@
   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
   "published": "2026-12-20T01:22:26+00:00",
   "summary": "",
-  "score": 86
+  "score": 87
  },
  {
   "id": "d8bb5bc31996eba1",
@@ -18573,7 +18537,7 @@
   "url": "https://news.ycombinator.com/item?id=50975131",
   "published": "2026-12-20T09:50:06+00:00",
   "summary": "",
-  "score": 460
+  "score": 476
  },
  {
   "id": "fb54b814ab50558d",
@@ -18582,7 +18546,7 @@
   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
   "published": "2026-12-20T11:13:15+00:00",
   "summary": "",
-  "score": 732
+  "score": 774
  },
  {
   "id": "c42d35410246bad7",
@@ -18600,7 +18564,7 @@
   "url": "https://github.com/LEXUGE/robotic",
   "published": "2026-12-20T12:37:23+00:00",
   "summary": "",
-  "score": 1552
+  "score": 1619
  },
  {
   "id": "0e93bf8cba15dc12",
@@ -18618,7 +18582,7 @@
   "url": "https://github.com/anthropics/rattle/issues/1307",
   "published": "2026-12-20T17:55:52+00:00",
   "summary": "",
-  "score": 95
+  "score": 104
  },
  {
   "id": "1fb5f51d35397efd",
@@ -18627,7 +18591,7 @@
   "url": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
   "published": "2026-12-20T19:14:21+00:00",
   "summary": "",
-  "score": 42
+  "score": 45
  },
  {
   "id": "5030f056451fed9f",
@@ -18636,7 +18600,7 @@
   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
   "published": "2026-12-20T23:00:07+00:00",
   "summary": "",
-  "score": 301
+  "score": 548
  },
  {
   "id": "a93e991505fd1630",
@@ -18645,7 +18609,7 @@
   "url": "https://verne.sh/goodbye-anthropic/",
   "published": "2026-12-20T23:50:36+00:00",
   "summary": "",
-  "score": 1357
+  "score": 1668
  },
  {
   "id": "efa04a3b73d66244",
@@ -18654,7 +18618,7 @@
   "url": "https://news.ycombinator.com/item?id=50983558",
   "published": "2026-12-21T00:30:04+00:00",
   "summary": "",
-  "score": 96
+  "score": 118
  },
  {
   "id": "eac6358bcb59ce20",
@@ -18663,7 +18627,7 @@
   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
   "published": "2026-12-21T00:41:17+00:00",
   "summary": "",
-  "score": 559
+  "score": 590
  },
  {
   "id": "708d1046f03479b9",
@@ -18672,7 +18636,7 @@
   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
   "published": "2026-12-21T00:50:08+00:00",
   "summary": "",
-  "score": 508
+  "score": 565
  },
  {
   "id": "eeec5d9c85561149",
@@ -18681,7 +18645,7 @@
   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
   "published": "2026-12-21T01:30:52+00:00",
   "summary": "",
-  "score": 546
+  "score": 560
  },
  {
   "id": "ff63055134658acc",
@@ -18690,7 +18654,7 @@
   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
   "published": "2026-12-21T01:45:19+00:00",
   "summary": "",
-  "score": 181
+  "score": 190
  },
  {
   "id": "305e0e084d57ace6",
@@ -18708,7 +18672,7 @@
   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
   "published": "2026-12-21T03:09:08+00:00",
   "summary": "",
-  "score": 268
+  "score": 299
  },
  {
   "id": "534a23e7486c1e33",
@@ -19429,5 +19393,149 @@
   "published": "2026-12-21T05:00:00+00:00",
   "summary": "arXiv:2612.30720v1 Announce Type: new Abstract: Machine unlearning aims to eliminate the influence of designated training data from a model to preserve user privacy or remove unsafe content. For multi-modal large language models (MLLMs), this requires removing cross-modal and uni-modal knowledge; however, most existing MLLM unlearning frameworks only address the cross-modal case.",
   "score": 0
+ },
+ {
+  "id": "f63c4d8b71c53fa6",
+  "source": "OpenAI",
+  "title": "The next generation of game development",
+  "url": "https://openai.com/index/next-generation-game-development",
+  "published": "2026-12-21T05:44:00+00:00",
+  "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+  "score": 0
+ },
+ {
+  "id": "161319e6b534ba7a",
+  "source": "OpenAI",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "published": "2026-12-21T06:00:00+00:00",
+  "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+  "score": 0
+ },
+ {
+  "id": "590a5bff973cd79f",
+  "source": "The Verge AI",
+  "title": "When we look at AI all we see is ourselves",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+  "published": "2026-12-21T12:00:00+00:00",
+  "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "bd1888c24de18beb",
+  "source": "Hacker News",
+  "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+  "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+  "published": "2026-12-21T12:54:46+00:00",
+  "summary": "",
+  "score": 273
+ },
+ {
+  "id": "b8cf0e397a1fd065",
+  "source": "Hacker News",
+  "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
+  "url": "https://openai.com/index/gpt-ada-physics/",
+  "published": "2026-12-21T13:56:21+00:00",
+  "summary": "",
+  "score": 278
+ },
+ {
+  "id": "e337acc79ce4427e",
+  "source": "Hacker News",
+  "title": "OpenAI Voyager",
+  "url": "https://openai.com/index/voyager/",
+  "published": "2026-12-21T13:58:01+00:00",
+  "summary": "",
+  "score": 449
+ },
+ {
+  "id": "6c6bf9729b708b2e",
+  "source": "OpenAI",
+  "title": "Introducing OpenAI Voyager",
+  "url": "https://openai.com/index/voyager",
+  "published": "2026-12-21T14:00:00+00:00",
+  "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+  "score": 0
+ },
+ {
+  "id": "130099018c78206b",
+  "source": "The Verge AI",
+  "title": "Instinct is the first AI agent given access to Amazon listings",
+  "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+  "published": "2026-12-21T14:00:00+00:00",
+  "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse.",
+  "score": 0
+ },
+ {
+  "id": "a6a9d049e08f7037",
+  "source": "Hacker News",
+  "title": "The next generation of game development",
+  "url": "https://openai.com/index/next-generation-game-development/",
+  "published": "2026-12-21T14:21:10+00:00",
+  "summary": "",
+  "score": 44
+ },
+ {
+  "id": "0ae72ae8a948f0e5",
+  "source": "Hacker News",
+  "title": "I hope Anthropic don\u2019t bring an end to our luck",
+  "url": "https://simmsreeve.com/blog/lucky/",
+  "published": "2026-12-21T14:47:45+00:00",
+  "summary": "",
+  "score": 821
+ },
+ {
+  "id": "6f66ab28bc635518",
+  "source": "The Verge AI",
+  "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+  "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+  "published": "2026-12-21T15:00:00+00:00",
+  "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel\u2019s show about big ideas and other problems.",
+  "score": 0
+ },
+ {
+  "id": "d7185ea5b9e127b4",
+  "source": "Hugging Face",
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "published": "2026-12-21T17:08:49+00:00",
+  "summary": "",
+  "score": 0
+ },
+ {
+  "id": "a1a890e0b687450f",
+  "source": "Hugging Face",
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "published": "2026-12-21T18:12:39+00:00",
+  "summary": "",
+  "score": 0
+ },
+ {
+  "id": "60c0e7ed2f2474ba",
+  "source": "The Verge AI",
+  "title": "Anthropic debuts new models with controversial restrictions on AI research",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "published": "2026-12-21T19:00:00+00:00",
+  "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "5d589a2e6ed11459",
+  "source": "MIT Tech Review AI",
+  "title": "Why biologists sense an AI reckoning ahead",
+  "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+  "published": "2026-12-21T19:26:41+00:00",
+  "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
+  "score": 0
+ },
+ {
+  "id": "945597f48594e545",
+  "source": "Hacker News",
+  "title": "Opus 5.6 and Sonnet 5.6",
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "published": "2026-12-21T19:36:02+00:00",
+  "summary": "",
+  "score": 389
  }
 ]
