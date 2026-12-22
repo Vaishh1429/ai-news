@@ -1,32 +1,5 @@
 [
  {
-  "id": "57d63e6098415d73",
-  "source": "Hacker News",
-  "title": "A Slinky on an Escalator Is a Weirdly Good Test of LLM Intelligence",
-  "url": "https://morethanamachine.com/posts/slinky-escalator-benchmark/",
-  "published": "2026-11-22T07:31:41+00:00",
-  "summary": "",
-  "score": 31
- },
- {
-  "id": "bf1d56f79e0821ae",
-  "source": "Hacker News",
-  "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-  "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-  "published": "2026-11-22T08:57:34+00:00",
-  "summary": "",
-  "score": 1044
- },
- {
-  "id": "77bc9c5c53f0bd7e",
-  "source": "Hacker News",
-  "title": "Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts",
-  "url": "https://arxiv.org/abs/2606.14068",
-  "published": "2026-11-22T09:18:36+00:00",
-  "summary": "",
-  "score": 95
- },
- {
   "id": "0f50037c76f25ff3",
   "source": "The Verge AI",
   "title": "The vibe-coding revolution is coming to all the gadgets",
@@ -17376,7 +17349,7 @@
   "url": "https://www.anthropic.com/conjectures",
   "published": "2026-12-17T17:05:34+00:00",
   "summary": "",
-  "score": 677
+  "score": 678
  },
  {
   "id": "f4110be563fa6a85",
@@ -18366,7 +18339,7 @@
   "url": "https://news.ycombinator.com/item?id=50957838",
   "published": "2026-12-18T21:51:21+00:00",
   "summary": "",
-  "score": 58
+  "score": 59
  },
  {
   "id": "d2f963af8d6bf8f7",
@@ -18411,7 +18384,7 @@
   "url": "https://andonlabs.com/evals/vending-bench-3",
   "published": "2026-12-19T02:07:57+00:00",
   "summary": "",
-  "score": 92
+  "score": 149
  },
  {
   "id": "550f5b152a1e19b5",
@@ -18456,7 +18429,7 @@
   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
   "published": "2026-12-19T13:39:22+00:00",
   "summary": "",
-  "score": 349
+  "score": 350
  },
  {
   "id": "e6d959b1ae835dec",
@@ -18474,7 +18447,7 @@
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "published": "2026-12-19T14:06:24+00:00",
   "summary": "",
-  "score": 2931
+  "score": 2934
  },
  {
   "id": "62ac0a4ffafce5f9",
@@ -18519,7 +18492,7 @@
   "url": "https://news.ycombinator.com/item?id=50968353",
   "published": "2026-12-19T18:29:30+00:00",
   "summary": "",
-  "score": 1884
+  "score": 1886
  },
  {
   "id": "53b2031ed3417b77",
@@ -18555,7 +18528,7 @@
   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
   "published": "2026-12-20T11:13:15+00:00",
   "summary": "",
-  "score": 780
+  "score": 785
  },
  {
   "id": "c42d35410246bad7",
@@ -18573,7 +18546,7 @@
   "url": "https://github.com/LEXUGE/robotic",
   "published": "2026-12-20T12:37:23+00:00",
   "summary": "",
-  "score": 1632
+  "score": 1642
  },
  {
   "id": "0e93bf8cba15dc12",
@@ -18591,7 +18564,7 @@
   "url": "https://github.com/anthropics/rattle/issues/1307",
   "published": "2026-12-20T17:55:52+00:00",
   "summary": "",
-  "score": 105
+  "score": 107
  },
  {
   "id": "1fb5f51d35397efd",
@@ -18609,7 +18582,7 @@
   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
   "published": "2026-12-20T23:00:07+00:00",
   "summary": "",
-  "score": 563
+  "score": 574
  },
  {
   "id": "a93e991505fd1630",
@@ -18618,7 +18591,7 @@
   "url": "https://verne.sh/goodbye-anthropic/",
   "published": "2026-12-20T23:50:36+00:00",
   "summary": "",
-  "score": 1714
+  "score": 1740
  },
  {
   "id": "996a2b0ffaad8494",
@@ -18645,7 +18618,7 @@
   "url": "https://news.ycombinator.com/item?id=50983558",
   "published": "2026-12-21T00:30:04+00:00",
   "summary": "",
-  "score": 119
+  "score": 120
  },
  {
   "id": "eac6358bcb59ce20",
@@ -18654,7 +18627,16 @@
   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
   "published": "2026-12-21T00:41:17+00:00",
   "summary": "",
-  "score": 597
+  "score": 600
+ },
+ {
+  "id": "043f8478faec3dd0",
+  "source": "Hacker News",
+  "title": "Show HN: I built an HTML tool that decodes HN comment history",
+  "url": "https://abixb.github.io/hindsight/",
+  "published": "2026-12-21T00:43:56+00:00",
+  "summary": "",
+  "score": 34
  },
  {
   "id": "708d1046f03479b9",
@@ -18663,7 +18645,7 @@
   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
   "published": "2026-12-21T00:50:08+00:00",
   "summary": "",
-  "score": 573
+  "score": 578
  },
  {
   "id": "eeec5d9c85561149",
@@ -18672,7 +18654,7 @@
   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
   "published": "2026-12-21T01:30:52+00:00",
   "summary": "",
-  "score": 564
+  "score": 566
  },
  {
   "id": "ff63055134658acc",
@@ -18699,7 +18681,7 @@
   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
   "published": "2026-12-21T03:09:08+00:00",
   "summary": "",
-  "score": 301
+  "score": 304
  },
  {
   "id": "534a23e7486c1e33",
@@ -19455,7 +19437,7 @@
   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
   "published": "2026-12-21T12:54:46+00:00",
   "summary": "",
-  "score": 330
+  "score": 359
  },
  {
   "id": "b8cf0e397a1fd065",
@@ -19464,7 +19446,7 @@
   "url": "https://openai.com/index/gpt-ada-physics/",
   "published": "2026-12-21T13:56:21+00:00",
   "summary": "",
-  "score": 340
+  "score": 356
  },
  {
   "id": "e337acc79ce4427e",
@@ -19473,7 +19455,7 @@
   "url": "https://openai.com/index/voyager/",
   "published": "2026-12-21T13:58:01+00:00",
   "summary": "",
-  "score": 551
+  "score": 623
  },
  {
   "id": "6c6bf9729b708b2e",
@@ -19500,7 +19482,7 @@
   "url": "https://openai.com/index/next-generation-game-development/",
   "published": "2026-12-21T14:21:10+00:00",
   "summary": "",
-  "score": 49
+  "score": 55
  },
  {
   "id": "0ae72ae8a948f0e5",
@@ -19509,7 +19491,7 @@
   "url": "https://simmsreeve.com/blog/lucky/",
   "published": "2026-12-21T14:47:45+00:00",
   "summary": "",
-  "score": 865
+  "score": 891
  },
  {
   "id": "6f66ab28bc635518",
@@ -19539,6 +19521,15 @@
   "score": 0
  },
  {
+  "id": "ab58cf1a13168696",
+  "source": "Hacker News",
+  "title": "Updating Claude's Constitution",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+  "published": "2026-12-21T18:00:19+00:00",
+  "summary": "",
+  "score": 35
+ },
+ {
   "id": "a1a890e0b687450f",
   "source": "Hugging Face",
   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -19557,6 +19548,15 @@
   "score": 0
  },
  {
+  "id": "298cfa8058b36c83",
+  "source": "Hacker News",
+  "title": "Libgit2 v2.0.0 Released",
+  "url": "https://github.com/libgit2/libgit2/releases/tag/v2.0.0",
+  "published": "2026-12-21T19:11:53+00:00",
+  "summary": "",
+  "score": 32
+ },
+ {
   "id": "5d589a2e6ed11459",
   "source": "MIT Tech Review AI",
   "title": "Why biologists sense an AI reckoning ahead",
@@ -19572,7 +19572,7 @@
   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
   "published": "2026-12-21T19:36:02+00:00",
   "summary": "",
-  "score": 999
+  "score": 1173
  },
  {
   "id": "27cc86e273bafb5d",
@@ -19581,7 +19581,7 @@
   "url": "https://commontraces.org/",
   "published": "2026-12-21T19:52:37+00:00",
   "summary": "",
-  "score": 466
+  "score": 733
  },
  {
   "id": "de838f9bd46e2500",
@@ -19590,7 +19590,7 @@
   "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
   "published": "2026-12-21T20:35:49+00:00",
   "summary": "",
-  "score": 44
+  "score": 51
  },
  {
   "id": "73718ec6f837737c",
@@ -19608,7 +19608,7 @@
   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
   "published": "2026-12-22T00:09:39+00:00",
   "summary": "",
-  "score": 102
+  "score": 438
  },
  {
   "id": "12229b52f80f81a9",
@@ -19617,6 +19617,51 @@
   "url": "https://anthwopic.com/constitution-2026",
   "published": "2026-12-22T01:20:32+00:00",
   "summary": "",
-  "score": 73
+  "score": 90
+ },
+ {
+  "id": "139e0500aea2892f",
+  "source": "Hacker News",
+  "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+  "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+  "published": "2026-12-22T02:18:16+00:00",
+  "summary": "",
+  "score": 647
+ },
+ {
+  "id": "beabcd4d735eb0f7",
+  "source": "Hacker News",
+  "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+  "url": "https://news.ycombinator.com/item?id=51000903",
+  "published": "2026-12-22T02:25:42+00:00",
+  "summary": "",
+  "score": 409
+ },
+ {
+  "id": "c12ab7ef3fb341e1",
+  "source": "Hacker News",
+  "title": "Sitting Congress members have ties to Anthropic",
+  "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+  "published": "2026-12-22T03:33:41+00:00",
+  "summary": "",
+  "score": 244
+ },
+ {
+  "id": "4df21df891e249af",
+  "source": "Hacker News",
+  "title": "Ask HN: Where did you move to from Claude Code",
+  "url": "https://news.ycombinator.com/item?id=51002896",
+  "published": "2026-12-22T07:21:28+00:00",
+  "summary": "",
+  "score": 261
+ },
+ {
+  "id": "b441cd3bb9720430",
+  "source": "Hacker News",
+  "title": "I'm canceling my Anthropic Max subscription",
+  "url": "https://news.ycombinator.com/item?id=51002983",
+  "published": "2026-12-22T07:34:38+00:00",
+  "summary": "",
+  "score": 242
  }
 ]

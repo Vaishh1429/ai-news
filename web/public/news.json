@@ -1,6 +1,76 @@
 {
- "generated": "2026-12-22T02:29:44.665931+00:00",
+ "generated": "2026-12-22T09:43:19.455235+00:00",
  "stories": [
+  {
+   "id": "b441cd3bb9720430",
+   "title": "I'm canceling my Anthropic Max subscription",
+   "summary": "",
+   "published": "2026-12-22T07:34:38+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51002983",
+     "published": "2026-12-22T07:34:38+00:00"
+    }
+   ],
+   "score": 6.84
+  },
+  {
+   "id": "4df21df891e249af",
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "summary": "",
+   "published": "2026-12-22T07:21:28+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51002896",
+     "published": "2026-12-22T07:21:28+00:00"
+    }
+   ],
+   "score": 7.22
+  },
+  {
+   "id": "c12ab7ef3fb341e1",
+   "title": "Sitting Congress members have ties to Anthropic",
+   "summary": "",
+   "published": "2026-12-22T03:33:41+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+     "published": "2026-12-22T03:33:41+00:00"
+    }
+   ],
+   "score": 6.88
+  },
+  {
+   "id": "beabcd4d735eb0f7",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "summary": "",
+   "published": "2026-12-22T02:25:42+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51000903",
+     "published": "2026-12-22T02:25:42+00:00"
+    }
+   ],
+   "score": 10.18
+  },
+  {
+   "id": "139e0500aea2892f",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "summary": "",
+   "published": "2026-12-22T02:18:16+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+     "published": "2026-12-22T02:18:16+00:00"
+    }
+   ],
+   "score": 14.94
+  },
   {
    "id": "12229b52f80f81a9",
    "title": "Cwaude's Constitution",
@@ -13,7 +83,7 @@
      "published": "2026-12-22T01:20:32+00:00"
     }
    ],
-   "score": 3.46
+   "score": 3.8
   },
   {
    "id": "8afd950883a73fe2",
@@ -27,7 +97,7 @@
      "published": "2026-12-22T00:09:39+00:00"
     }
    ],
-   "score": 4.04
+   "score": 10.76
   },
   {
    "id": "73718ec6f837737c",
@@ -55,7 +125,7 @@
      "published": "2026-12-21T20:35:49+00:00"
     }
    ],
-   "score": 2.88
+   "score": 3.02
   },
   {
    "id": "27cc86e273bafb5d",
@@ -69,7 +139,7 @@
      "published": "2026-12-21T19:52:37+00:00"
     }
    ],
-   "score": 11.32
+   "score": 16.66
   },
   {
    "id": "945597f48594e545",
@@ -83,7 +153,7 @@
      "published": "2026-12-21T19:36:02+00:00"
     }
    ],
-   "score": 21.98
+   "score": 25.46
   },
   {
    "id": "5d589a2e6ed11459",
@@ -98,6 +168,20 @@
     }
    ],
    "score": 2.0
+  },
+  {
+   "id": "298cfa8058b36c83",
+   "title": "Libgit2 v2.0.0 Released",
+   "summary": "",
+   "published": "2026-12-21T19:11:53+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/libgit2/libgit2/releases/tag/v2.0.0",
+     "published": "2026-12-21T19:11:53+00:00"
+    }
+   ],
+   "score": 2.64
   },
   {
    "id": "60c0e7ed2f2474ba",
@@ -126,6 +210,20 @@
     }
    ],
    "score": 2.0
+  },
+  {
+   "id": "ab58cf1a13168696",
+   "title": "Updating Claude's Constitution",
+   "summary": "",
+   "published": "2026-12-21T18:00:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+     "published": "2026-12-21T18:00:19+00:00"
+    }
+   ],
+   "score": 2.7
   },
   {
    "id": "d7185ea5b9e127b4",
@@ -181,7 +279,7 @@
      "published": "2026-12-21T14:47:45+00:00"
     }
    ],
-   "score": 19.3
+   "score": 19.82
   },
   {
    "id": "a6a9d049e08f7037",
@@ -195,7 +293,7 @@
      "published": "2026-12-21T14:21:10+00:00"
     }
    ],
-   "score": 2.98
+   "score": 3.1
   },
   {
    "id": "6c6bf9729b708b2e",
@@ -237,7 +335,7 @@
      "published": "2026-12-21T13:58:01+00:00"
     }
    ],
-   "score": 13.02
+   "score": 14.46
   },
   {
    "id": "161319e6b534ba7a",
@@ -256,7 +354,7 @@
      "published": "2026-12-21T13:56:21+00:00"
     }
    ],
-   "score": 10.8
+   "score": 11.120000000000001
   },
   {
    "id": "bd1888c24de18beb",
@@ -270,7 +368,7 @@
      "published": "2026-12-21T12:54:46+00:00"
     }
    ],
-   "score": 8.6
+   "score": 9.18
   },
   {
    "id": "590a5bff973cd79f",
@@ -1635,7 +1733,7 @@
      "published": "2026-12-21T03:09:08+00:00"
     }
    ],
-   "score": 39.98
+   "score": 40.04
   },
   {
    "id": "305e0e084d57ace6",
@@ -1677,7 +1775,7 @@
      "published": "2026-12-21T01:30:52+00:00"
     }
    ],
-   "score": 13.28
+   "score": 13.32
   },
   {
    "id": "708d1046f03479b9",
@@ -1691,7 +1789,21 @@
      "published": "2026-12-21T00:50:08+00:00"
     }
    ],
-   "score": 13.46
+   "score": 13.56
+  },
+  {
+   "id": "043f8478faec3dd0",
+   "title": "Show HN: I built an HTML tool that decodes HN comment history",
+   "summary": "",
+   "published": "2026-12-21T00:43:56+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://abixb.github.io/hindsight/",
+     "published": "2026-12-21T00:43:56+00:00"
+    }
+   ],
+   "score": 2.68
   },
   {
    "id": "eac6358bcb59ce20",
@@ -1705,7 +1817,7 @@
      "published": "2026-12-21T00:41:17+00:00"
     }
    ],
-   "score": 13.94
+   "score": 14.0
   },
   {
    "id": "efa04a3b73d66244",
@@ -1719,7 +1831,7 @@
      "published": "2026-12-21T00:30:04+00:00"
     }
    ],
-   "score": 4.38
+   "score": 4.4
   },
   {
    "id": "996a2b0ffaad8494",
@@ -1761,7 +1873,7 @@
      "published": "2026-12-20T23:50:36+00:00"
     }
    ],
-   "score": 36.28
+   "score": 36.8
   },
   {
    "id": "5030f056451fed9f",
@@ -1775,7 +1887,7 @@
      "published": "2026-12-20T23:00:07+00:00"
     }
    ],
-   "score": 13.26
+   "score": 13.48
   },
   {
    "id": "1fb5f51d35397efd",
@@ -1803,7 +1915,7 @@
      "published": "2026-12-20T17:55:52+00:00"
     }
    ],
-   "score": 4.1
+   "score": 4.140000000000001
   },
   {
    "id": "0e93bf8cba15dc12",
@@ -1831,7 +1943,7 @@
      "published": "2026-12-20T12:37:23+00:00"
     }
    ],
-   "score": 34.64
+   "score": 34.84
   },
   {
    "id": "c42d35410246bad7",
@@ -1859,7 +1971,7 @@
      "published": "2026-12-20T11:13:15+00:00"
     }
    ],
-   "score": 17.6
+   "score": 17.7
   },
   {
    "id": "d8bb5bc31996eba1",
@@ -1906,7 +2018,7 @@
      "published": "2026-12-19T18:29:30+00:00"
     }
    ],
-   "score": 39.68
+   "score": 39.72
   },
   {
    "id": "2c39a11c4d8d5249",
@@ -1976,7 +2088,7 @@
      "published": "2026-12-19T14:06:24+00:00"
     }
    ],
-   "score": 60.62
+   "score": 60.68
   },
   {
    "id": "e6d959b1ae835dec",
@@ -2004,7 +2116,7 @@
      "published": "2026-12-19T13:39:22+00:00"
     }
    ],
-   "score": 8.98
+   "score": 9.0
   },
   {
    "id": "628588c4c4ef8887",
@@ -2074,7 +2186,7 @@
      "published": "2026-12-19T02:07:57+00:00"
     }
    ],
-   "score": 3.84
+   "score": 4.98
   },
   {
    "id": "1e81f7a864f175c4",
@@ -2135,7 +2247,7 @@
      "published": "2026-12-18T21:51:21+00:00"
     }
    ],
-   "score": 3.16
+   "score": 3.1799999999999997
   },
   {
    "id": "54092eafef1c44ac",
@@ -3679,7 +3791,7 @@
      "published": "2026-12-17T17:05:34+00:00"
     }
    ],
-   "score": 15.54
+   "score": 15.56
   },
   {
    "id": "7379159793efdd5e",
@@ -28030,48 +28142,6 @@
     }
    ],
    "score": 2.0
-  },
-  {
-   "id": "77bc9c5c53f0bd7e",
-   "title": "Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts",
-   "summary": "",
-   "published": "2026-11-22T09:18:36+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://arxiv.org/abs/2606.14068",
-     "published": "2026-11-22T09:18:36+00:00"
-    }
-   ],
-   "score": 3.9
-  },
-  {
-   "id": "bf1d56f79e0821ae",
-   "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-   "summary": "",
-   "published": "2026-11-22T08:57:34+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-     "published": "2026-11-22T08:57:34+00:00"
-    }
-   ],
-   "score": 22.88
-  },
-  {
-   "id": "57d63e6098415d73",
-   "title": "A Slinky on an Escalator Is a Weirdly Good Test of LLM Intelligence",
-   "summary": "",
-   "published": "2026-11-22T07:31:41+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://morethanamachine.com/posts/slinky-escalator-benchmark/",
-     "published": "2026-11-22T07:31:41+00:00"
-    }
-   ],
-   "score": 2.62
   }
  ]
 }
