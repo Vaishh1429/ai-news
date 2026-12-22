@@ -1,6 +1,76 @@
 {
- "generated": "2026-12-21T20:37:01.692583+00:00",
+ "generated": "2026-12-22T02:29:44.665931+00:00",
  "stories": [
+  {
+   "id": "12229b52f80f81a9",
+   "title": "Cwaude's Constitution",
+   "summary": "",
+   "published": "2026-12-22T01:20:32+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://anthwopic.com/constitution-2026",
+     "published": "2026-12-22T01:20:32+00:00"
+    }
+   ],
+   "score": 3.46
+  },
+  {
+   "id": "8afd950883a73fe2",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "summary": "",
+   "published": "2026-12-22T00:09:39+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+     "published": "2026-12-22T00:09:39+00:00"
+    }
+   ],
+   "score": 4.04
+  },
+  {
+   "id": "73718ec6f837737c",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [\u2026]",
+   "published": "2026-12-21T23:05:26+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "published": "2026-12-21T23:05:26+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "de838f9bd46e2500",
+   "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+   "summary": "",
+   "published": "2026-12-21T20:35:49+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+     "published": "2026-12-21T20:35:49+00:00"
+    }
+   ],
+   "score": 2.88
+  },
+  {
+   "id": "27cc86e273bafb5d",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "summary": "",
+   "published": "2026-12-21T19:52:37+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://commontraces.org/",
+     "published": "2026-12-21T19:52:37+00:00"
+    }
+   ],
+   "score": 11.32
+  },
   {
    "id": "945597f48594e545",
    "title": "Opus 5.6 and Sonnet 5.6",
@@ -13,7 +83,7 @@
      "published": "2026-12-21T19:36:02+00:00"
     }
    ],
-   "score": 9.780000000000001
+   "score": 21.98
   },
   {
    "id": "5d589a2e6ed11459",
@@ -72,6 +142,20 @@
    "score": 2.0
   },
   {
+   "id": "7bf8937b38a7eda9",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "summary": "Animated 2026 roundup banner cycling \u201cTips for\u201d headlines across nine topics beside matching 3D everyday objects.",
+   "published": "2026-12-21T16:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+     "published": "2026-12-21T16:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
    "id": "6f66ab28bc635518",
    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
    "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel\u2019s show about big ideas and other problems.",
@@ -97,7 +181,7 @@
      "published": "2026-12-21T14:47:45+00:00"
     }
    ],
-   "score": 18.42
+   "score": 19.3
   },
   {
    "id": "a6a9d049e08f7037",
@@ -111,7 +195,7 @@
      "published": "2026-12-21T14:21:10+00:00"
     }
    ],
-   "score": 2.88
+   "score": 2.98
   },
   {
    "id": "6c6bf9729b708b2e",
@@ -153,7 +237,7 @@
      "published": "2026-12-21T13:58:01+00:00"
     }
    ],
-   "score": 10.98
+   "score": 13.02
   },
   {
    "id": "161319e6b534ba7a",
@@ -172,7 +256,7 @@
      "published": "2026-12-21T13:56:21+00:00"
     }
    ],
-   "score": 9.559999999999999
+   "score": 10.8
   },
   {
    "id": "bd1888c24de18beb",
@@ -186,7 +270,7 @@
      "published": "2026-12-21T12:54:46+00:00"
     }
    ],
-   "score": 7.46
+   "score": 8.6
   },
   {
    "id": "590a5bff973cd79f",
@@ -1551,7 +1635,7 @@
      "published": "2026-12-21T03:09:08+00:00"
     }
    ],
-   "score": 39.88
+   "score": 39.98
   },
   {
    "id": "305e0e084d57ace6",
@@ -1593,7 +1677,7 @@
      "published": "2026-12-21T01:30:52+00:00"
     }
    ],
-   "score": 13.2
+   "score": 13.28
   },
   {
    "id": "708d1046f03479b9",
@@ -1607,7 +1691,7 @@
      "published": "2026-12-21T00:50:08+00:00"
     }
    ],
-   "score": 13.3
+   "score": 13.46
   },
   {
    "id": "eac6358bcb59ce20",
@@ -1621,7 +1705,7 @@
      "published": "2026-12-21T00:41:17+00:00"
     }
    ],
-   "score": 13.8
+   "score": 13.94
   },
   {
    "id": "efa04a3b73d66244",
@@ -1635,7 +1719,35 @@
      "published": "2026-12-21T00:30:04+00:00"
     }
    ],
-   "score": 4.359999999999999
+   "score": 4.38
+  },
+  {
+   "id": "996a2b0ffaad8494",
+   "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "published": "2026-12-21T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+     "published": "2026-12-21T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "1c9692f315920718",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "published": "2026-12-21T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+     "published": "2026-12-21T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
   },
   {
    "id": "a93e991505fd1630",
@@ -1649,7 +1761,7 @@
      "published": "2026-12-20T23:50:36+00:00"
     }
    ],
-   "score": 35.36
+   "score": 36.28
   },
   {
    "id": "5030f056451fed9f",
@@ -1663,7 +1775,7 @@
      "published": "2026-12-20T23:00:07+00:00"
     }
    ],
-   "score": 12.96
+   "score": 13.26
   },
   {
    "id": "1fb5f51d35397efd",
@@ -1691,7 +1803,7 @@
      "published": "2026-12-20T17:55:52+00:00"
     }
    ],
-   "score": 4.08
+   "score": 4.1
   },
   {
    "id": "0e93bf8cba15dc12",
@@ -1719,7 +1831,7 @@
      "published": "2026-12-20T12:37:23+00:00"
     }
    ],
-   "score": 34.38
+   "score": 34.64
   },
   {
    "id": "c42d35410246bad7",
@@ -1747,7 +1859,7 @@
      "published": "2026-12-20T11:13:15+00:00"
     }
    ],
-   "score": 17.48
+   "score": 17.6
   },
   {
    "id": "d8bb5bc31996eba1",
@@ -1761,7 +1873,7 @@
      "published": "2026-12-20T09:50:06+00:00"
     }
    ],
-   "score": 11.52
+   "score": 11.6
   },
   {
    "id": "53b2031ed3417b77",
@@ -1780,7 +1892,7 @@
      "published": "2026-12-20T01:22:26+00:00"
     }
    ],
-   "score": 13.42
+   "score": 13.44
   },
   {
    "id": "dbac23fc743de97b",
@@ -1794,7 +1906,7 @@
      "published": "2026-12-19T18:29:30+00:00"
     }
    ],
-   "score": 39.52
+   "score": 39.68
   },
   {
    "id": "2c39a11c4d8d5249",
@@ -1808,7 +1920,7 @@
      "published": "2026-12-19T17:58:06+00:00"
     }
    ],
-   "score": 5.76
+   "score": 5.779999999999999
   },
   {
    "id": "682b1e9d3210ded1",
@@ -1836,7 +1948,7 @@
      "published": "2026-12-19T16:08:32+00:00"
     }
    ],
-   "score": 3.96
+   "score": 3.98
   },
   {
    "id": "62ac0a4ffafce5f9",
@@ -1864,7 +1976,7 @@
      "published": "2026-12-19T14:06:24+00:00"
     }
    ],
-   "score": 60.44
+   "score": 60.62
   },
   {
    "id": "e6d959b1ae835dec",
@@ -1934,7 +2046,7 @@
      "published": "2026-12-19T05:17:10+00:00"
     }
    ],
-   "score": 9.620000000000001
+   "score": 9.64
   },
   {
    "id": "550f5b152a1e19b5",
@@ -1948,7 +2060,21 @@
      "published": "2026-12-19T03:07:18+00:00"
     }
    ],
-   "score": 11.0
+   "score": 11.04
+  },
+  {
+   "id": "4f978f281ed61496",
+   "title": "Vending-Bench 3",
+   "summary": "",
+   "published": "2026-12-19T02:07:57+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://andonlabs.com/evals/vending-bench-3",
+     "published": "2026-12-19T02:07:57+00:00"
+    }
+   ],
+   "score": 3.84
   },
   {
    "id": "1e81f7a864f175c4",
@@ -1962,7 +2088,7 @@
      "published": "2026-12-19T01:45:19+00:00"
     }
    ],
-   "score": 18.46
+   "score": 18.52
   },
   {
    "id": "250fe17bbcbb989e",
@@ -2009,7 +2135,7 @@
      "published": "2026-12-18T21:51:21+00:00"
     }
    ],
-   "score": 2.98
+   "score": 3.16
   },
   {
    "id": "54092eafef1c44ac",
@@ -2023,7 +2149,7 @@
      "published": "2026-12-18T18:04:36+00:00"
     }
    ],
-   "score": 9.32
+   "score": 9.34
   },
   {
    "id": "ad67aa4b8280fae6",
@@ -2056,7 +2182,7 @@
      "published": "2026-12-18T16:04:39+00:00"
     }
    ],
-   "score": 13.6
+   "score": 13.64
   },
   {
    "id": "2311d667b1478598",
@@ -2084,7 +2210,7 @@
      "published": "2026-12-18T14:41:45+00:00"
     }
    ],
-   "score": 3.66
+   "score": 3.6799999999999997
   },
   {
    "id": "2d01740fb775e6fe",
@@ -3371,7 +3497,7 @@
      "published": "2026-12-18T01:47:45+00:00"
     }
    ],
-   "score": 7.0
+   "score": 7.02
   },
   {
    "id": "2bce7c1a02278a90",
@@ -6398,7 +6524,7 @@
      "published": "2026-12-16T00:36:57+00:00"
     }
    ],
-   "score": 26.9
+   "score": 26.92
   },
   {
    "id": "bab42aca1526c7eb",
@@ -12353,6 +12479,20 @@
     {
      "name": "Hugging Face",
      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "2217be69bc002c56",
+   "title": "Firmware Vulnerability Research With Codex",
+   "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they\u2019re authorized to test.",
+   "published": "2026-12-10T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
      "published": "2026-12-10T00:00:00+00:00"
     }
    ],
@@ -27932,20 +28072,6 @@
     }
    ],
    "score": 2.62
-  },
-  {
-   "id": "de5cd1a6d51dc917",
-   "title": "Perplexity and Intelligence",
-   "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-   "published": "2026-11-22T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/perplexity-and-intelligence",
-     "published": "2026-11-22T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
   }
  ]
 }

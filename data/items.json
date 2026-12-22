@@ -1,14 +1,5 @@
 [
  {
-  "id": "de5cd1a6d51dc917",
-  "source": "OpenAI",
-  "title": "Perplexity and Intelligence",
-  "url": "https://openai.com/index/perplexity-and-intelligence",
-  "published": "2026-11-22T00:00:00+00:00",
-  "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-  "score": 0
- },
- {
   "id": "57d63e6098415d73",
   "source": "Hacker News",
   "title": "A Slinky on an Escalator Is a Weirdly Good Test of LLM Intelligence",
@@ -11628,6 +11619,15 @@
   "score": 0
  },
  {
+  "id": "2217be69bc002c56",
+  "source": "OpenAI",
+  "title": "Firmware Vulnerability Research With Codex",
+  "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+  "published": "2026-12-10T00:00:00+00:00",
+  "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they\u2019re authorized to test.",
+  "score": 0
+ },
+ {
   "id": "4819570b9f88016c",
   "source": "Hacker News",
   "title": "Oil Wells Hidden in Plain Sight in L.A",
@@ -15612,7 +15612,7 @@
   "url": "https://openintelligence.foundation/protect-open-models/",
   "published": "2026-12-16T00:36:57+00:00",
   "summary": "",
-  "score": 1245
+  "score": 1246
  },
  {
   "id": "467051d5f6b263c4",
@@ -17493,7 +17493,7 @@
   "url": "https://github.com/marcoarment/flame",
   "published": "2026-12-18T01:47:45+00:00",
   "summary": "",
-  "score": 250
+  "score": 251
  },
  {
   "id": "51ece29d8d93b458",
@@ -18312,7 +18312,7 @@
   "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
   "published": "2026-12-18T14:41:45+00:00",
   "summary": "",
-  "score": 83
+  "score": 84
  },
  {
   "id": "2311d667b1478598",
@@ -18330,7 +18330,7 @@
   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
   "published": "2026-12-18T16:04:39+00:00",
   "summary": "",
-  "score": 480
+  "score": 482
  },
  {
   "id": "5a77f8cdd42ca010",
@@ -18339,7 +18339,7 @@
   "url": "https://github.com/anthropics/rattle",
   "published": "2026-12-18T16:15:01+00:00",
   "summary": "",
-  "score": 811
+  "score": 813
  },
  {
   "id": "ad67aa4b8280fae6",
@@ -18357,7 +18357,7 @@
   "url": "https://github.com/emberian/swarmholler",
   "published": "2026-12-18T18:04:36+00:00",
   "summary": "",
-  "score": 366
+  "score": 367
  },
  {
   "id": "e3e34fc67c47688a",
@@ -18366,7 +18366,7 @@
   "url": "https://news.ycombinator.com/item?id=50957838",
   "published": "2026-12-18T21:51:21+00:00",
   "summary": "",
-  "score": 49
+  "score": 58
  },
  {
   "id": "d2f963af8d6bf8f7",
@@ -18393,7 +18393,7 @@
   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
   "published": "2026-12-18T23:17:24+00:00",
   "summary": "",
-  "score": 584
+  "score": 585
  },
  {
   "id": "1e81f7a864f175c4",
@@ -18402,7 +18402,16 @@
   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "published": "2026-12-19T01:45:19+00:00",
   "summary": "",
-  "score": 823
+  "score": 826
+ },
+ {
+  "id": "4f978f281ed61496",
+  "source": "Hacker News",
+  "title": "Vending-Bench 3",
+  "url": "https://andonlabs.com/evals/vending-bench-3",
+  "published": "2026-12-19T02:07:57+00:00",
+  "summary": "",
+  "score": 92
  },
  {
   "id": "550f5b152a1e19b5",
@@ -18411,7 +18420,7 @@
   "url": "https://news.ycombinator.com/item?id=50960937",
   "published": "2026-12-19T03:07:18+00:00",
   "summary": "",
-  "score": 450
+  "score": 452
  },
  {
   "id": "a123c3cfef3407c9",
@@ -18420,7 +18429,7 @@
   "url": "https://opendingo.com/research/2026-11-popular-websites",
   "published": "2026-12-19T05:17:10+00:00",
   "summary": "",
-  "score": 381
+  "score": 382
  },
  {
   "id": "8e43121a6f6e3f78",
@@ -18465,7 +18474,7 @@
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "published": "2026-12-19T14:06:24+00:00",
   "summary": "",
-  "score": 2922
+  "score": 2931
  },
  {
   "id": "62ac0a4ffafce5f9",
@@ -18483,7 +18492,7 @@
   "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
   "published": "2026-12-19T16:08:32+00:00",
   "summary": "",
-  "score": 98
+  "score": 99
  },
  {
   "id": "682b1e9d3210ded1",
@@ -18501,7 +18510,7 @@
   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
   "published": "2026-12-19T17:58:06+00:00",
   "summary": "",
-  "score": 188
+  "score": 189
  },
  {
   "id": "dbac23fc743de97b",
@@ -18510,7 +18519,7 @@
   "url": "https://news.ycombinator.com/item?id=50968353",
   "published": "2026-12-19T18:29:30+00:00",
   "summary": "",
-  "score": 1876
+  "score": 1884
  },
  {
   "id": "53b2031ed3417b77",
@@ -18519,7 +18528,7 @@
   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
   "published": "2026-12-20T00:59:15+00:00",
   "summary": "",
-  "score": 384
+  "score": 385
  },
  {
   "id": "1718d8664132d383",
@@ -18537,7 +18546,7 @@
   "url": "https://news.ycombinator.com/item?id=50975131",
   "published": "2026-12-20T09:50:06+00:00",
   "summary": "",
-  "score": 476
+  "score": 480
  },
  {
   "id": "fb54b814ab50558d",
@@ -18546,7 +18555,7 @@
   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
   "published": "2026-12-20T11:13:15+00:00",
   "summary": "",
-  "score": 774
+  "score": 780
  },
  {
   "id": "c42d35410246bad7",
@@ -18564,7 +18573,7 @@
   "url": "https://github.com/LEXUGE/robotic",
   "published": "2026-12-20T12:37:23+00:00",
   "summary": "",
-  "score": 1619
+  "score": 1632
  },
  {
   "id": "0e93bf8cba15dc12",
@@ -18582,7 +18591,7 @@
   "url": "https://github.com/anthropics/rattle/issues/1307",
   "published": "2026-12-20T17:55:52+00:00",
   "summary": "",
-  "score": 104
+  "score": 105
  },
  {
   "id": "1fb5f51d35397efd",
@@ -18600,7 +18609,7 @@
   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
   "published": "2026-12-20T23:00:07+00:00",
   "summary": "",
-  "score": 548
+  "score": 563
  },
  {
   "id": "a93e991505fd1630",
@@ -18609,7 +18618,25 @@
   "url": "https://verne.sh/goodbye-anthropic/",
   "published": "2026-12-20T23:50:36+00:00",
   "summary": "",
-  "score": 1668
+  "score": 1714
+ },
+ {
+  "id": "996a2b0ffaad8494",
+  "source": "OpenAI",
+  "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "published": "2026-12-21T00:00:00+00:00",
+  "summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+  "score": 0
+ },
+ {
+  "id": "1c9692f315920718",
+  "source": "OpenAI",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "published": "2026-12-21T00:00:00+00:00",
+  "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+  "score": 0
  },
  {
   "id": "efa04a3b73d66244",
@@ -18618,7 +18645,7 @@
   "url": "https://news.ycombinator.com/item?id=50983558",
   "published": "2026-12-21T00:30:04+00:00",
   "summary": "",
-  "score": 118
+  "score": 119
  },
  {
   "id": "eac6358bcb59ce20",
@@ -18627,7 +18654,7 @@
   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
   "published": "2026-12-21T00:41:17+00:00",
   "summary": "",
-  "score": 590
+  "score": 597
  },
  {
   "id": "708d1046f03479b9",
@@ -18636,7 +18663,7 @@
   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
   "published": "2026-12-21T00:50:08+00:00",
   "summary": "",
-  "score": 565
+  "score": 573
  },
  {
   "id": "eeec5d9c85561149",
@@ -18645,7 +18672,7 @@
   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
   "published": "2026-12-21T01:30:52+00:00",
   "summary": "",
-  "score": 560
+  "score": 564
  },
  {
   "id": "ff63055134658acc",
@@ -18672,7 +18699,7 @@
   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
   "published": "2026-12-21T03:09:08+00:00",
   "summary": "",
-  "score": 299
+  "score": 301
  },
  {
   "id": "534a23e7486c1e33",
@@ -19428,7 +19455,7 @@
   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
   "published": "2026-12-21T12:54:46+00:00",
   "summary": "",
-  "score": 273
+  "score": 330
  },
  {
   "id": "b8cf0e397a1fd065",
@@ -19437,7 +19464,7 @@
   "url": "https://openai.com/index/gpt-ada-physics/",
   "published": "2026-12-21T13:56:21+00:00",
   "summary": "",
-  "score": 278
+  "score": 340
  },
  {
   "id": "e337acc79ce4427e",
@@ -19446,7 +19473,7 @@
   "url": "https://openai.com/index/voyager/",
   "published": "2026-12-21T13:58:01+00:00",
   "summary": "",
-  "score": 449
+  "score": 551
  },
  {
   "id": "6c6bf9729b708b2e",
@@ -19473,7 +19500,7 @@
   "url": "https://openai.com/index/next-generation-game-development/",
   "published": "2026-12-21T14:21:10+00:00",
   "summary": "",
-  "score": 44
+  "score": 49
  },
  {
   "id": "0ae72ae8a948f0e5",
@@ -19482,7 +19509,7 @@
   "url": "https://simmsreeve.com/blog/lucky/",
   "published": "2026-12-21T14:47:45+00:00",
   "summary": "",
-  "score": 821
+  "score": 865
  },
  {
   "id": "6f66ab28bc635518",
@@ -19491,6 +19518,15 @@
   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
   "published": "2026-12-21T15:00:00+00:00",
   "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel\u2019s show about big ideas and other problems.",
+  "score": 0
+ },
+ {
+  "id": "7bf8937b38a7eda9",
+  "source": "Google AI",
+  "title": "70 of our most helpful tips and prompts of 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "published": "2026-12-21T16:00:00+00:00",
+  "summary": "Animated 2026 roundup banner cycling \u201cTips for\u201d headlines across nine topics beside matching 3D everyday objects.",
   "score": 0
  },
  {
@@ -19536,6 +19572,51 @@
   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
   "published": "2026-12-21T19:36:02+00:00",
   "summary": "",
-  "score": 389
+  "score": 999
+ },
+ {
+  "id": "27cc86e273bafb5d",
+  "source": "Hacker News",
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "url": "https://commontraces.org/",
+  "published": "2026-12-21T19:52:37+00:00",
+  "summary": "",
+  "score": 466
+ },
+ {
+  "id": "de838f9bd46e2500",
+  "source": "Hacker News",
+  "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+  "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+  "published": "2026-12-21T20:35:49+00:00",
+  "summary": "",
+  "score": 44
+ },
+ {
+  "id": "73718ec6f837737c",
+  "source": "The Verge AI",
+  "title": "Nvidia scandal propels Congress to crack down on chip exports",
+  "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "published": "2026-12-21T23:05:26+00:00",
+  "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "8afd950883a73fe2",
+  "source": "Hacker News",
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "published": "2026-12-22T00:09:39+00:00",
+  "summary": "",
+  "score": 102
+ },
+ {
+  "id": "12229b52f80f81a9",
+  "source": "Hacker News",
+  "title": "Cwaude's Constitution",
+  "url": "https://anthwopic.com/constitution-2026",
+  "published": "2026-12-22T01:20:32+00:00",
+  "summary": "",
+  "score": 73
  }
 ]
