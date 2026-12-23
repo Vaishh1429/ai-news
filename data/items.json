@@ -1,23 +1,5 @@
 [
  {
-  "id": "e7090200216ed533",
-  "source": "The Verge AI",
-  "title": "We haven\u2019t seen the last of the major tech outages",
-  "url": "https://www.theverge.com/tech/1039851/major-tech-outages",
-  "published": "2026-11-22T22:48:02+00:00",
-  "summary": "Over the last week or so, we have seen a nationwide FAA ground stop, a multi-day Outlook outage that brought entire companies to a standstill, and a banking outage at JPMorgan Chase. But the consensus is that there are more to come.",
-  "score": 0
- },
- {
-  "id": "6fd4c32fe34a4cba",
-  "source": "Hugging Face",
-  "title": "How to build and maintain an agentic evaluation",
-  "url": "https://huggingface.co/blog/agentic-evals",
-  "published": "2026-11-23T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
   "id": "f6d163dedaeebba8",
   "source": "arXiv cs.LG",
   "title": "On the loss landscape of the linear neural network: beyond critical points",
@@ -15531,7 +15513,7 @@
   "url": "https://openintelligence.foundation/protect-open-models/",
   "published": "2026-12-16T00:36:57+00:00",
   "summary": "",
-  "score": 1246
+  "score": 1247
  },
  {
   "id": "467051d5f6b263c4",
@@ -18231,7 +18213,7 @@
   "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
   "published": "2026-12-18T14:41:45+00:00",
   "summary": "",
-  "score": 84
+  "score": 85
  },
  {
   "id": "2311d667b1478598",
@@ -18267,7 +18249,7 @@
   "url": "https://news.ycombinator.com/item?id=50953555",
   "published": "2026-12-18T16:31:04+00:00",
   "summary": "",
-  "score": 100
+  "score": 101
  },
  {
   "id": "54092eafef1c44ac",
@@ -18276,7 +18258,7 @@
   "url": "https://github.com/emberian/swarmholler",
   "published": "2026-12-18T18:04:36+00:00",
   "summary": "",
-  "score": 368
+  "score": 369
  },
  {
   "id": "e3e34fc67c47688a",
@@ -18330,7 +18312,7 @@
   "url": "https://andonlabs.com/evals/vending-bench-3",
   "published": "2026-12-19T02:07:57+00:00",
   "summary": "",
-  "score": 171
+  "score": 175
  },
  {
   "id": "550f5b152a1e19b5",
@@ -18339,7 +18321,7 @@
   "url": "https://news.ycombinator.com/item?id=50960937",
   "published": "2026-12-19T03:07:18+00:00",
   "summary": "",
-  "score": 452
+  "score": 453
  },
  {
   "id": "a123c3cfef3407c9",
@@ -18393,7 +18375,7 @@
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "published": "2026-12-19T14:06:24+00:00",
   "summary": "",
-  "score": 2937
+  "score": 2938
  },
  {
   "id": "62ac0a4ffafce5f9",
@@ -18438,7 +18420,7 @@
   "url": "https://news.ycombinator.com/item?id=50968353",
   "published": "2026-12-19T18:29:30+00:00",
   "summary": "",
-  "score": 1888
+  "score": 1889
  },
  {
   "id": "53b2031ed3417b77",
@@ -18474,7 +18456,7 @@
   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
   "published": "2026-12-20T11:13:15+00:00",
   "summary": "",
-  "score": 789
+  "score": 791
  },
  {
   "id": "c42d35410246bad7",
@@ -18492,7 +18474,7 @@
   "url": "https://github.com/LEXUGE/robotic",
   "published": "2026-12-20T12:37:23+00:00",
   "summary": "",
-  "score": 1653
+  "score": 1655
  },
  {
   "id": "0e93bf8cba15dc12",
@@ -18501,7 +18483,7 @@
   "url": "https://twitter.com/edwinarbus/status/2134350677040374067",
   "published": "2026-12-20T13:57:40+00:00",
   "summary": "",
-  "score": 37
+  "score": 38
  },
  {
   "id": "ea0203c31001a7a3",
@@ -18510,7 +18492,7 @@
   "url": "https://github.com/anthropics/rattle/issues/1307",
   "published": "2026-12-20T17:55:52+00:00",
   "summary": "",
-  "score": 108
+  "score": 109
  },
  {
   "id": "1fb5f51d35397efd",
@@ -18528,7 +18510,7 @@
   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
   "published": "2026-12-20T23:00:07+00:00",
   "summary": "",
-  "score": 581
+  "score": 584
  },
  {
   "id": "a93e991505fd1630",
@@ -18537,7 +18519,7 @@
   "url": "https://verne.sh/goodbye-anthropic/",
   "published": "2026-12-20T23:50:36+00:00",
   "summary": "",
-  "score": 1774
+  "score": 1783
  },
  {
   "id": "996a2b0ffaad8494",
@@ -18573,7 +18555,7 @@
   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
   "published": "2026-12-21T00:41:17+00:00",
   "summary": "",
-  "score": 603
+  "score": 605
  },
  {
   "id": "043f8478faec3dd0",
@@ -18582,7 +18564,7 @@
   "url": "https://abixb.github.io/hindsight/",
   "published": "2026-12-21T00:43:56+00:00",
   "summary": "",
-  "score": 41
+  "score": 44
  },
  {
   "id": "708d1046f03479b9",
@@ -18591,7 +18573,7 @@
   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
   "published": "2026-12-21T00:50:08+00:00",
   "summary": "",
-  "score": 584
+  "score": 585
  },
  {
   "id": "eeec5d9c85561149",
@@ -18600,7 +18582,7 @@
   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
   "published": "2026-12-21T01:30:52+00:00",
   "summary": "",
-  "score": 567
+  "score": 568
  },
  {
   "id": "ff63055134658acc",
@@ -18627,7 +18609,7 @@
   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
   "published": "2026-12-21T03:09:08+00:00",
   "summary": "",
-  "score": 308
+  "score": 312
  },
  {
   "id": "534a23e7486c1e33",
@@ -19392,7 +19374,7 @@
   "url": "https://openai.com/index/gpt-ada-physics/",
   "published": "2026-12-21T13:56:21+00:00",
   "summary": "",
-  "score": 359
+  "score": 361
  },
  {
   "id": "e337acc79ce4427e",
@@ -19401,7 +19383,7 @@
   "url": "https://openai.com/index/voyager/",
   "published": "2026-12-21T13:58:01+00:00",
   "summary": "",
-  "score": 635
+  "score": 640
  },
  {
   "id": "6c6bf9729b708b2e",
@@ -19428,7 +19410,7 @@
   "url": "https://openai.com/index/next-generation-game-development/",
   "published": "2026-12-21T14:21:10+00:00",
   "summary": "",
-  "score": 55
+  "score": 57
  },
  {
   "id": "0ae72ae8a948f0e5",
@@ -19437,7 +19419,7 @@
   "url": "https://simmsreeve.com/blog/lucky/",
   "published": "2026-12-21T14:47:45+00:00",
   "summary": "",
-  "score": 910
+  "score": 915
  },
  {
   "id": "6f66ab28bc635518",
@@ -19518,7 +19500,7 @@
   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
   "published": "2026-12-21T19:36:02+00:00",
   "summary": "",
-  "score": 1271
+  "score": 1284
  },
  {
   "id": "27cc86e273bafb5d",
@@ -19527,7 +19509,7 @@
   "url": "https://commontraces.org/",
   "published": "2026-12-21T19:52:37+00:00",
   "summary": "",
-  "score": 917
+  "score": 928
  },
  {
   "id": "de838f9bd46e2500",
@@ -19536,7 +19518,7 @@
   "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
   "published": "2026-12-21T20:35:49+00:00",
   "summary": "",
-  "score": 52
+  "score": 53
  },
  {
   "id": "73718ec6f837737c",
@@ -19563,7 +19545,7 @@
   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
   "published": "2026-12-22T00:09:39+00:00",
   "summary": "",
-  "score": 689
+  "score": 701
  },
  {
   "id": "12229b52f80f81a9",
@@ -19572,7 +19554,7 @@
   "url": "https://anthwopic.com/constitution-2026",
   "published": "2026-12-22T01:20:32+00:00",
   "summary": "",
-  "score": 96
+  "score": 98
  },
  {
   "id": "139e0500aea2892f",
@@ -19581,7 +19563,7 @@
   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
   "published": "2026-12-22T02:18:16+00:00",
   "summary": "",
-  "score": 1124
+  "score": 1183
  },
  {
   "id": "beabcd4d735eb0f7",
@@ -19590,7 +19572,7 @@
   "url": "https://news.ycombinator.com/item?id=51000903",
   "published": "2026-12-22T02:25:42+00:00",
   "summary": "",
-  "score": 794
+  "score": 835
  },
  {
   "id": "5898df30591fd410",
@@ -19599,7 +19581,7 @@
   "url": "https://www.beautifulpublicdata.com/places-renamed/",
   "published": "2026-12-22T02:39:45+00:00",
   "summary": "",
-  "score": 86
+  "score": 111
  },
  {
   "id": "c12ab7ef3fb341e1",
@@ -19608,7 +19590,7 @@
   "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
   "published": "2026-12-22T03:33:41+00:00",
   "summary": "",
-  "score": 272
+  "score": 275
  },
  {
   "id": "88d46843625abe16",
@@ -20337,7 +20319,7 @@
   "url": "https://news.ycombinator.com/item?id=51002896",
   "published": "2026-12-22T07:21:28+00:00",
   "summary": "",
-  "score": 984
+  "score": 1262
  },
  {
   "id": "b441cd3bb9720430",
@@ -20346,7 +20328,7 @@
   "url": "https://news.ycombinator.com/item?id=51002983",
   "published": "2026-12-22T07:34:38+00:00",
   "summary": "",
-  "score": 1200
+  "score": 1252
  },
  {
   "id": "53f6b127dcadd882",
@@ -20355,7 +20337,7 @@
   "url": "https://news.ycombinator.com/item?id=51003559",
   "published": "2026-12-22T08:44:37+00:00",
   "summary": "",
-  "score": 32
+  "score": 44
  },
  {
   "id": "454545459dcac2b5",
@@ -20373,6 +20355,15 @@
   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
   "published": "2026-12-22T10:41:22+00:00",
   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "c0efd3bb69fc754a",
+  "source": "OpenAI",
+  "title": "An update on OpenAI\u2019s approach to safety cases",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "published": "2026-12-22T12:00:00+00:00",
+  "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
   "score": 0
  },
  {
@@ -20394,12 +20385,93 @@
   "score": 0
  },
  {
+  "id": "6944f04f6d4900af",
+  "source": "Hacker News",
+  "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
+  "url": "https://twitter.com/alexmichael/status/2135050860703129608",
+  "published": "2026-12-22T15:18:47+00:00",
+  "summary": "",
+  "score": 55
+ },
+ {
   "id": "3497d17adf44c14e",
   "source": "Hacker News",
   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
   "published": "2026-12-22T17:56:45+00:00",
   "summary": "",
-  "score": 74
+  "score": 231
+ },
+ {
+  "id": "7b480c91428fe5a7",
+  "source": "Hacker News",
+  "title": "Anthropic is speedrunning the \"trust\" problem",
+  "url": "https://news.ycombinator.com/item?id=51010557",
+  "published": "2026-12-22T18:00:00+00:00",
+  "summary": "",
+  "score": 277
+ },
+ {
+  "id": "a3020c32e9040e65",
+  "source": "Hacker News",
+  "title": "Ask HN: Are you going to stop using Claude at work?",
+  "url": "https://news.ycombinator.com/item?id=51010756",
+  "published": "2026-12-22T18:13:58+00:00",
+  "summary": "",
+  "score": 475
+ },
+ {
+  "id": "aeb6ccc70b9b6bc6",
+  "source": "OpenAI",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "published": "2026-12-22T19:00:00+00:00",
+  "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+  "score": 0
+ },
+ {
+  "id": "17308d4c212a4b00",
+  "source": "The Verge AI",
+  "title": "Mathematicians challenge OpenAI to show its receipts",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+  "published": "2026-12-22T19:43:10+00:00",
+  "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "cb810989b9de80d5",
+  "source": "Hacker News",
+  "title": "Anthropic's Crypto-Notes",
+  "url": "https://github.com/anthropics/crypto-notes",
+  "published": "2026-12-22T19:56:29+00:00",
+  "summary": "",
+  "score": 144
+ },
+ {
+  "id": "a721a295ca1ede2d",
+  "source": "Hacker News",
+  "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
+  "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
+  "published": "2026-12-22T21:31:13+00:00",
+  "summary": "",
+  "score": 48
+ },
+ {
+  "id": "589d91e60ecd1eb6",
+  "source": "Hacker News",
+  "title": "An update on OpenAI's approach to safety cases",
+  "url": "https://openai.com/index/openai-safety-cases-update/",
+  "published": "2026-12-22T22:40:46+00:00",
+  "summary": "",
+  "score": 39
+ },
+ {
+  "id": "21babb00ff7ff72f",
+  "source": "The Verge AI",
+  "title": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+  "published": "2026-12-22T22:54:35+00:00",
+  "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [\u2026]",
+  "score": 0
  }
 ]
