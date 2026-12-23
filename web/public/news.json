@@ -1,6 +1,255 @@
 {
- "generated": "2026-12-23T09:23:39.360915+00:00",
+ "generated": "2026-12-23T18:27:07.276486+00:00",
  "stories": [
+  {
+   "id": "c400439ee7c42300",
+   "title": "See the data behind our investigation of deaths at the border",
+   "summary": "Our investigation into why people are dying where some of the country\u2019s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.",
+   "published": "2026-12-23T17:00:00+00:00",
+   "sources": [
+    {
+     "name": "MIT Tech Review AI",
+     "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+     "published": "2026-12-23T17:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "394918179be14404",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+   "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy.",
+   "published": "2026-12-23T17:00:00+00:00",
+   "sources": [
+    {
+     "name": "MIT Tech Review AI",
+     "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+     "published": "2026-12-23T17:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "2bed31aabf7ad9aa",
+   "title": "OSS Scanner: Early results and updates",
+   "summary": "",
+   "published": "2026-12-23T16:41:44+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+     "published": "2026-12-23T16:41:44+00:00"
+    }
+   ],
+   "score": 2.64
+  },
+  {
+   "id": "a8f7dfc4bab69562",
+   "title": "OpenAI also becomes unusable \u2013 what next?",
+   "summary": "",
+   "published": "2026-12-23T16:17:24+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51025085",
+     "published": "2026-12-23T16:17:24+00:00"
+    }
+   ],
+   "score": 3.54
+  },
+  {
+   "id": "d4896ba89d60b0cf",
+   "title": "Anthropic doesn't need you forever",
+   "summary": "",
+   "published": "2026-12-23T16:13:27+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51025030",
+     "published": "2026-12-23T16:13:27+00:00"
+    }
+   ],
+   "score": 3.4
+  },
+  {
+   "id": "57dfb3160acb1eca",
+   "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [\u2026]",
+   "published": "2026-12-23T16:07:21+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+     "published": "2026-12-23T16:07:21+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "60c0e7ed2f2474ba",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [\u2026]",
+   "published": "2026-12-23T15:13:22+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+     "published": "2026-12-21T19:00:00+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+     "published": "2026-12-23T15:13:22+00:00"
+    }
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "8d83c6f157babb31",
+   "title": "GLM-5.4 Weights Released",
+   "summary": "",
+   "published": "2026-12-23T14:42:01+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "published": "2026-12-23T14:42:01+00:00"
+    }
+   ],
+   "score": 7.56
+  },
+  {
+   "id": "52e902b33b11ed20",
+   "title": "Friend\u2019s AI pendant is now $999 per month",
+   "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [\u2026]",
+   "published": "2026-12-23T14:03:21+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+     "published": "2026-12-23T14:03:21+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "caf11fb46704aa2d",
+   "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "summary": "",
+   "published": "2026-12-23T13:43:24+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/erfanzar/inferrex",
+     "published": "2026-12-23T13:43:24+00:00"
+    }
+   ],
+   "score": 6.64
+  },
+  {
+   "id": "838522de5eff5aca",
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "summary": "",
+   "published": "2026-12-23T13:19:20+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+     "published": "2026-12-23T13:19:20+00:00"
+    }
+   ],
+   "score": 11.52
+  },
+  {
+   "id": "a034944dd9a6b9c7",
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "summary": "",
+   "published": "2026-12-23T12:58:14+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+     "published": "2026-11-30T15:41:36+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://scottaaronson.blog/?p=10405",
+     "published": "2026-11-30T15:41:36+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
+     "published": "2026-12-08T20:59:19+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/anthropics/crypto-notes",
+     "published": "2026-12-22T19:56:29+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+     "published": "2026-12-23T12:58:14+00:00"
+    }
+   ],
+   "score": 38.8
+  },
+  {
+   "id": "6ec7e19a83115e14",
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers.",
+   "published": "2026-12-23T12:30:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+     "published": "2026-12-23T12:30:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "544dbd742c349ed9",
+   "title": "No human in the loop",
+   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by [\u2026]",
+   "published": "2026-12-23T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+     "published": "2026-12-23T12:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "6c0ddd2485f43fe8",
+   "title": "This $99 phone has a vibe-codable OS",
+   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [\u2026]",
+   "published": "2026-12-23T10:39:56+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+     "published": "2026-12-23T10:39:56+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "accfebce9b9418be",
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "summary": "",
+   "published": "2026-12-23T08:57:45+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51020354",
+     "published": "2026-12-23T08:57:45+00:00"
+    }
+   ],
+   "score": 11.24
+  },
   {
    "id": "921f33a44e667ab4",
    "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
@@ -13,7 +262,7 @@
      "published": "2026-12-23T06:40:37+00:00"
     }
    ],
-   "score": 4.42
+   "score": 5.5
   },
   {
    "id": "17046e11df913aae",
@@ -1382,7 +1631,7 @@
      "published": "2026-12-23T02:59:32+00:00"
     }
    ],
-   "score": 2.66
+   "score": 2.68
   },
   {
    "id": "ca38dfe0e5b295ad",
@@ -1396,7 +1645,7 @@
      "published": "2026-12-23T02:26:06+00:00"
     }
    ],
-   "score": 3.56
+   "score": 3.6799999999999997
   },
   {
    "id": "1f2a872a86babf6f",
@@ -1410,7 +1659,21 @@
      "published": "2026-12-23T00:28:03+00:00"
     }
    ],
-   "score": 11.9
+   "score": 17.439999999999998
+  },
+  {
+   "id": "47c8b3394061b9a3",
+   "title": "Animating worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "published": "2026-12-23T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/animating-worlds",
+     "published": "2026-12-23T00:00:00+00:00"
+    }
+   ],
+   "score": 2.0
   },
   {
    "id": "21babb00ff7ff72f",
@@ -1443,7 +1706,7 @@
      "published": "2026-12-22T22:40:46+00:00"
     }
    ],
-   "score": 5.4399999999999995
+   "score": 5.5600000000000005
   },
   {
    "id": "a721a295ca1ede2d",
@@ -1457,7 +1720,7 @@
      "published": "2026-12-22T21:31:13+00:00"
     }
    ],
-   "score": 3.12
+   "score": 3.16
   },
   {
    "id": "0ec3c7ae131e7a16",
@@ -1472,35 +1735,6 @@
     }
    ],
    "score": 2.62
-  },
-  {
-   "id": "a034944dd9a6b9c7",
-   "title": "Cryptanalytic result from Anthropic: paper title leaked",
-   "summary": "",
-   "published": "2026-12-22T19:56:29+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-     "published": "2026-11-30T15:41:36+00:00"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://scottaaronson.blog/?p=10405",
-     "published": "2026-11-30T15:41:36+00:00"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
-     "published": "2026-12-08T20:59:19+00:00"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/anthropics/crypto-notes",
-     "published": "2026-12-22T19:56:29+00:00"
-    }
-   ],
-   "score": 34.72
   },
   {
    "id": "17308d4c212a4b00",
@@ -1542,7 +1776,7 @@
      "published": "2026-12-22T18:13:58+00:00"
     }
    ],
-   "score": 12.12
+   "score": 12.42
   },
   {
    "id": "7b480c91428fe5a7",
@@ -1556,7 +1790,7 @@
      "published": "2026-12-22T18:00:00+00:00"
     }
    ],
-   "score": 8.48
+   "score": 8.8
   },
   {
    "id": "3497d17adf44c14e",
@@ -1585,6 +1819,20 @@
     }
    ],
    "score": 3.1
+  },
+  {
+   "id": "8455acfc2b4fb9c6",
+   "title": "Show HN: A benchmark for Libc string/memory functions",
+   "summary": "",
+   "published": "2026-12-22T14:25:01+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/ClickHouse/libcBench",
+     "published": "2026-12-22T14:25:01+00:00"
+    }
+   ],
+   "score": 2.9
   },
   {
    "id": "f3e7113f70edab9f",
@@ -1654,7 +1902,21 @@
      "published": "2026-12-22T08:44:37+00:00"
     }
    ],
-   "score": 2.92
+   "score": 2.94
+  },
+  {
+   "id": "064271520ffc18ce",
+   "title": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
+   "summary": "",
+   "published": "2026-12-22T08:37:11+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
+     "published": "2026-12-22T08:37:11+00:00"
+    }
+   ],
+   "score": 2.76
   },
   {
    "id": "b441cd3bb9720430",
@@ -1668,7 +1930,7 @@
      "published": "2026-12-22T07:34:38+00:00"
     }
    ],
-   "score": 27.56
+   "score": 27.82
   },
   {
    "id": "4df21df891e249af",
@@ -1682,7 +1944,7 @@
      "published": "2026-12-22T07:21:28+00:00"
     }
    ],
-   "score": 28.46
+   "score": 29.02
   },
   {
    "id": "dfed399237cbc7c8",
@@ -3020,7 +3282,7 @@
      "published": "2026-12-22T02:39:45+00:00"
     }
    ],
-   "score": 4.5600000000000005
+   "score": 4.62
   },
   {
    "id": "beabcd4d735eb0f7",
@@ -3034,7 +3296,7 @@
      "published": "2026-12-22T02:25:42+00:00"
     }
    ],
-   "score": 18.88
+   "score": 18.98
   },
   {
    "id": "139e0500aea2892f",
@@ -3048,7 +3310,7 @@
      "published": "2026-12-22T02:18:16+00:00"
     }
    ],
-   "score": 26.08
+   "score": 26.28
   },
   {
    "id": "12229b52f80f81a9",
@@ -3062,7 +3324,7 @@
      "published": "2026-12-22T01:20:32+00:00"
     }
    ],
-   "score": 4.0
+   "score": 4.02
   },
   {
    "id": "8afd950883a73fe2",
@@ -3076,7 +3338,7 @@
      "published": "2026-12-22T00:09:39+00:00"
     }
    ],
-   "score": 16.119999999999997
+   "score": 16.22
   },
   {
    "id": "28d968d7b7b008c0",
@@ -3132,7 +3394,7 @@
      "published": "2026-12-21T19:52:37+00:00"
     }
    ],
-   "score": 20.7
+   "score": 20.78
   },
   {
    "id": "945597f48594e545",
@@ -3146,7 +3408,7 @@
      "published": "2026-12-21T19:36:02+00:00"
     }
    ],
-   "score": 27.76
+   "score": 27.8
   },
   {
    "id": "5d589a2e6ed11459",
@@ -3175,20 +3437,6 @@
     }
    ],
    "score": 2.68
-  },
-  {
-   "id": "60c0e7ed2f2474ba",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [\u2026]",
-   "published": "2026-12-21T19:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-     "published": "2026-12-21T19:00:00+00:00"
-    }
-   ],
-   "score": 2.0
   },
   {
    "id": "a1a890e0b687450f",
@@ -3272,7 +3520,7 @@
      "published": "2026-12-21T14:47:45+00:00"
     }
    ],
-   "score": 20.32
+   "score": 20.36
   },
   {
    "id": "a6a9d049e08f7037",
@@ -3286,7 +3534,7 @@
      "published": "2026-12-21T14:21:10+00:00"
     }
    ],
-   "score": 3.1399999999999997
+   "score": 3.16
   },
   {
    "id": "6c6bf9729b708b2e",
@@ -3328,7 +3576,7 @@
      "published": "2026-12-21T13:58:01+00:00"
     }
    ],
-   "score": 14.88
+   "score": 14.92
   },
   {
    "id": "161319e6b534ba7a",
@@ -4640,7 +4888,7 @@
      "published": "2026-12-21T00:50:08+00:00"
     }
    ],
-   "score": 13.7
+   "score": 13.72
   },
   {
    "id": "043f8478faec3dd0",
@@ -4654,7 +4902,7 @@
      "published": "2026-12-21T00:43:56+00:00"
     }
    ],
-   "score": 2.9
+   "score": 2.96
   },
   {
    "id": "eac6358bcb59ce20",
@@ -4822,7 +5070,7 @@
      "published": "2026-12-20T11:13:15+00:00"
     }
    ],
-   "score": 17.82
+   "score": 17.86
   },
   {
    "id": "d8bb5bc31996eba1",
@@ -4883,7 +5131,7 @@
      "published": "2026-12-19T17:58:06+00:00"
     }
    ],
-   "score": 5.82
+   "score": 5.84
   },
   {
    "id": "682b1e9d3210ded1",
@@ -5098,7 +5346,7 @@
      "published": "2026-12-18T21:51:21+00:00"
     }
    ],
-   "score": 3.24
+   "score": 3.2800000000000002
   },
   {
    "id": "54092eafef1c44ac",
@@ -5173,7 +5421,7 @@
      "published": "2026-12-18T14:41:45+00:00"
     }
    ],
-   "score": 3.74
+   "score": 3.76
   },
   {
    "id": "2d01740fb775e6fe",
@@ -9482,7 +9730,7 @@
      "published": "2026-12-15T15:10:39+00:00"
     }
    ],
-   "score": 4.62
+   "score": 4.640000000000001
   },
   {
    "id": "a4534d543522bc17",
@@ -18983,15 +19231,15 @@
    "score": 5.74
   },
   {
-   "id": "1cb78417896f91c9",
-   "title": "White House brags that Trump was \u2018totally involved\u2019 in getting Jensen reinstated",
-   "summary": "It sure looked like President Donald Trump played a role in Jensen Huang's reinstatement as Nvidia CEO - and now the White House is making sure everyone knows he was. \"President Trump was totally involved and this is a great decision by the NVIDIA board,\" White House communications director Steven Cheung said in a statement, [\u2026]",
+   "id": "8ab70d6f89cfc96b",
+   "title": "Welcome to elite impunity, Jensen Huang",
+   "summary": "I suppose I must issue a hearty congratulations to Jensen Huang. Huang is CEO of Nvidia again, to the surprise of basically everyone except President Donald Trump and Vice President JD Vance, who made sure it happened.",
    "published": "2026-12-04T18:45:03+00:00",
    "sources": [
     {
      "name": "The Verge AI",
-     "url": "https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated",
-     "published": "2026-11-23T16:30:11+00:00"
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
+     "published": "2026-11-23T22:09:26+00:00"
     },
     {
      "name": "The Verge AI",
@@ -19000,16 +19248,11 @@
     },
     {
      "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-     "published": "2026-11-24T20:02:03+00:00"
-    },
-    {
-     "name": "The Verge AI",
      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
      "published": "2026-12-04T18:45:03+00:00"
     }
    ],
-   "score": 8.0
+   "score": 6.0
   },
   {
    "id": "977b13d55e777f24",
@@ -27718,6 +27961,30 @@
    "score": 4.24
   },
   {
+   "id": "47b1648bdb930a3d",
+   "title": "How Jensen Huang ended up as Nvidia CEO again",
+   "summary": "The Jensen Huang era of Nvidia nearly came to an end this month. Huang, who three decades ago cofounded what's come to be considered one of the most important companies in AI, resigned from his role on November 12th over mounting scrutiny around his alleged affairs.",
+   "published": "2026-11-24T20:02:03+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
+     "published": "2026-11-23T19:57:18+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
+     "published": "2026-11-23T22:10:32+00:00"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+     "published": "2026-11-24T20:02:03+00:00"
+    }
+   ],
+   "score": 6.0
+  },
+  {
    "id": "077b9a7b9f33a990",
    "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?",
    "summary": "",
@@ -28904,39 +29171,6 @@
    "score": 3.44
   },
   {
-   "id": "47b1648bdb930a3d",
-   "title": "How Jensen Huang ended up as Nvidia CEO again",
-   "summary": "The Jensen Huang era of Nvidia nearly came to an end this month. Huang, who three decades ago cofounded what's come to be considered one of the most important companies in AI, resigned from his role on November 12th over mounting scrutiny around his alleged affairs.",
-   "published": "2026-11-23T22:10:32+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-     "published": "2026-11-23T19:57:18+00:00"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-     "published": "2026-11-23T22:10:32+00:00"
-    }
-   ],
-   "score": 4.0
-  },
-  {
-   "id": "8ab70d6f89cfc96b",
-   "title": "Welcome to elite impunity, Jensen Huang",
-   "summary": "I suppose I must issue a hearty congratulations to Jensen Huang. Huang is CEO of Nvidia again, to the surprise of basically everyone except President Donald Trump and Vice President JD Vance, who made sure it happened.",
-   "published": "2026-11-23T22:09:26+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-     "published": "2026-11-23T22:09:26+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
    "id": "7e689a2455fd0b6d",
    "title": "VP \u2260 VNP over Every Field",
    "summary": "",
@@ -29019,160 +29253,6 @@
     }
    ],
    "score": 2.0
-  },
-  {
-   "id": "786a4f32021c11f8",
-   "title": "Oregon and Virginia sue SpaceX over Grok\u2019s porn deepfakes",
-   "summary": "In separate but similar lawsuits filed on Monday, Oregon Attorney General Dan Rayfield and Virginia Attorney General Jay Jones accused SpaceX of violating state consumer protection laws by ignoring industry-standard safeguards and falsely promoting the safety of its X social media platform and Grok AI features. The complaint filed in Virginia accuses Musk of willfully [\u2026]",
-   "published": "2026-11-23T18:26:47+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-     "published": "2026-11-23T18:26:47+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "02839082ff9ffa67",
-   "title": "A legendary philosopher isn\u2019t buying Anthropic\u2019s consciousness argument",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
-   "published": "2026-11-23T17:36:08+00:00",
-   "sources": [
-    {
-     "name": "MIT Tech Review AI",
-     "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-     "published": "2026-11-23T17:36:08+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "ca38829e73128713",
-   "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-   "summary": "",
-   "published": "2026-11-23T17:20:37+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/allenai/robotrack",
-     "published": "2026-11-23T17:20:37+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "cb793a567b2e9fcf",
-   "title": "How should an LLM see a computer?",
-   "summary": "",
-   "published": "2026-11-23T17:19:25+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.greptile.com/blog/trex-computer-use",
-     "published": "2026-11-23T17:19:25+00:00"
-    }
-   ],
-   "score": 3.1799999999999997
-  },
-  {
-   "id": "c5903c8754bbbfd5",
-   "title": "A more tailored Google Search that\u2019s uniquely yours",
-   "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
-   "published": "2026-11-23T17:00:00+00:00",
-   "sources": [
-    {
-     "name": "Google AI",
-     "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-     "published": "2026-11-23T17:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "9dddeb89e408dae0",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "published": "2026-11-23T16:59:40+00:00",
-   "sources": [
-    {
-     "name": "Google DeepMind",
-     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-     "published": "2026-11-23T16:59:40+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "de36b121eed67039",
-   "title": "Tech leaders are celebrating Jensen Huang\u2019s return",
-   "summary": "Let's say you're Jensen Huang. You (allegedly) cheated on your wife with an alleged Chinese spy, allegedly had an affair with not one, but two subordinates, and (allegedly!) \"terrorized\" your employees, a series of indiscretions that led to your ouster from what was once the world's most valuable company.",
-   "published": "2026-11-23T16:14:04+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay",
-     "published": "2026-11-23T16:14:04+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "3120537bb3c8bcd5",
-   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-   "summary": "Could the scientific method be emergent?",
-   "published": "2026-11-23T14:11:17+00:00",
-   "sources": [
-    {
-     "name": "Import AI",
-     "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-     "published": "2026-11-23T14:11:17+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "81ecb7742efe5383",
-   "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
-   "summary": "",
-   "published": "2026-11-23T13:42:38+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
-     "published": "2026-11-23T13:42:38+00:00"
-    }
-   ],
-   "score": 5.92
-  },
-  {
-   "id": "106e5d1cffec6462",
-   "title": "Meta Muse can now do your Black Friday shopping at Walmart",
-   "summary": "Walmart will now let Meta's Muse shop on its website on your behalf, allowing the AI agent to find and purchase Black Friday deals. The retail giant is rolling out a live implementation of the Agent Gateway it announced last month, which helps AI agents find relevant products for you without sharing your purchase history, [\u2026]",
-   "published": "2026-11-23T11:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
-     "published": "2026-11-23T11:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "5094532b4e2e63d2",
-   "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
-   "summary": "",
-   "published": "2026-11-23T10:06:43+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://z.ai/blog/glm-5.4",
-     "published": "2026-11-23T10:06:43+00:00"
-    }
-   ],
-   "score": 25.76
   }
  ]
 }
