@@ -1,140 +1,5 @@
 [
  {
-  "id": "44fe677fd46c23c4",
-  "source": "The Verge AI",
-  "title": "Nothing\u2019s upcoming Ear Note is a pair of earbuds with AI transcription",
-  "url": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-  "published": "2026-11-23T19:04:52+00:00",
-  "summary": "Nothing's new AI device is the Ear Note, a set of earbuds and their microphone-equipped charging case that can record and transcribe conversations, with a connected app to manage the recordings, transcriptions and AI-generated summaries, similar to Apple's new Watch feature and devices like Amazon's Bee wearable. Nothing CEO Carl Pei demonstrated the new device [\u2026]",
-  "score": 0
- },
- {
-  "id": "47b1648bdb930a3d",
-  "source": "The Verge AI",
-  "title": "How Jensen Huang ended up as Nvidia CEO again",
-  "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-  "published": "2026-11-23T19:57:18+00:00",
-  "summary": "The Jensen Huang era of Nvidia nearly came to an end this month. Huang, who three decades ago cofounded what's come to be considered one of the most important companies in AI, resigned from his role on November 12th over mounting scrutiny around his alleged affairs.",
-  "score": 0
- },
- {
-  "id": "49ef9cf5084cd81b",
-  "source": "The Verge AI",
-  "title": "Claude AI can review pull requests and ship fixes on its own now",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-  "published": "2026-11-23T20:00:00+00:00",
-  "summary": "Anthropic is launching some new Claude AI features to help software engineers ship code. As part of a new Claude Ship product being announced today, Claude now can review, fix, and approve pull requests.",
-  "score": 0
- },
- {
-  "id": "50fa0fd883a8a5a6",
-  "source": "Hacker News",
-  "title": "The undocumented 249-file limit for Googlebot rendering",
-  "url": "https://www.fullstackoptimization.com/a/googlebot-249-file-rendering-limit",
-  "published": "2026-11-23T20:50:20+00:00",
-  "summary": "",
-  "score": 51
- },
- {
-  "id": "0cd17937bdc8feaa",
-  "source": "The Verge AI",
-  "title": "AI data centers throw another wrench into chaotic UN climate talks",
-  "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-  "published": "2026-11-23T21:09:37+00:00",
-  "summary": "The clean energy revolution hinges on electrifying the entire global economy just as power-hungry data centers are surging. It's a challenge delegates from all over the world had to grapple with during the United Nations climate conference, called COP31, that came to a chaotic and unsatisfying close in Antalya, Turkey, on Sunday.",
-  "score": 0
- },
- {
-  "id": "1d0c151fefed0dea",
-  "source": "OpenAI",
-  "title": "OpenAI and Cisco introduce Shirudo",
-  "url": "https://openai.com/index/introducing-shirudo",
-  "published": "2026-11-23T21:20:00+00:00",
-  "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-  "score": 0
- },
- {
-  "id": "d17e7b701323446e",
-  "source": "Hacker News",
-  "title": "Shirudo: OpenAI and Cisco's open-source runtime for shielding unpatched Linux",
-  "url": "https://openai.com/index/introducing-shirudo/",
-  "published": "2026-11-23T21:30:41+00:00",
-  "summary": "",
-  "score": 90
- },
- {
-  "id": "7e689a2455fd0b6d",
-  "source": "Hacker News",
-  "title": "VP \u2260 VNP over Every Field",
-  "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-  "published": "2026-11-23T22:09:10+00:00",
-  "summary": "",
-  "score": 370
- },
- {
-  "id": "8ab70d6f89cfc96b",
-  "source": "The Verge AI",
-  "title": "Welcome to elite impunity, Jensen Huang",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-  "published": "2026-11-23T22:09:26+00:00",
-  "summary": "I suppose I must issue a hearty congratulations to Jensen Huang. Huang is CEO of Nvidia again, to the surprise of basically everyone except President Donald Trump and Vice President JD Vance, who made sure it happened.",
-  "score": 0
- },
- {
-  "id": "15c28179b2dc3ec9",
-  "source": "The Verge AI",
-  "title": "Nvidia CEO Jensen Huang is back. What happens next?",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-  "published": "2026-11-23T22:10:32+00:00",
-  "summary": "After the leather-jacketed CEO, president, and co-founder of Nvidia, Jensen Huang, acknowledged an affair with Megaspeed exec Alice Huang, his company initially announced an investigation. However, after The New York Times reported there was evidence of another affair, this time with an Nvidia executive who reported directly to him, a board meeting that night ended [\u2026]",
-  "score": 0
- },
- {
-  "id": "049542555c2cb3db",
-  "source": "The Verge AI",
-  "title": "Trump engineered a risky comeback for Jensen Huang",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-  "published": "2026-11-23T22:25:12+00:00",
-  "summary": "After Nvidia's board accepted Jensen Huang's resignation as CEO, following reports that Huang had an affair with an alleged Chinese spy, President Donald Trump, too, appeared to submit to the new reality. Appearing on Stephen A.",
-  "score": 0
- },
- {
-  "id": "8f20e5199f558b31",
-  "source": "Hacker News",
-  "title": "Latent Introspection: LLMs Can Detect Prior Concept Injections",
-  "url": "https://arxiv.org/abs/2602.20031",
-  "published": "2026-11-23T22:29:48+00:00",
-  "summary": "",
-  "score": 72
- },
- {
-  "id": "ec442b764e041cd2",
-  "source": "OpenAI",
-  "title": "How Intentful uses dots to make more time for growth",
-  "url": "https://openai.com/business/customer-stories/intentful-dots",
-  "published": "2026-11-24T00:00:00+00:00",
-  "summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-  "score": 0
- },
- {
-  "id": "7a6462e387eb267a",
-  "source": "OpenAI",
-  "title": "How iFood scales coding agents across 15,000 repositories",
-  "url": "https://openai.com/business/customer-stories/ifood",
-  "published": "2026-11-24T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "99b93f3e10984935",
-  "source": "OpenAI",
-  "title": "Clay helps sales teams win with Codex and ChatGPT",
-  "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-  "published": "2026-11-24T00:00:00+00:00",
-  "summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-  "score": 0
- },
- {
   "id": "de3185a6c8c8230d",
   "source": "arXiv cs.LG",
   "title": "WISP: Composable Representations for Wrist-Worn Activity Recognition",
@@ -17466,7 +17331,7 @@
   "url": "https://opendingo.com/research/2026-11-popular-websites",
   "published": "2026-12-19T05:17:10+00:00",
   "summary": "",
-  "score": 382
+  "score": 383
  },
  {
   "id": "8e43121a6f6e3f78",
@@ -17556,7 +17421,7 @@
   "url": "https://news.ycombinator.com/item?id=50968353",
   "published": "2026-12-19T18:29:30+00:00",
   "summary": "",
-  "score": 1890
+  "score": 1891
  },
  {
   "id": "53b2031ed3417b77",
@@ -17565,7 +17430,7 @@
   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
   "published": "2026-12-20T00:59:15+00:00",
   "summary": "",
-  "score": 385
+  "score": 386
  },
  {
   "id": "1718d8664132d383",
@@ -17646,7 +17511,7 @@
   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
   "published": "2026-12-20T23:00:07+00:00",
   "summary": "",
-  "score": 584
+  "score": 585
  },
  {
   "id": "a93e991505fd1630",
@@ -17727,7 +17592,7 @@
   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
   "published": "2026-12-21T01:45:19+00:00",
   "summary": "",
-  "score": 192
+  "score": 193
  },
  {
   "id": "305e0e084d57ace6",
@@ -17745,7 +17610,7 @@
   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
   "published": "2026-12-21T03:09:08+00:00",
   "summary": "",
-  "score": 312
+  "score": 313
  },
  {
   "id": "534a23e7486c1e33",
@@ -18510,7 +18375,7 @@
   "url": "https://openai.com/index/gpt-ada-physics/",
   "published": "2026-12-21T13:56:21+00:00",
   "summary": "",
-  "score": 361
+  "score": 362
  },
  {
   "id": "e337acc79ce4427e",
@@ -18519,7 +18384,7 @@
   "url": "https://openai.com/index/voyager/",
   "published": "2026-12-21T13:58:01+00:00",
   "summary": "",
-  "score": 646
+  "score": 648
  },
  {
   "id": "6c6bf9729b708b2e",
@@ -18645,7 +18510,7 @@
   "url": "https://commontraces.org/",
   "published": "2026-12-21T19:52:37+00:00",
   "summary": "",
-  "score": 939
+  "score": 941
  },
  {
   "id": "de838f9bd46e2500",
@@ -18681,7 +18546,7 @@
   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
   "published": "2026-12-22T00:09:39+00:00",
   "summary": "",
-  "score": 711
+  "score": 715
  },
  {
   "id": "12229b52f80f81a9",
@@ -18699,7 +18564,7 @@
   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
   "published": "2026-12-22T02:18:16+00:00",
   "summary": "",
-  "score": 1214
+  "score": 1223
  },
  {
   "id": "beabcd4d735eb0f7",
@@ -18708,7 +18573,7 @@
   "url": "https://news.ycombinator.com/item?id=51000903",
   "published": "2026-12-22T02:25:42+00:00",
   "summary": "",
-  "score": 849
+  "score": 853
  },
  {
   "id": "5898df30591fd410",
@@ -18717,7 +18582,7 @@
   "url": "https://www.beautifulpublicdata.com/places-renamed/",
   "published": "2026-12-22T02:39:45+00:00",
   "summary": "",
-  "score": 131
+  "score": 133
  },
  {
   "id": "c12ab7ef3fb341e1",
@@ -18726,7 +18591,7 @@
   "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
   "published": "2026-12-22T03:33:41+00:00",
   "summary": "",
-  "score": 276
+  "score": 277
  },
  {
   "id": "88d46843625abe16",
@@ -19455,7 +19320,7 @@
   "url": "https://news.ycombinator.com/item?id=51002896",
   "published": "2026-12-22T07:21:28+00:00",
   "summary": "",
-  "score": 1351
+  "score": 1368
  },
  {
   "id": "b441cd3bb9720430",
@@ -19464,16 +19329,16 @@
   "url": "https://news.ycombinator.com/item?id=51002983",
   "published": "2026-12-22T07:34:38+00:00",
   "summary": "",
-  "score": 1291
+  "score": 1300
  },
  {
   "id": "064271520ffc18ce",
   "source": "Hacker News",
-  "title": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
+  "title": "A vet who bought a field near Mantua and turned it into a haven for waterbirds",
   "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
   "published": "2026-12-22T08:37:11+00:00",
   "summary": "",
-  "score": 38
+  "score": 83
  },
  {
   "id": "53f6b127dcadd882",
@@ -19536,7 +19401,7 @@
   "url": "https://github.com/ClickHouse/libcBench",
   "published": "2026-12-22T14:25:01+00:00",
   "summary": "",
-  "score": 45
+  "score": 47
  },
  {
   "id": "6944f04f6d4900af",
@@ -19554,7 +19419,7 @@
   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
   "published": "2026-12-22T17:56:45+00:00",
   "summary": "",
-  "score": 235
+  "score": 237
  },
  {
   "id": "7b480c91428fe5a7",
@@ -19563,7 +19428,7 @@
   "url": "https://news.ycombinator.com/item?id=51010557",
   "published": "2026-12-22T18:00:00+00:00",
   "summary": "",
-  "score": 340
+  "score": 347
  },
  {
   "id": "a3020c32e9040e65",
@@ -19572,7 +19437,7 @@
   "url": "https://news.ycombinator.com/item?id=51010756",
   "published": "2026-12-22T18:13:58+00:00",
   "summary": "",
-  "score": 521
+  "score": 527
  },
  {
   "id": "aeb6ccc70b9b6bc6",
@@ -19599,7 +19464,7 @@
   "url": "https://github.com/anthropics/crypto-notes",
   "published": "2026-12-22T19:56:29+00:00",
   "summary": "",
-  "score": 217
+  "score": 221
  },
  {
   "id": "0ec3c7ae131e7a16",
@@ -19626,7 +19491,7 @@
   "url": "https://openai.com/index/openai-safety-cases-update/",
   "published": "2026-12-22T22:40:46+00:00",
   "summary": "",
-  "score": 78
+  "score": 80
  },
  {
   "id": "21babb00ff7ff72f",
@@ -19653,7 +19518,7 @@
   "url": "https://news.ycombinator.com/item?id=51016411",
   "published": "2026-12-23T00:28:03+00:00",
   "summary": "",
-  "score": 772
+  "score": 811
  },
  {
   "id": "ca38dfe0e5b295ad",
@@ -19662,7 +19527,7 @@
   "url": "https://news.ycombinator.com/item?id=51017485",
   "published": "2026-12-23T02:26:06+00:00",
   "summary": "",
-  "score": 84
+  "score": 85
  },
  {
   "id": "f5ba3c758e702372",
@@ -20400,7 +20265,7 @@
   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
   "published": "2026-12-23T06:40:37+00:00",
   "summary": "",
-  "score": 175
+  "score": 200
  },
  {
   "id": "accfebce9b9418be",
@@ -20409,7 +20274,7 @@
   "url": "https://news.ycombinator.com/item?id=51020354",
   "published": "2026-12-23T08:57:45+00:00",
   "summary": "",
-  "score": 462
+  "score": 512
  },
  {
   "id": "6c0ddd2485f43fe8",
@@ -20445,7 +20310,7 @@
   "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
   "published": "2026-12-23T12:58:14+00:00",
   "summary": "",
-  "score": 88
+  "score": 109
  },
  {
   "id": "838522de5eff5aca",
@@ -20454,7 +20319,7 @@
   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
   "published": "2026-12-23T13:19:20+00:00",
   "summary": "",
-  "score": 476
+  "score": 566
  },
  {
   "id": "caf11fb46704aa2d",
@@ -20463,7 +20328,7 @@
   "url": "https://github.com/erfanzar/inferrex",
   "published": "2026-12-23T13:43:24+00:00",
   "summary": "",
-  "score": 232
+  "score": 295
  },
  {
   "id": "52e902b33b11ed20",
@@ -20475,13 +20340,22 @@
   "score": 0
  },
  {
+  "id": "dcb89f55b5ca5d1c",
+  "source": "Hacker News",
+  "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+  "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+  "published": "2026-12-23T14:17:17+00:00",
+  "summary": "",
+  "score": 63
+ },
+ {
   "id": "8d83c6f157babb31",
   "source": "Hacker News",
   "title": "GLM-5.4 Weights Released",
   "url": "https://huggingface.co/zai-org/GLM-5.4",
   "published": "2026-12-23T14:42:01+00:00",
   "summary": "",
-  "score": 278
+  "score": 330
  },
  {
   "id": "5998c93a595b856c",
@@ -20504,11 +20378,11 @@
  {
   "id": "d4896ba89d60b0cf",
   "source": "Hacker News",
-  "title": "Anthropic doesn't need you forever",
+  "title": "Tell HN: Anthropic doesn't need you forever",
   "url": "https://news.ycombinator.com/item?id=51025030",
   "published": "2026-12-23T16:13:27+00:00",
   "summary": "",
-  "score": 70
+  "score": 241
  },
  {
   "id": "a8f7dfc4bab69562",
@@ -20517,7 +20391,7 @@
   "url": "https://news.ycombinator.com/item?id=51025085",
   "published": "2026-12-23T16:17:24+00:00",
   "summary": "",
-  "score": 77
+  "score": 92
  },
  {
   "id": "2bed31aabf7ad9aa",
@@ -20526,7 +20400,7 @@
   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
   "published": "2026-12-23T16:41:44+00:00",
   "summary": "",
-  "score": 32
+  "score": 47
  },
  {
   "id": "c400439ee7c42300",
@@ -20545,5 +20419,41 @@
   "published": "2026-12-23T17:00:00+00:00",
   "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy.",
   "score": 0
+ },
+ {
+  "id": "67b74b64a53e3a34",
+  "source": "Hacker News",
+  "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+  "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+  "published": "2026-12-23T19:02:35+00:00",
+  "summary": "",
+  "score": 127
+ },
+ {
+  "id": "a2b4d40c2b165209",
+  "source": "Hacker News",
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "url": "https://news.ycombinator.com/item?id=51027707",
+  "published": "2026-12-23T19:26:21+00:00",
+  "summary": "",
+  "score": 388
+ },
+ {
+  "id": "b25b0c7bdc80fdef",
+  "source": "Hacker News",
+  "title": "Ask HN: Books where one page holds what took you years to learn?",
+  "url": "https://news.ycombinator.com/item?id=51028704",
+  "published": "2026-12-23T20:49:18+00:00",
+  "summary": "",
+  "score": 157
+ },
+ {
+  "id": "887eb3050ac993b8",
+  "source": "Hacker News",
+  "title": "Anthropic's \"shadow company\" of AI agents",
+  "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+  "published": "2026-12-23T20:58:30+00:00",
+  "summary": "",
+  "score": 89
  }
 ]

@@ -1,6 +1,62 @@
 {
- "generated": "2026-12-23T18:27:07.276486+00:00",
+ "generated": "2026-12-24T01:01:37.788486+00:00",
  "stories": [
+  {
+   "id": "887eb3050ac993b8",
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "summary": "",
+   "published": "2026-12-23T20:58:30+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+     "published": "2026-12-23T20:58:30+00:00"
+    }
+   ],
+   "score": 3.7800000000000002
+  },
+  {
+   "id": "b25b0c7bdc80fdef",
+   "title": "Ask HN: Books where one page holds what took you years to learn?",
+   "summary": "",
+   "published": "2026-12-23T20:49:18+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51028704",
+     "published": "2026-12-23T20:49:18+00:00"
+    }
+   ],
+   "score": 5.140000000000001
+  },
+  {
+   "id": "a2b4d40c2b165209",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "summary": "",
+   "published": "2026-12-23T19:26:21+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51027707",
+     "published": "2026-12-23T19:26:21+00:00"
+    }
+   ],
+   "score": 9.76
+  },
+  {
+   "id": "67b74b64a53e3a34",
+   "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+   "summary": "",
+   "published": "2026-12-23T19:02:35+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+     "published": "2026-12-23T19:02:35+00:00"
+    }
+   ],
+   "score": 4.54
+  },
   {
    "id": "c400439ee7c42300",
    "title": "See the data behind our investigation of deaths at the border",
@@ -41,7 +97,7 @@
      "published": "2026-12-23T16:41:44+00:00"
     }
    ],
-   "score": 2.64
+   "score": 2.94
   },
   {
    "id": "a8f7dfc4bab69562",
@@ -55,11 +111,11 @@
      "published": "2026-12-23T16:17:24+00:00"
     }
    ],
-   "score": 3.54
+   "score": 3.84
   },
   {
    "id": "d4896ba89d60b0cf",
-   "title": "Anthropic doesn't need you forever",
+   "title": "Tell HN: Anthropic doesn't need you forever",
    "summary": "",
    "published": "2026-12-23T16:13:27+00:00",
    "sources": [
@@ -69,7 +125,7 @@
      "published": "2026-12-23T16:13:27+00:00"
     }
    ],
-   "score": 3.4
+   "score": 6.82
   },
   {
    "id": "57dfb3160acb1eca",
@@ -116,7 +172,21 @@
      "published": "2026-12-23T14:42:01+00:00"
     }
    ],
-   "score": 7.56
+   "score": 8.6
+  },
+  {
+   "id": "dcb89f55b5ca5d1c",
+   "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+   "summary": "",
+   "published": "2026-12-23T14:17:17+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+     "published": "2026-12-23T14:17:17+00:00"
+    }
+   ],
+   "score": 3.26
   },
   {
    "id": "52e902b33b11ed20",
@@ -144,7 +214,7 @@
      "published": "2026-12-23T13:43:24+00:00"
     }
    ],
-   "score": 6.64
+   "score": 7.9
   },
   {
    "id": "838522de5eff5aca",
@@ -158,7 +228,7 @@
      "published": "2026-12-23T13:19:20+00:00"
     }
    ],
-   "score": 11.52
+   "score": 13.32
   },
   {
    "id": "a034944dd9a6b9c7",
@@ -192,7 +262,7 @@
      "published": "2026-12-23T12:58:14+00:00"
     }
    ],
-   "score": 38.8
+   "score": 39.3
   },
   {
    "id": "6ec7e19a83115e14",
@@ -248,7 +318,7 @@
      "published": "2026-12-23T08:57:45+00:00"
     }
    ],
-   "score": 11.24
+   "score": 12.24
   },
   {
    "id": "921f33a44e667ab4",
@@ -262,7 +332,7 @@
      "published": "2026-12-23T06:40:37+00:00"
     }
    ],
-   "score": 5.5
+   "score": 6.0
   },
   {
    "id": "17046e11df913aae",
@@ -1645,7 +1715,7 @@
      "published": "2026-12-23T02:26:06+00:00"
     }
    ],
-   "score": 3.6799999999999997
+   "score": 3.7
   },
   {
    "id": "1f2a872a86babf6f",
@@ -1659,7 +1729,7 @@
      "published": "2026-12-23T00:28:03+00:00"
     }
    ],
-   "score": 17.439999999999998
+   "score": 18.22
   },
   {
    "id": "47c8b3394061b9a3",
@@ -1706,7 +1776,7 @@
      "published": "2026-12-22T22:40:46+00:00"
     }
    ],
-   "score": 5.5600000000000005
+   "score": 5.6
   },
   {
    "id": "a721a295ca1ede2d",
@@ -1776,7 +1846,7 @@
      "published": "2026-12-22T18:13:58+00:00"
     }
    ],
-   "score": 12.42
+   "score": 12.54
   },
   {
    "id": "7b480c91428fe5a7",
@@ -1790,7 +1860,7 @@
      "published": "2026-12-22T18:00:00+00:00"
     }
    ],
-   "score": 8.8
+   "score": 8.940000000000001
   },
   {
    "id": "3497d17adf44c14e",
@@ -1804,7 +1874,7 @@
      "published": "2026-12-22T17:56:45+00:00"
     }
    ],
-   "score": 6.7
+   "score": 6.74
   },
   {
    "id": "6944f04f6d4900af",
@@ -1832,7 +1902,7 @@
      "published": "2026-12-22T14:25:01+00:00"
     }
    ],
-   "score": 2.9
+   "score": 2.94
   },
   {
    "id": "f3e7113f70edab9f",
@@ -1906,7 +1976,7 @@
   },
   {
    "id": "064271520ffc18ce",
-   "title": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
+   "title": "A vet who bought a field near Mantua and turned it into a haven for waterbirds",
    "summary": "",
    "published": "2026-12-22T08:37:11+00:00",
    "sources": [
@@ -1916,7 +1986,7 @@
      "published": "2026-12-22T08:37:11+00:00"
     }
    ],
-   "score": 2.76
+   "score": 3.66
   },
   {
    "id": "b441cd3bb9720430",
@@ -1930,7 +2000,7 @@
      "published": "2026-12-22T07:34:38+00:00"
     }
    ],
-   "score": 27.82
+   "score": 28.0
   },
   {
    "id": "4df21df891e249af",
@@ -1944,7 +2014,7 @@
      "published": "2026-12-22T07:21:28+00:00"
     }
    ],
-   "score": 29.02
+   "score": 29.36
   },
   {
    "id": "dfed399237cbc7c8",
@@ -3268,7 +3338,7 @@
      "published": "2026-12-22T03:33:41+00:00"
     }
    ],
-   "score": 7.52
+   "score": 7.54
   },
   {
    "id": "5898df30591fd410",
@@ -3282,7 +3352,7 @@
      "published": "2026-12-22T02:39:45+00:00"
     }
    ],
-   "score": 4.62
+   "score": 4.66
   },
   {
    "id": "beabcd4d735eb0f7",
@@ -3296,7 +3366,7 @@
      "published": "2026-12-22T02:25:42+00:00"
     }
    ],
-   "score": 18.98
+   "score": 19.06
   },
   {
    "id": "139e0500aea2892f",
@@ -3310,7 +3380,7 @@
      "published": "2026-12-22T02:18:16+00:00"
     }
    ],
-   "score": 26.28
+   "score": 26.46
   },
   {
    "id": "12229b52f80f81a9",
@@ -3338,7 +3408,7 @@
      "published": "2026-12-22T00:09:39+00:00"
     }
    ],
-   "score": 16.22
+   "score": 16.3
   },
   {
    "id": "28d968d7b7b008c0",
@@ -3394,7 +3464,7 @@
      "published": "2026-12-21T19:52:37+00:00"
     }
    ],
-   "score": 20.78
+   "score": 20.82
   },
   {
    "id": "945597f48594e545",
@@ -3576,7 +3646,7 @@
      "published": "2026-12-21T13:58:01+00:00"
     }
    ],
-   "score": 14.92
+   "score": 14.96
   },
   {
    "id": "161319e6b534ba7a",
@@ -3595,7 +3665,7 @@
      "published": "2026-12-21T13:56:21+00:00"
     }
    ],
-   "score": 11.219999999999999
+   "score": 11.24
   },
   {
    "id": "bd1888c24de18beb",
@@ -4832,7 +4902,7 @@
      "published": "2026-12-21T03:09:08+00:00"
     }
    ],
-   "score": 40.2
+   "score": 40.22
   },
   {
    "id": "305e0e084d57ace6",
@@ -4860,7 +4930,7 @@
      "published": "2026-12-21T01:45:19+00:00"
     }
    ],
-   "score": 5.84
+   "score": 5.859999999999999
   },
   {
    "id": "eeec5d9c85561149",
@@ -4986,7 +5056,7 @@
      "published": "2026-12-20T23:00:07+00:00"
     }
    ],
-   "score": 13.68
+   "score": 13.7
   },
   {
    "id": "1fb5f51d35397efd",
@@ -5103,7 +5173,7 @@
      "published": "2026-12-20T01:22:26+00:00"
     }
    ],
-   "score": 13.44
+   "score": 13.46
   },
   {
    "id": "dbac23fc743de97b",
@@ -5117,7 +5187,7 @@
      "published": "2026-12-19T18:29:30+00:00"
     }
    ],
-   "score": 39.8
+   "score": 39.82
   },
   {
    "id": "2c39a11c4d8d5249",
@@ -5257,7 +5327,7 @@
      "published": "2026-12-19T05:17:10+00:00"
     }
    ],
-   "score": 9.64
+   "score": 9.66
   },
   {
    "id": "550f5b152a1e19b5",
@@ -16588,28 +16658,18 @@
    "score": 2.0
   },
   {
-   "id": "44fe677fd46c23c4",
-   "title": "Nothing\u2019s upcoming Ear Note is a pair of earbuds with AI transcription",
-   "summary": "Nothing's new AI device is the Ear Note, a set of earbuds and their microphone-equipped charging case that can record and transcribe conversations, with a connected app to manage the recordings, transcriptions and AI-generated summaries, similar to Apple's new Watch feature and devices like Amazon's Bee wearable. Nothing CEO Carl Pei demonstrated the new device [\u2026]",
+   "id": "168f06d5252834e2",
+   "title": "Nothing\u2019s Ear Note is a meeting recorder in a nice pair of headphones",
+   "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock.",
    "published": "2026-12-08T16:00:00+00:00",
    "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-     "published": "2026-11-23T19:04:52+00:00"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-     "published": "2026-11-25T16:00:59+00:00"
-    },
     {
      "name": "The Verge AI",
      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
      "published": "2026-12-08T16:00:00+00:00"
     }
    ],
-   "score": 6.0
+   "score": 2.0
   },
   {
    "id": "d96c261218c3d024",
@@ -19231,20 +19291,15 @@
    "score": 5.74
   },
   {
-   "id": "8ab70d6f89cfc96b",
-   "title": "Welcome to elite impunity, Jensen Huang",
-   "summary": "I suppose I must issue a hearty congratulations to Jensen Huang. Huang is CEO of Nvidia again, to the surprise of basically everyone except President Donald Trump and Vice President JD Vance, who made sure it happened.",
+   "id": "32af257829de9696",
+   "title": "Jensen Huang reportedly tells Nvidia staff it\u2019s \u2018not true\u2019 Trump got him rehired",
+   "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York Times, and The Handbasket's Marisa Kabas. During the meeting, Huang [\u2026]",
    "published": "2026-12-04T18:45:03+00:00",
    "sources": [
     {
      "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-     "published": "2026-11-23T22:09:26+00:00"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-     "published": "2026-11-23T22:25:12+00:00"
+     "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+     "published": "2026-11-24T20:02:03+00:00"
     },
     {
      "name": "The Verge AI",
@@ -19252,7 +19307,7 @@
      "published": "2026-12-04T18:45:03+00:00"
     }
    ],
-   "score": 6.0
+   "score": 4.0
   },
   {
    "id": "977b13d55e777f24",
@@ -26859,6 +26914,20 @@
    "score": 5.6
   },
   {
+   "id": "6b1c4ab3d056003c",
+   "title": "Nothing offers a full look at its AI earbuds and charging case",
+   "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations.",
+   "published": "2026-11-25T16:00:59+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
+     "published": "2026-11-25T16:00:59+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
    "id": "6b48cdab7a5fdaf1",
    "title": "In C++, = default and {} are not the same constructor",
    "summary": "",
@@ -27959,30 +28028,6 @@
     }
    ],
    "score": 4.24
-  },
-  {
-   "id": "47b1648bdb930a3d",
-   "title": "How Jensen Huang ended up as Nvidia CEO again",
-   "summary": "The Jensen Huang era of Nvidia nearly came to an end this month. Huang, who three decades ago cofounded what's come to be considered one of the most important companies in AI, resigned from his role on November 12th over mounting scrutiny around his alleged affairs.",
-   "published": "2026-11-24T20:02:03+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-     "published": "2026-11-23T19:57:18+00:00"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-     "published": "2026-11-23T22:10:32+00:00"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-     "published": "2026-11-24T20:02:03+00:00"
-    }
-   ],
-   "score": 6.0
   },
   {
    "id": "077b9a7b9f33a990",
@@ -29110,146 +29155,6 @@
      "name": "arXiv cs.CL",
      "url": "https://arxiv.org/abs/2611.29062",
      "published": "2026-11-24T05:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "ec442b764e041cd2",
-   "title": "How Intentful uses dots to make more time for growth",
-   "summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-   "published": "2026-11-24T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/customer-stories/intentful-dots",
-     "published": "2026-11-24T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "7a6462e387eb267a",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "summary": "",
-   "published": "2026-11-24T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/customer-stories/ifood",
-     "published": "2026-11-24T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "99b93f3e10984935",
-   "title": "Clay helps sales teams win with Codex and ChatGPT",
-   "summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-   "published": "2026-11-24T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-     "published": "2026-11-24T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "8f20e5199f558b31",
-   "title": "Latent Introspection: LLMs Can Detect Prior Concept Injections",
-   "summary": "",
-   "published": "2026-11-23T22:29:48+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://arxiv.org/abs/2602.20031",
-     "published": "2026-11-23T22:29:48+00:00"
-    }
-   ],
-   "score": 3.44
-  },
-  {
-   "id": "7e689a2455fd0b6d",
-   "title": "VP \u2260 VNP over Every Field",
-   "summary": "",
-   "published": "2026-11-23T22:09:10+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-     "published": "2026-11-23T22:09:10+00:00"
-    }
-   ],
-   "score": 9.4
-  },
-  {
-   "id": "d17e7b701323446e",
-   "title": "Shirudo: OpenAI and Cisco's open-source runtime for shielding unpatched Linux",
-   "summary": "",
-   "published": "2026-11-23T21:30:41+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://openai.com/index/introducing-shirudo/",
-     "published": "2026-11-23T21:30:41+00:00"
-    }
-   ],
-   "score": 3.8
-  },
-  {
-   "id": "1d0c151fefed0dea",
-   "title": "OpenAI and Cisco introduce Shirudo",
-   "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-   "published": "2026-11-23T21:20:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/introducing-shirudo",
-     "published": "2026-11-23T21:20:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "0cd17937bdc8feaa",
-   "title": "AI data centers throw another wrench into chaotic UN climate talks",
-   "summary": "The clean energy revolution hinges on electrifying the entire global economy just as power-hungry data centers are surging. It's a challenge delegates from all over the world had to grapple with during the United Nations climate conference, called COP31, that came to a chaotic and unsatisfying close in Antalya, Turkey, on Sunday.",
-   "published": "2026-11-23T21:09:37+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-     "published": "2026-11-23T21:09:37+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "50fa0fd883a8a5a6",
-   "title": "The undocumented 249-file limit for Googlebot rendering",
-   "summary": "",
-   "published": "2026-11-23T20:50:20+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.fullstackoptimization.com/a/googlebot-249-file-rendering-limit",
-     "published": "2026-11-23T20:50:20+00:00"
-    }
-   ],
-   "score": 3.02
-  },
-  {
-   "id": "49ef9cf5084cd81b",
-   "title": "Claude AI can review pull requests and ship fixes on its own now",
-   "summary": "Anthropic is launching some new Claude AI features to help software engineers ship code. As part of a new Claude Ship product being announced today, Claude now can review, fix, and approve pull requests.",
-   "published": "2026-11-23T20:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-     "published": "2026-11-23T20:00:00+00:00"
     }
    ],
    "score": 2.0
