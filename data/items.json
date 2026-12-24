@@ -1,131 +1,5 @@
 [
  {
-  "id": "f3aa9260f1094b37",
-  "source": "OpenAI",
-  "title": "Searching for distant planets with Astra",
-  "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-  "published": "2026-11-24T11:00:00+00:00",
-  "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA\u2019s Kepler and TESS space telescopes.",
-  "score": 0
- },
- {
-  "id": "5e57d423bc79ab67",
-  "source": "Hacker News",
-  "title": "LLM agents work for their parent companies, not for you",
-  "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-  "published": "2026-11-24T12:40:15+00:00",
-  "summary": "",
-  "score": 1038
- },
- {
-  "id": "3c6728c1bfd19879",
-  "source": "OpenAI",
-  "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-  "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-  "published": "2026-11-24T13:00:00+00:00",
-  "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-  "score": 0
- },
- {
-  "id": "dd94f7af62fb3fa3",
-  "source": "Google DeepMind",
-  "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-  "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-  "published": "2026-11-24T13:07:53+00:00",
-  "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-  "score": 0
- },
- {
-  "id": "bc9058b8abe3655e",
-  "source": "Hacker News",
-  "title": "Anthropic breaks below $83 IPO price",
-  "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
-  "published": "2026-11-24T13:23:47+00:00",
-  "summary": "",
-  "score": 435
- },
- {
-  "id": "0111dfba56a625e8",
-  "source": "Hacker News",
-  "title": "Anthropic is below its IPO price",
-  "url": "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa",
-  "published": "2026-11-24T14:41:15+00:00",
-  "summary": "",
-  "score": 130
- },
- {
-  "id": "22d7270e7a589d95",
-  "source": "MIT Tech Review AI",
-  "title": "Raising the stakes for enterprise networks with AI modernization",
-  "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-  "published": "2026-11-24T15:15:16+00:00",
-  "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network.",
-  "score": 0
- },
- {
-  "id": "8d6c7c64bc859895",
-  "source": "Google AI",
-  "title": "How Gemini is changing the game for Golden State's organization and fans.",
-  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-  "published": "2026-11-24T16:00:00+00:00",
-  "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-  "score": 0
- },
- {
-  "id": "dc69597abec1a000",
-  "source": "The Verge AI",
-  "title": "The New York Times warns photographers not to update Photoshop over AI features",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-  "published": "2026-11-24T16:09:23+00:00",
-  "summary": "The New York Times is asking freelance photographers not to use the newest version of Adobe Photoshop because features in the 2027 update use AI \"in ways that may not be apparent to users.\" In an email seen by The Verge and posted on Threads, two of the Times' photography leaders, Meaghan Looram and Josh [\u2026]",
-  "score": 0
- },
- {
-  "id": "c82ab5c574080217",
-  "source": "The Verge AI",
-  "title": "Jensen Huang deepfakes are the hot new AI slop",
-  "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-  "published": "2026-11-24T16:30:00+00:00",
-  "summary": "Jensen Huang is partying it up in Ibiza. In a video with nearly 6 million views on Instagram, the former CEO of Nvidia is dancing in a crowded club, champagne glass in hand, still wearing his signature black leather jacket.",
-  "score": 0
- },
- {
-  "id": "16565a3f5dc091b0",
-  "source": "Hugging Face",
-  "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-  "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-  "published": "2026-11-24T16:34:13+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "bbef1e94d167ddf6",
-  "source": "Hacker News",
-  "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-  "url": "https://news.ycombinator.com/item?id=50630809",
-  "published": "2026-11-24T16:45:44+00:00",
-  "summary": "",
-  "score": 487
- },
- {
-  "id": "4175c83018e7a81b",
-  "source": "Hacker News",
-  "title": "Anthropic Staff Openly Talk About \u2018Taking Over the World\u2019, Claims Max Tegmark",
-  "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
-  "published": "2026-11-24T17:10:45+00:00",
-  "summary": "",
-  "score": 229
- },
- {
-  "id": "c7d2da5c582fe3f0",
-  "source": "The Verge AI",
-  "title": "Tidal will start banning AI-generated music next month",
-  "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-  "published": "2026-11-24T17:17:09+00:00",
-  "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen.",
-  "score": 0
- },
- {
   "id": "3e9a37054bc90542",
   "source": "The Verge AI",
   "title": "David Fincher is being dragged for suspected use of AI in his latest film",
@@ -13479,7 +13353,7 @@
   "url": "https://news.ycombinator.com/item?id=50903238",
   "published": "2026-12-15T10:40:41+00:00",
   "summary": "",
-  "score": 47
+  "score": 48
  },
  {
   "id": "f75bb34ebc0ef46f",
@@ -13515,7 +13389,7 @@
   "url": "https://github.com/lymvista/DeskDive",
   "published": "2026-12-15T14:07:37+00:00",
   "summary": "",
-  "score": 37
+  "score": 38
  },
  {
   "id": "ee80c8b267d0d138",
@@ -16719,7 +16593,7 @@
   "url": "https://news.ycombinator.com/item?id=50975131",
   "published": "2026-12-20T09:50:06+00:00",
   "summary": "",
-  "score": 483
+  "score": 484
  },
  {
   "id": "fb54b814ab50558d",
@@ -16836,7 +16710,7 @@
   "url": "https://abixb.github.io/hindsight/",
   "published": "2026-12-21T00:43:56+00:00",
   "summary": "",
-  "score": 48
+  "score": 49
  },
  {
   "id": "708d1046f03479b9",
@@ -17691,7 +17565,7 @@
   "url": "https://simmsreeve.com/blog/lucky/",
   "published": "2026-12-21T14:47:45+00:00",
   "summary": "",
-  "score": 918
+  "score": 920
  },
  {
   "id": "6f66ab28bc635518",
@@ -17817,7 +17691,7 @@
   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
   "published": "2026-12-22T00:09:39+00:00",
   "summary": "",
-  "score": 718
+  "score": 719
  },
  {
   "id": "12229b52f80f81a9",
@@ -17835,7 +17709,7 @@
   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
   "published": "2026-12-22T02:18:16+00:00",
   "summary": "",
-  "score": 1229
+  "score": 1231
  },
  {
   "id": "beabcd4d735eb0f7",
@@ -18591,7 +18465,7 @@
   "url": "https://news.ycombinator.com/item?id=51002896",
   "published": "2026-12-22T07:21:28+00:00",
   "summary": "",
-  "score": 1381
+  "score": 1384
  },
  {
   "id": "b441cd3bb9720430",
@@ -18600,7 +18474,7 @@
   "url": "https://news.ycombinator.com/item?id=51002983",
   "published": "2026-12-22T07:34:38+00:00",
   "summary": "",
-  "score": 1307
+  "score": 1308
  },
  {
   "id": "064271520ffc18ce",
@@ -18609,7 +18483,7 @@
   "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
   "published": "2026-12-22T08:37:11+00:00",
   "summary": "",
-  "score": 91
+  "score": 94
  },
  {
   "id": "53f6b127dcadd882",
@@ -18690,7 +18564,7 @@
   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
   "published": "2026-12-22T17:56:45+00:00",
   "summary": "",
-  "score": 237
+  "score": 238
  },
  {
   "id": "7b480c91428fe5a7",
@@ -18699,7 +18573,7 @@
   "url": "https://news.ycombinator.com/item?id=51010557",
   "published": "2026-12-22T18:00:00+00:00",
   "summary": "",
-  "score": 352
+  "score": 354
  },
  {
   "id": "a3020c32e9040e65",
@@ -18708,7 +18582,7 @@
   "url": "https://news.ycombinator.com/item?id=51010756",
   "published": "2026-12-22T18:13:58+00:00",
   "summary": "",
-  "score": 531
+  "score": 532
  },
  {
   "id": "aeb6ccc70b9b6bc6",
@@ -18744,7 +18618,7 @@
   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
   "published": "2026-12-22T20:11:22+00:00",
   "summary": "",
-  "score": 79
+  "score": 197
  },
  {
   "id": "0ec3c7ae131e7a16",
@@ -18767,11 +18641,11 @@
  {
   "id": "b7a021483c3a48cf",
   "source": "Hacker News",
-  "title": "Ugly (But Fast) Dot Product",
+  "title": "Ugly (but fast) dot product",
   "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
   "published": "2026-12-22T21:57:43+00:00",
   "summary": "",
-  "score": 36
+  "score": 109
  },
  {
   "id": "589d91e60ecd1eb6",
@@ -18816,7 +18690,7 @@
   "url": "https://news.ycombinator.com/item?id=51016411",
   "published": "2026-12-23T00:28:03+00:00",
   "summary": "",
-  "score": 824
+  "score": 831
  },
  {
   "id": "ca38dfe0e5b295ad",
@@ -19563,7 +19437,7 @@
   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
   "published": "2026-12-23T06:40:37+00:00",
   "summary": "",
-  "score": 222
+  "score": 227
  },
  {
   "id": "accfebce9b9418be",
@@ -19572,7 +19446,7 @@
   "url": "https://news.ycombinator.com/item?id=51020354",
   "published": "2026-12-23T08:57:45+00:00",
   "summary": "",
-  "score": 525
+  "score": 532
  },
  {
   "id": "6c0ddd2485f43fe8",
@@ -19608,7 +19482,7 @@
   "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
   "published": "2026-12-23T12:58:14+00:00",
   "summary": "",
-  "score": 117
+  "score": 120
  },
  {
   "id": "838522de5eff5aca",
@@ -19617,7 +19491,7 @@
   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
   "published": "2026-12-23T13:19:20+00:00",
   "summary": "",
-  "score": 582
+  "score": 591
  },
  {
   "id": "caf11fb46704aa2d",
@@ -19626,7 +19500,7 @@
   "url": "https://github.com/erfanzar/inferrex",
   "published": "2026-12-23T13:43:24+00:00",
   "summary": "",
-  "score": 318
+  "score": 328
  },
  {
   "id": "52e902b33b11ed20",
@@ -19644,7 +19518,7 @@
   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
   "published": "2026-12-23T14:17:17+00:00",
   "summary": "",
-  "score": 105
+  "score": 124
  },
  {
   "id": "8d83c6f157babb31",
@@ -19653,7 +19527,7 @@
   "url": "https://huggingface.co/zai-org/GLM-5.4",
   "published": "2026-12-23T14:42:01+00:00",
   "summary": "",
-  "score": 342
+  "score": 343
  },
  {
   "id": "5998c93a595b856c",
@@ -19680,7 +19554,7 @@
   "url": "https://news.ycombinator.com/item?id=51025030",
   "published": "2026-12-23T16:13:27+00:00",
   "summary": "",
-  "score": 254
+  "score": 258
  },
  {
   "id": "a8f7dfc4bab69562",
@@ -19689,7 +19563,7 @@
   "url": "https://news.ycombinator.com/item?id=51025085",
   "published": "2026-12-23T16:17:24+00:00",
   "summary": "",
-  "score": 95
+  "score": 96
  },
  {
   "id": "2bed31aabf7ad9aa",
@@ -19725,7 +19599,7 @@
   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
   "published": "2026-12-23T19:02:35+00:00",
   "summary": "",
-  "score": 137
+  "score": 139
  },
  {
   "id": "a2b4d40c2b165209",
@@ -19734,7 +19608,7 @@
   "url": "https://news.ycombinator.com/item?id=51027707",
   "published": "2026-12-23T19:26:21+00:00",
   "summary": "",
-  "score": 537
+  "score": 554
  },
  {
   "id": "b25b0c7bdc80fdef",
@@ -19743,7 +19617,7 @@
   "url": "https://news.ycombinator.com/item?id=51028704",
   "published": "2026-12-23T20:49:18+00:00",
   "summary": "",
-  "score": 301
+  "score": 357
  },
  {
   "id": "887eb3050ac993b8",
@@ -19752,7 +19626,7 @@
   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
   "published": "2026-12-23T20:58:30+00:00",
   "summary": "",
-  "score": 98
+  "score": 100
  },
  {
   "id": "7857054aa29a9816",
@@ -19761,7 +19635,7 @@
   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
   "published": "2026-12-24T02:13:48+00:00",
   "summary": "",
-  "score": 373
+  "score": 429
  },
  {
   "id": "94a1dddc6aba7f73",
@@ -20490,6 +20364,69 @@
   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
   "published": "2026-12-24T05:23:39+00:00",
   "summary": "",
-  "score": 98
+  "score": 185
+ },
+ {
+  "id": "340dca1f8d315e30",
+  "source": "Hacker News",
+  "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+  "url": "https://twitter.com/choblin29/status/2135375741286338975",
+  "published": "2026-12-24T07:32:26+00:00",
+  "summary": "",
+  "score": 35
+ },
+ {
+  "id": "28332c26199ef9fd",
+  "source": "MIT Tech Review AI",
+  "title": "AI is giving people an extreme case of future shock",
+  "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+  "published": "2026-12-24T10:00:00+00:00",
+  "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the\u2026",
+  "score": 0
+ },
+ {
+  "id": "59aa7564c36372f1",
+  "source": "The Verge AI",
+  "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "published": "2026-12-24T10:50:37+00:00",
+  "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "ec3aab4dd015bcde",
+  "source": "The Verge AI",
+  "title": "The night sky is not your server farm",
+  "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+  "published": "2026-12-24T12:00:00+00:00",
+  "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them.",
+  "score": 0
+ },
+ {
+  "id": "136f15c289a8b4d4",
+  "source": "Hacker News",
+  "title": "OpenAI has banned composing music in Codex",
+  "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+  "published": "2026-12-24T12:47:51+00:00",
+  "summary": "",
+  "score": 319
+ },
+ {
+  "id": "ef080b5efb9135a8",
+  "source": "The Verge AI",
+  "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "published": "2026-12-24T13:08:03+00:00",
+  "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "d2d3b7129bf97ec3",
+  "source": "Hacker News",
+  "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+  "url": "https://news.ycombinator.com/item?id=51039208",
+  "published": "2026-12-24T15:58:39+00:00",
+  "summary": "",
+  "score": 89
  }
 ]

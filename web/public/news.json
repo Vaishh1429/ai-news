@@ -1,19 +1,108 @@
 {
- "generated": "2026-12-24T09:39:59.946002+00:00",
+ "generated": "2026-12-24T18:05:42.529014+00:00",
  "stories": [
+  {
+   "id": "d2d3b7129bf97ec3",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "summary": "",
+   "published": "2026-12-24T15:58:39+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51039208",
+     "published": "2026-12-24T15:58:39+00:00"
+    }
+   ],
+   "score": 3.7800000000000002
+  },
+  {
+   "id": "ef080b5efb9135a8",
+   "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [\u2026]",
+   "published": "2026-12-24T13:08:03+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "published": "2026-12-24T13:08:03+00:00"
+    }
+   ],
+   "score": 2.0
+  },
   {
    "id": "ac82966bed0d2ad7",
    "title": "Did OpenAI just ban Codex from composing music through code?",
    "summary": "",
-   "published": "2026-12-24T05:23:39+00:00",
+   "published": "2026-12-24T12:47:51+00:00",
    "sources": [
     {
      "name": "Hacker News",
      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
      "published": "2026-12-24T05:23:39+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+     "published": "2026-12-24T12:47:51+00:00"
     }
    ],
-   "score": 3.96
+   "score": 14.08
+  },
+  {
+   "id": "ec3aab4dd015bcde",
+   "title": "The night sky is not your server farm",
+   "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them.",
+   "published": "2026-12-24T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+     "published": "2026-12-24T12:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "59aa7564c36372f1",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [\u2026]",
+   "published": "2026-12-24T10:50:37+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "published": "2026-12-24T10:50:37+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "28332c26199ef9fd",
+   "title": "AI is giving people an extreme case of future shock",
+   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the\u2026",
+   "published": "2026-12-24T10:00:00+00:00",
+   "sources": [
+    {
+     "name": "MIT Tech Review AI",
+     "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+     "published": "2026-12-24T10:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "340dca1f8d315e30",
+   "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+   "summary": "",
+   "published": "2026-12-24T07:32:26+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/choblin29/status/2135375741286338975",
+     "published": "2026-12-24T07:32:26+00:00"
+    }
+   ],
+   "score": 2.7
   },
   {
    "id": "46d2690623839370",
@@ -1378,7 +1467,7 @@
      "published": "2026-12-24T02:13:48+00:00"
     }
    ],
-   "score": 9.46
+   "score": 10.58
   },
   {
    "id": "887eb3050ac993b8",
@@ -1392,7 +1481,7 @@
      "published": "2026-12-23T20:58:30+00:00"
     }
    ],
-   "score": 3.96
+   "score": 4.0
   },
   {
    "id": "b25b0c7bdc80fdef",
@@ -1406,7 +1495,7 @@
      "published": "2026-12-23T20:49:18+00:00"
     }
    ],
-   "score": 8.02
+   "score": 9.14
   },
   {
    "id": "a2b4d40c2b165209",
@@ -1420,7 +1509,7 @@
      "published": "2026-12-23T19:26:21+00:00"
     }
    ],
-   "score": 12.74
+   "score": 13.08
   },
   {
    "id": "67b74b64a53e3a34",
@@ -1434,7 +1523,7 @@
      "published": "2026-12-23T19:02:35+00:00"
     }
    ],
-   "score": 4.74
+   "score": 4.779999999999999
   },
   {
    "id": "c400439ee7c42300",
@@ -1490,7 +1579,7 @@
      "published": "2026-12-23T16:17:24+00:00"
     }
    ],
-   "score": 3.9
+   "score": 3.92
   },
   {
    "id": "d4896ba89d60b0cf",
@@ -1504,7 +1593,7 @@
      "published": "2026-12-23T16:13:27+00:00"
     }
    ],
-   "score": 7.08
+   "score": 7.16
   },
   {
    "id": "57dfb3160acb1eca",
@@ -1551,7 +1640,7 @@
      "published": "2026-12-23T14:42:01+00:00"
     }
    ],
-   "score": 8.84
+   "score": 8.86
   },
   {
    "id": "dcb89f55b5ca5d1c",
@@ -1565,7 +1654,7 @@
      "published": "2026-12-23T14:17:17+00:00"
     }
    ],
-   "score": 4.1
+   "score": 4.48
   },
   {
    "id": "52e902b33b11ed20",
@@ -1593,7 +1682,7 @@
      "published": "2026-12-23T13:43:24+00:00"
     }
    ],
-   "score": 8.36
+   "score": 8.559999999999999
   },
   {
    "id": "838522de5eff5aca",
@@ -1607,7 +1696,7 @@
      "published": "2026-12-23T13:19:20+00:00"
     }
    ],
-   "score": 13.64
+   "score": 13.82
   },
   {
    "id": "a034944dd9a6b9c7",
@@ -1641,7 +1730,7 @@
      "published": "2026-12-23T12:58:14+00:00"
     }
    ],
-   "score": 39.54
+   "score": 39.6
   },
   {
    "id": "6ec7e19a83115e14",
@@ -1697,7 +1786,7 @@
      "published": "2026-12-23T08:57:45+00:00"
     }
    ],
-   "score": 12.5
+   "score": 12.64
   },
   {
    "id": "921f33a44e667ab4",
@@ -1711,7 +1800,7 @@
      "published": "2026-12-23T06:40:37+00:00"
     }
    ],
-   "score": 6.44
+   "score": 6.54
   },
   {
    "id": "6b2d8b753d788fb6",
@@ -2906,7 +2995,7 @@
      "published": "2026-12-23T00:28:03+00:00"
     }
    ],
-   "score": 18.48
+   "score": 18.62
   },
   {
    "id": "47c8b3394061b9a3",
@@ -2971,7 +3060,7 @@
   },
   {
    "id": "b7a021483c3a48cf",
-   "title": "Ugly (But Fast) Dot Product",
+   "title": "Ugly (but fast) dot product",
    "summary": "",
    "published": "2026-12-22T21:57:43+00:00",
    "sources": [
@@ -2981,7 +3070,7 @@
      "published": "2026-12-22T21:57:43+00:00"
     }
    ],
-   "score": 2.7199999999999998
+   "score": 4.18
   },
   {
    "id": "a721a295ca1ede2d",
@@ -3023,7 +3112,7 @@
      "published": "2026-12-22T20:11:22+00:00"
     }
    ],
-   "score": 3.58
+   "score": 5.9399999999999995
   },
   {
    "id": "17308d4c212a4b00",
@@ -3065,7 +3154,7 @@
      "published": "2026-12-22T18:13:58+00:00"
     }
    ],
-   "score": 12.62
+   "score": 12.64
   },
   {
    "id": "7b480c91428fe5a7",
@@ -3079,7 +3168,7 @@
      "published": "2026-12-22T18:00:00+00:00"
     }
    ],
-   "score": 9.04
+   "score": 9.08
   },
   {
    "id": "3497d17adf44c14e",
@@ -3093,7 +3182,7 @@
      "published": "2026-12-22T17:56:45+00:00"
     }
    ],
-   "score": 6.74
+   "score": 6.76
   },
   {
    "id": "6944f04f6d4900af",
@@ -3205,7 +3294,7 @@
      "published": "2026-12-22T08:37:11+00:00"
     }
    ],
-   "score": 3.8200000000000003
+   "score": 3.88
   },
   {
    "id": "b441cd3bb9720430",
@@ -3219,7 +3308,7 @@
      "published": "2026-12-22T07:34:38+00:00"
     }
    ],
-   "score": 28.14
+   "score": 28.16
   },
   {
    "id": "4df21df891e249af",
@@ -3233,7 +3322,7 @@
      "published": "2026-12-22T07:21:28+00:00"
     }
    ],
-   "score": 29.62
+   "score": 29.68
   },
   {
    "id": "b68e21f3615348be",
@@ -4637,7 +4726,7 @@
      "published": "2026-12-22T02:18:16+00:00"
     }
    ],
-   "score": 26.58
+   "score": 26.62
   },
   {
    "id": "12229b52f80f81a9",
@@ -4665,7 +4754,7 @@
      "published": "2026-12-22T00:09:39+00:00"
     }
    ],
-   "score": 16.36
+   "score": 16.380000000000003
   },
   {
    "id": "28d968d7b7b008c0",
@@ -4847,7 +4936,7 @@
      "published": "2026-12-21T14:47:45+00:00"
     }
    ],
-   "score": 20.36
+   "score": 20.4
   },
   {
    "id": "a6a9d049e08f7037",
@@ -6191,7 +6280,7 @@
      "published": "2026-12-21T00:43:56+00:00"
     }
    ],
-   "score": 2.96
+   "score": 2.98
   },
   {
    "id": "eac6358bcb59ce20",
@@ -6373,7 +6462,7 @@
      "published": "2026-12-20T09:50:06+00:00"
     }
    ],
-   "score": 11.66
+   "score": 11.68
   },
   {
    "id": "53b2031ed3417b77",
@@ -6804,7 +6893,7 @@
      "published": "2026-12-18T05:30:04+00:00"
     }
    ],
-   "score": 25.08
+   "score": 25.1
   },
   {
    "id": "e86c773126ef292a",
@@ -11056,7 +11145,7 @@
      "published": "2026-12-15T10:40:41+00:00"
     }
    ],
-   "score": 2.94
+   "score": 2.96
   },
   {
    "id": "ff2380d1c0771a9f",
@@ -24169,23 +24258,18 @@
    "score": 6.98
   },
   {
-   "id": "22d7270e7a589d95",
+   "id": "9a96ec1d45358487",
    "title": "Raising the stakes for enterprise networks with AI modernization",
    "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network.",
    "published": "2026-12-01T12:00:00+00:00",
    "sources": [
     {
      "name": "MIT Tech Review AI",
-     "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-     "published": "2026-11-24T15:15:16+00:00"
-    },
-    {
-     "name": "MIT Tech Review AI",
      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
      "published": "2026-12-01T12:00:00+00:00"
     }
    ],
-   "score": 4.0
+   "score": 2.0
   },
   {
    "id": "17b0270f7c539d6c",
@@ -28973,23 +29057,18 @@
    "score": 3.8200000000000003
   },
   {
-   "id": "3c6728c1bfd19879",
+   "id": "4530af1ba6c28876",
    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+   "summary": "",
    "published": "2026-11-24T21:02:22+00:00",
    "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-     "published": "2026-11-24T13:00:00+00:00"
-    },
     {
      "name": "Hacker News",
      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
      "published": "2026-11-24T21:02:22+00:00"
     }
    ],
-   "score": 11.2
+   "score": 9.2
   },
   {
    "id": "6014a04f08fa1462",
@@ -29043,165 +29122,6 @@
      "name": "The Verge AI",
      "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
      "published": "2026-11-24T18:15:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "c7d2da5c582fe3f0",
-   "title": "Tidal will start banning AI-generated music next month",
-   "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen.",
-   "published": "2026-11-24T17:17:09+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-     "published": "2026-11-24T17:17:09+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "4175c83018e7a81b",
-   "title": "Anthropic Staff Openly Talk About \u2018Taking Over the World\u2019, Claims Max Tegmark",
-   "summary": "",
-   "published": "2026-11-24T17:10:45+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
-     "published": "2026-11-24T17:10:45+00:00"
-    }
-   ],
-   "score": 6.58
-  },
-  {
-   "id": "bbef1e94d167ddf6",
-   "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-   "summary": "",
-   "published": "2026-11-24T16:45:44+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50630809",
-     "published": "2026-11-24T16:45:44+00:00"
-    }
-   ],
-   "score": 11.74
-  },
-  {
-   "id": "16565a3f5dc091b0",
-   "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-   "summary": "",
-   "published": "2026-11-24T16:34:13+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-     "published": "2026-11-24T16:34:13+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "c82ab5c574080217",
-   "title": "Jensen Huang deepfakes are the hot new AI slop",
-   "summary": "Jensen Huang is partying it up in Ibiza. In a video with nearly 6 million views on Instagram, the former CEO of Nvidia is dancing in a crowded club, champagne glass in hand, still wearing his signature black leather jacket.",
-   "published": "2026-11-24T16:30:00+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-     "published": "2026-11-24T16:30:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "dc69597abec1a000",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "summary": "The New York Times is asking freelance photographers not to use the newest version of Adobe Photoshop because features in the 2027 update use AI \"in ways that may not be apparent to users.\" In an email seen by The Verge and posted on Threads, two of the Times' photography leaders, Meaghan Looram and Josh [\u2026]",
-   "published": "2026-11-24T16:09:23+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-     "published": "2026-11-24T16:09:23+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "8d6c7c64bc859895",
-   "title": "How Gemini is changing the game for Golden State's organization and fans.",
-   "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-   "published": "2026-11-24T16:00:00+00:00",
-   "sources": [
-    {
-     "name": "Google AI",
-     "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-     "published": "2026-11-24T16:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "bc9058b8abe3655e",
-   "title": "Anthropic breaks below $83 IPO price",
-   "summary": "",
-   "published": "2026-11-24T14:41:15+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
-     "published": "2026-11-24T13:23:47+00:00"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa",
-     "published": "2026-11-24T14:41:15+00:00"
-    }
-   ],
-   "score": 15.3
-  },
-  {
-   "id": "dd94f7af62fb3fa3",
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-   "published": "2026-11-24T13:07:53+00:00",
-   "sources": [
-    {
-     "name": "Google DeepMind",
-     "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-     "published": "2026-11-24T13:07:53+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "5e57d423bc79ab67",
-   "title": "LLM agents work for their parent companies, not for you",
-   "summary": "",
-   "published": "2026-11-24T12:40:15+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-     "published": "2026-11-24T12:40:15+00:00"
-    }
-   ],
-   "score": 22.76
-  },
-  {
-   "id": "f3aa9260f1094b37",
-   "title": "Searching for distant planets with Astra",
-   "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA\u2019s Kepler and TESS space telescopes.",
-   "published": "2026-11-24T11:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-     "published": "2026-11-24T11:00:00+00:00"
     }
    ],
    "score": 2.0
