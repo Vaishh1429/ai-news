@@ -1,86 +1,5 @@
 [
  {
-  "id": "3e9a37054bc90542",
-  "source": "The Verge AI",
-  "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-  "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-  "published": "2026-11-24T18:15:00+00:00",
-  "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it [\u2026]",
-  "score": 0
- },
- {
-  "id": "d2963dce727becb7",
-  "source": "Hacker News",
-  "title": "OpenAI reveals they solved VP \u2260 VNP before Anthropic",
-  "url": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
-  "published": "2026-11-24T18:55:12+00:00",
-  "summary": "",
-  "score": 100
- },
- {
-  "id": "077b9a7b9f33a990",
-  "source": "Hacker News",
-  "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?",
-  "url": "https://news.ycombinator.com/item?id=50633601",
-  "published": "2026-11-24T19:51:01+00:00",
-  "summary": "",
-  "score": 43
- },
- {
-  "id": "32af257829de9696",
-  "source": "The Verge AI",
-  "title": "Jensen Huang reportedly tells Nvidia staff it\u2019s \u2018not true\u2019 Trump got him rehired",
-  "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-  "published": "2026-11-24T20:02:03+00:00",
-  "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York Times, and The Handbasket's Marisa Kabas. During the meeting, Huang [\u2026]",
-  "score": 0
- },
- {
-  "id": "6014a04f08fa1462",
-  "source": "Hacker News",
-  "title": "Launch HN: Versine (YC F26) \u2013 MCP to send and receive money",
-  "url": "https://news.ycombinator.com/item?id=50634426",
-  "published": "2026-11-24T20:44:15+00:00",
-  "summary": "",
-  "score": 112
- },
- {
-  "id": "4530af1ba6c28876",
-  "source": "Hacker News",
-  "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-  "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-  "published": "2026-11-24T21:02:22+00:00",
-  "summary": "",
-  "score": 360
- },
- {
-  "id": "07b4e95a07685fe2",
-  "source": "Hacker News",
-  "title": "Working with AI",
-  "url": "https://www.anthropic.com/research/working-with-ai",
-  "published": "2026-11-24T21:07:38+00:00",
-  "summary": "",
-  "score": 91
- },
- {
-  "id": "a45934840b902489",
-  "source": "Hacker News",
-  "title": "Anthropic CEO Dario Amodei and Sister Daniela Sold $561M in Stock During IPO",
-  "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/anthropic-ceo-dario-amodei-sold-280-million-in-shares-as-part-of-record-ipo/",
-  "published": "2026-11-24T22:27:19+00:00",
-  "summary": "",
-  "score": 52
- },
- {
-  "id": "d8d6777ecf090783",
-  "source": "Hugging Face",
-  "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-  "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-  "published": "2026-11-25T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
   "id": "5ee45fc63309ecc3",
   "source": "Hacker News",
   "title": "The matrix multiplication exponent is nine fourths [pdf]",
@@ -17646,7 +17565,7 @@
   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
   "published": "2026-12-21T19:36:02+00:00",
   "summary": "",
-  "score": 1291
+  "score": 1292
  },
  {
   "id": "27cc86e273bafb5d",
@@ -17709,7 +17628,7 @@
   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
   "published": "2026-12-22T02:18:16+00:00",
   "summary": "",
-  "score": 1231
+  "score": 1233
  },
  {
   "id": "beabcd4d735eb0f7",
@@ -17718,7 +17637,7 @@
   "url": "https://news.ycombinator.com/item?id=51000903",
   "published": "2026-12-22T02:25:42+00:00",
   "summary": "",
-  "score": 854
+  "score": 856
  },
  {
   "id": "5898df30591fd410",
@@ -18465,7 +18384,7 @@
   "url": "https://news.ycombinator.com/item?id=51002896",
   "published": "2026-12-22T07:21:28+00:00",
   "summary": "",
-  "score": 1384
+  "score": 1390
  },
  {
   "id": "b441cd3bb9720430",
@@ -18474,7 +18393,7 @@
   "url": "https://news.ycombinator.com/item?id=51002983",
   "published": "2026-12-22T07:34:38+00:00",
   "summary": "",
-  "score": 1308
+  "score": 1311
  },
  {
   "id": "064271520ffc18ce",
@@ -18483,7 +18402,7 @@
   "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
   "published": "2026-12-22T08:37:11+00:00",
   "summary": "",
-  "score": 94
+  "score": 97
  },
  {
   "id": "53f6b127dcadd882",
@@ -18546,7 +18465,7 @@
   "url": "https://github.com/ClickHouse/libcBench",
   "published": "2026-12-22T14:25:01+00:00",
   "summary": "",
-  "score": 48
+  "score": 50
  },
  {
   "id": "6944f04f6d4900af",
@@ -18609,7 +18528,7 @@
   "url": "https://github.com/anthropics/crypto-notes",
   "published": "2026-12-22T19:56:29+00:00",
   "summary": "",
-  "score": 225
+  "score": 226
  },
  {
   "id": "838dd5a35c07c087",
@@ -18645,7 +18564,7 @@
   "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
   "published": "2026-12-22T21:57:43+00:00",
   "summary": "",
-  "score": 109
+  "score": 120
  },
  {
   "id": "589d91e60ecd1eb6",
@@ -18690,7 +18609,7 @@
   "url": "https://news.ycombinator.com/item?id=51016411",
   "published": "2026-12-23T00:28:03+00:00",
   "summary": "",
-  "score": 831
+  "score": 836
  },
  {
   "id": "ca38dfe0e5b295ad",
@@ -19437,7 +19356,7 @@
   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
   "published": "2026-12-23T06:40:37+00:00",
   "summary": "",
-  "score": 227
+  "score": 228
  },
  {
   "id": "accfebce9b9418be",
@@ -19446,7 +19365,7 @@
   "url": "https://news.ycombinator.com/item?id=51020354",
   "published": "2026-12-23T08:57:45+00:00",
   "summary": "",
-  "score": 532
+  "score": 533
  },
  {
   "id": "6c0ddd2485f43fe8",
@@ -19491,7 +19410,7 @@
   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
   "published": "2026-12-23T13:19:20+00:00",
   "summary": "",
-  "score": 591
+  "score": 593
  },
  {
   "id": "caf11fb46704aa2d",
@@ -19500,7 +19419,7 @@
   "url": "https://github.com/erfanzar/inferrex",
   "published": "2026-12-23T13:43:24+00:00",
   "summary": "",
-  "score": 328
+  "score": 333
  },
  {
   "id": "52e902b33b11ed20",
@@ -19518,7 +19437,7 @@
   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
   "published": "2026-12-23T14:17:17+00:00",
   "summary": "",
-  "score": 124
+  "score": 127
  },
  {
   "id": "8d83c6f157babb31",
@@ -19527,7 +19446,7 @@
   "url": "https://huggingface.co/zai-org/GLM-5.4",
   "published": "2026-12-23T14:42:01+00:00",
   "summary": "",
-  "score": 343
+  "score": 345
  },
  {
   "id": "5998c93a595b856c",
@@ -19554,7 +19473,7 @@
   "url": "https://news.ycombinator.com/item?id=51025030",
   "published": "2026-12-23T16:13:27+00:00",
   "summary": "",
-  "score": 258
+  "score": 260
  },
  {
   "id": "a8f7dfc4bab69562",
@@ -19563,7 +19482,7 @@
   "url": "https://news.ycombinator.com/item?id=51025085",
   "published": "2026-12-23T16:17:24+00:00",
   "summary": "",
-  "score": 96
+  "score": 97
  },
  {
   "id": "2bed31aabf7ad9aa",
@@ -19608,7 +19527,7 @@
   "url": "https://news.ycombinator.com/item?id=51027707",
   "published": "2026-12-23T19:26:21+00:00",
   "summary": "",
-  "score": 554
+  "score": 560
  },
  {
   "id": "b25b0c7bdc80fdef",
@@ -19617,7 +19536,7 @@
   "url": "https://news.ycombinator.com/item?id=51028704",
   "published": "2026-12-23T20:49:18+00:00",
   "summary": "",
-  "score": 357
+  "score": 385
  },
  {
   "id": "887eb3050ac993b8",
@@ -19629,13 +19548,22 @@
   "score": 100
  },
  {
+  "id": "4cd4f5fc8977587d",
+  "source": "Hacker News",
+  "title": "A surgery could help prosthetics feel like a natural extension of the body",
+  "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+  "published": "2026-12-24T00:09:53+00:00",
+  "summary": "",
+  "score": 43
+ },
+ {
   "id": "7857054aa29a9816",
   "source": "Hacker News",
   "title": "A sonnet for another machine",
   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
   "published": "2026-12-24T02:13:48+00:00",
   "summary": "",
-  "score": 429
+  "score": 441
  },
  {
   "id": "94a1dddc6aba7f73",
@@ -20364,7 +20292,7 @@
   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
   "published": "2026-12-24T05:23:39+00:00",
   "summary": "",
-  "score": 185
+  "score": 198
  },
  {
   "id": "340dca1f8d315e30",
@@ -20373,7 +20301,7 @@
   "url": "https://twitter.com/choblin29/status/2135375741286338975",
   "published": "2026-12-24T07:32:26+00:00",
   "summary": "",
-  "score": 35
+  "score": 38
  },
  {
   "id": "28332c26199ef9fd",
@@ -20409,7 +20337,7 @@
   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
   "published": "2026-12-24T12:47:51+00:00",
   "summary": "",
-  "score": 319
+  "score": 343
  },
  {
   "id": "ef080b5efb9135a8",
@@ -20427,6 +20355,33 @@
   "url": "https://news.ycombinator.com/item?id=51039208",
   "published": "2026-12-24T15:58:39+00:00",
   "summary": "",
-  "score": 89
+  "score": 119
+ },
+ {
+  "id": "dd87d41dc2fa5cdd",
+  "source": "The Verge AI",
+  "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "published": "2026-12-24T18:00:00+00:00",
+  "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.",
+  "score": 0
+ },
+ {
+  "id": "b37816112f406033",
+  "source": "Hacker News",
+  "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+  "url": "https://github.com/openai/codex/issues/70477",
+  "published": "2026-12-24T20:02:13+00:00",
+  "summary": "",
+  "score": 440
+ },
+ {
+  "id": "4f51a83d38add7bd",
+  "source": "Hacker News",
+  "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+  "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+  "published": "2026-12-24T22:16:21+00:00",
+  "summary": "",
+  "score": 95
  }
 ]

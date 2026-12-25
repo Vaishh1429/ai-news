@@ -1,6 +1,58 @@
 {
- "generated": "2026-12-24T18:05:42.529014+00:00",
+ "generated": "2026-12-25T00:58:41.479069+00:00",
  "stories": [
+  {
+   "id": "4f51a83d38add7bd",
+   "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+   "summary": "",
+   "published": "2026-12-24T22:16:21+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+     "published": "2026-12-24T22:16:21+00:00"
+    }
+   ],
+   "score": 3.9
+  },
+  {
+   "id": "ac82966bed0d2ad7",
+   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "summary": "",
+   "published": "2026-12-24T20:02:13+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+     "published": "2026-12-24T05:23:39+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+     "published": "2026-12-24T12:47:51+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/openai/codex/issues/70477",
+     "published": "2026-12-24T20:02:13+00:00"
+    }
+   ],
+   "score": 25.62
+  },
+  {
+   "id": "dd87d41dc2fa5cdd",
+   "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.",
+   "published": "2026-12-24T18:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "published": "2026-12-24T18:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
   {
    "id": "d2d3b7129bf97ec3",
    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
@@ -13,7 +65,7 @@
      "published": "2026-12-24T15:58:39+00:00"
     }
    ],
-   "score": 3.7800000000000002
+   "score": 4.38
   },
   {
    "id": "ef080b5efb9135a8",
@@ -28,25 +80,6 @@
     }
    ],
    "score": 2.0
-  },
-  {
-   "id": "ac82966bed0d2ad7",
-   "title": "Did OpenAI just ban Codex from composing music through code?",
-   "summary": "",
-   "published": "2026-12-24T12:47:51+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-     "published": "2026-12-24T05:23:39+00:00"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-     "published": "2026-12-24T12:47:51+00:00"
-    }
-   ],
-   "score": 14.08
   },
   {
    "id": "ec3aab4dd015bcde",
@@ -102,7 +135,7 @@
      "published": "2026-12-24T07:32:26+00:00"
     }
    ],
-   "score": 2.7
+   "score": 2.76
   },
   {
    "id": "46d2690623839370",
@@ -1467,7 +1500,21 @@
      "published": "2026-12-24T02:13:48+00:00"
     }
    ],
-   "score": 10.58
+   "score": 10.82
+  },
+  {
+   "id": "4cd4f5fc8977587d",
+   "title": "A surgery could help prosthetics feel like a natural extension of the body",
+   "summary": "",
+   "published": "2026-12-24T00:09:53+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+     "published": "2026-12-24T00:09:53+00:00"
+    }
+   ],
+   "score": 2.86
   },
   {
    "id": "887eb3050ac993b8",
@@ -1495,7 +1542,7 @@
      "published": "2026-12-23T20:49:18+00:00"
     }
    ],
-   "score": 9.14
+   "score": 9.7
   },
   {
    "id": "a2b4d40c2b165209",
@@ -1509,7 +1556,7 @@
      "published": "2026-12-23T19:26:21+00:00"
     }
    ],
-   "score": 13.08
+   "score": 13.2
   },
   {
    "id": "67b74b64a53e3a34",
@@ -1579,7 +1626,7 @@
      "published": "2026-12-23T16:17:24+00:00"
     }
    ],
-   "score": 3.92
+   "score": 3.94
   },
   {
    "id": "d4896ba89d60b0cf",
@@ -1593,7 +1640,7 @@
      "published": "2026-12-23T16:13:27+00:00"
     }
    ],
-   "score": 7.16
+   "score": 7.2
   },
   {
    "id": "57dfb3160acb1eca",
@@ -1640,7 +1687,7 @@
      "published": "2026-12-23T14:42:01+00:00"
     }
    ],
-   "score": 8.86
+   "score": 8.9
   },
   {
    "id": "dcb89f55b5ca5d1c",
@@ -1654,7 +1701,7 @@
      "published": "2026-12-23T14:17:17+00:00"
     }
    ],
-   "score": 4.48
+   "score": 4.54
   },
   {
    "id": "52e902b33b11ed20",
@@ -1682,7 +1729,7 @@
      "published": "2026-12-23T13:43:24+00:00"
     }
    ],
-   "score": 8.559999999999999
+   "score": 8.66
   },
   {
    "id": "838522de5eff5aca",
@@ -1696,7 +1743,7 @@
      "published": "2026-12-23T13:19:20+00:00"
     }
    ],
-   "score": 13.82
+   "score": 13.86
   },
   {
    "id": "a034944dd9a6b9c7",
@@ -1730,7 +1777,7 @@
      "published": "2026-12-23T12:58:14+00:00"
     }
    ],
-   "score": 39.6
+   "score": 39.620000000000005
   },
   {
    "id": "6ec7e19a83115e14",
@@ -1786,7 +1833,7 @@
      "published": "2026-12-23T08:57:45+00:00"
     }
    ],
-   "score": 12.64
+   "score": 12.66
   },
   {
    "id": "921f33a44e667ab4",
@@ -1800,7 +1847,7 @@
      "published": "2026-12-23T06:40:37+00:00"
     }
    ],
-   "score": 6.54
+   "score": 6.56
   },
   {
    "id": "6b2d8b753d788fb6",
@@ -2995,7 +3042,7 @@
      "published": "2026-12-23T00:28:03+00:00"
     }
    ],
-   "score": 18.62
+   "score": 18.72
   },
   {
    "id": "47c8b3394061b9a3",
@@ -3070,7 +3117,7 @@
      "published": "2026-12-22T21:57:43+00:00"
     }
    ],
-   "score": 4.18
+   "score": 4.4
   },
   {
    "id": "a721a295ca1ede2d",
@@ -3210,7 +3257,7 @@
      "published": "2026-12-22T14:25:01+00:00"
     }
    ],
-   "score": 2.96
+   "score": 3.0
   },
   {
    "id": "f3e7113f70edab9f",
@@ -3294,7 +3341,7 @@
      "published": "2026-12-22T08:37:11+00:00"
     }
    ],
-   "score": 3.88
+   "score": 3.94
   },
   {
    "id": "b441cd3bb9720430",
@@ -3308,7 +3355,7 @@
      "published": "2026-12-22T07:34:38+00:00"
     }
    ],
-   "score": 28.16
+   "score": 28.22
   },
   {
    "id": "4df21df891e249af",
@@ -3322,7 +3369,7 @@
      "published": "2026-12-22T07:21:28+00:00"
     }
    ],
-   "score": 29.68
+   "score": 29.8
   },
   {
    "id": "b68e21f3615348be",
@@ -4712,7 +4759,7 @@
      "published": "2026-12-22T02:25:42+00:00"
     }
    ],
-   "score": 19.08
+   "score": 19.12
   },
   {
    "id": "139e0500aea2892f",
@@ -4726,7 +4773,7 @@
      "published": "2026-12-22T02:18:16+00:00"
     }
    ],
-   "score": 26.62
+   "score": 26.66
   },
   {
    "id": "12229b52f80f81a9",
@@ -4824,7 +4871,7 @@
      "published": "2026-12-21T19:36:02+00:00"
     }
    ],
-   "score": 27.82
+   "score": 27.84
   },
   {
    "id": "5d589a2e6ed11459",
@@ -20489,23 +20536,18 @@
    "score": 5.74
   },
   {
-   "id": "32af257829de9696",
-   "title": "Jensen Huang reportedly tells Nvidia staff it\u2019s \u2018not true\u2019 Trump got him rehired",
-   "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York Times, and The Handbasket's Marisa Kabas. During the meeting, Huang [\u2026]",
+   "id": "4e02ed2490cfa889",
+   "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
+   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [\u2026]",
    "published": "2026-12-04T18:45:03+00:00",
    "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-     "published": "2026-11-24T20:02:03+00:00"
-    },
     {
      "name": "The Verge AI",
      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
      "published": "2026-12-04T18:45:03+00:00"
     }
    ],
-   "score": 4.0
+   "score": 2.0
   },
   {
    "id": "977b13d55e777f24",
@@ -29013,118 +29055,6 @@
     }
    ],
    "score": 23.64
-  },
-  {
-   "id": "d8d6777ecf090783",
-   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-   "summary": "",
-   "published": "2026-11-25T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-     "published": "2026-11-25T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "a45934840b902489",
-   "title": "Anthropic CEO Dario Amodei and Sister Daniela Sold $561M in Stock During IPO",
-   "summary": "",
-   "published": "2026-11-24T22:27:19+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/anthropic-ceo-dario-amodei-sold-280-million-in-shares-as-part-of-record-ipo/",
-     "published": "2026-11-24T22:27:19+00:00"
-    }
-   ],
-   "score": 3.04
-  },
-  {
-   "id": "07b4e95a07685fe2",
-   "title": "Working with AI",
-   "summary": "",
-   "published": "2026-11-24T21:07:38+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.anthropic.com/research/working-with-ai",
-     "published": "2026-11-24T21:07:38+00:00"
-    }
-   ],
-   "score": 3.8200000000000003
-  },
-  {
-   "id": "4530af1ba6c28876",
-   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "summary": "",
-   "published": "2026-11-24T21:02:22+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-     "published": "2026-11-24T21:02:22+00:00"
-    }
-   ],
-   "score": 9.2
-  },
-  {
-   "id": "6014a04f08fa1462",
-   "title": "Launch HN: Versine (YC F26) \u2013 MCP to send and receive money",
-   "summary": "",
-   "published": "2026-11-24T20:44:15+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50634426",
-     "published": "2026-11-24T20:44:15+00:00"
-    }
-   ],
-   "score": 4.24
-  },
-  {
-   "id": "077b9a7b9f33a990",
-   "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?",
-   "summary": "",
-   "published": "2026-11-24T19:51:01+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50633601",
-     "published": "2026-11-24T19:51:01+00:00"
-    }
-   ],
-   "score": 2.86
-  },
-  {
-   "id": "d2963dce727becb7",
-   "title": "OpenAI reveals they solved VP \u2260 VNP before Anthropic",
-   "summary": "",
-   "published": "2026-11-24T18:55:12+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
-     "published": "2026-11-24T18:55:12+00:00"
-    }
-   ],
-   "score": 4.0
-  },
-  {
-   "id": "3e9a37054bc90542",
-   "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-   "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it [\u2026]",
-   "published": "2026-11-24T18:15:00+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-     "published": "2026-11-24T18:15:00+00:00"
-    }
-   ],
-   "score": 2.0
   }
  ]
 }
