@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-25T09:42:06.767753+00:00",
+ "generated": "2026-12-25T18:06:56.989493+00:00",
  "stories": [
+  {
+   "id": "4f2ac1f041582053",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "summary": "",
+   "published": "2026-12-25T15:34:21+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51050528",
+     "published": "2026-12-25T15:34:21+00:00"
+    }
+   ],
+   "score": 4.3
+  },
+  {
+   "id": "2f7888b38015f388",
+   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "summary": "",
+   "published": "2026-12-25T14:59:14+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+     "published": "2026-12-25T14:59:14+00:00"
+    }
+   ],
+   "score": 3.1
+  },
+  {
+   "id": "c1091c55604d60f6",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [\u2026]",
+   "published": "2026-12-25T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+     "published": "2026-12-25T12:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
   {
    "id": "5f295f7079a0d8b2",
    "title": "Pitfalls of Dependency-Ready Decoding for Masked Diffusion Language Models",
@@ -1265,7 +1307,7 @@
      "published": "2026-12-24T22:16:21+00:00"
     }
    ],
-   "score": 4.12
+   "score": 4.24
   },
   {
    "id": "ac82966bed0d2ad7",
@@ -1289,7 +1331,7 @@
      "published": "2026-12-24T20:02:13+00:00"
     }
    ],
-   "score": 26.66
+   "score": 27.16
   },
   {
    "id": "dd87d41dc2fa5cdd",
@@ -1317,7 +1359,7 @@
      "published": "2026-12-24T15:58:39+00:00"
     }
    ],
-   "score": 4.640000000000001
+   "score": 4.66
   },
   {
    "id": "ef080b5efb9135a8",
@@ -2682,7 +2724,7 @@
      "published": "2026-12-24T02:13:48+00:00"
     }
    ],
-   "score": 11.04
+   "score": 11.18
   },
   {
    "id": "4cd4f5fc8977587d",
@@ -2696,7 +2738,7 @@
      "published": "2026-12-24T00:09:53+00:00"
     }
    ],
-   "score": 3.1
+   "score": 3.2
   },
   {
    "id": "887eb3050ac993b8",
@@ -2724,7 +2766,7 @@
      "published": "2026-12-23T20:49:18+00:00"
     }
    ],
-   "score": 10.02
+   "score": 10.42
   },
   {
    "id": "a2b4d40c2b165209",
@@ -2738,7 +2780,7 @@
      "published": "2026-12-23T19:26:21+00:00"
     }
    ],
-   "score": 13.34
+   "score": 13.42
   },
   {
    "id": "67b74b64a53e3a34",
@@ -2752,7 +2794,7 @@
      "published": "2026-12-23T19:02:35+00:00"
     }
    ],
-   "score": 4.8
+   "score": 4.84
   },
   {
    "id": "c400439ee7c42300",
@@ -2808,7 +2850,7 @@
      "published": "2026-12-23T16:17:24+00:00"
     }
    ],
-   "score": 3.94
+   "score": 3.98
   },
   {
    "id": "d4896ba89d60b0cf",
@@ -2869,7 +2911,7 @@
      "published": "2026-12-23T14:42:01+00:00"
     }
    ],
-   "score": 8.96
+   "score": 9.0
   },
   {
    "id": "dcb89f55b5ca5d1c",
@@ -2883,7 +2925,7 @@
      "published": "2026-12-23T14:17:17+00:00"
     }
    ],
-   "score": 4.66
+   "score": 4.76
   },
   {
    "id": "52e902b33b11ed20",
@@ -2911,7 +2953,7 @@
      "published": "2026-12-23T13:43:24+00:00"
     }
    ],
-   "score": 8.7
+   "score": 8.719999999999999
   },
   {
    "id": "838522de5eff5aca",
@@ -2925,7 +2967,7 @@
      "published": "2026-12-23T13:19:20+00:00"
     }
    ],
-   "score": 13.92
+   "score": 13.98
   },
   {
    "id": "a034944dd9a6b9c7",
@@ -3015,7 +3057,7 @@
      "published": "2026-12-23T08:57:45+00:00"
     }
    ],
-   "score": 12.72
+   "score": 12.74
   },
   {
    "id": "921f33a44e667ab4",
@@ -3029,7 +3071,7 @@
      "published": "2026-12-23T06:40:37+00:00"
     }
    ],
-   "score": 6.6
+   "score": 6.64
   },
   {
    "id": "6b2d8b753d788fb6",
@@ -4245,7 +4287,7 @@
      "published": "2026-12-23T00:28:03+00:00"
     }
    ],
-   "score": 18.74
+   "score": 18.78
   },
   {
    "id": "47c8b3394061b9a3",
@@ -4320,7 +4362,7 @@
      "published": "2026-12-22T21:57:43+00:00"
     }
    ],
-   "score": 4.52
+   "score": 4.62
   },
   {
    "id": "a721a295ca1ede2d",
@@ -4404,7 +4446,7 @@
      "published": "2026-12-22T18:13:58+00:00"
     }
    ],
-   "score": 12.66
+   "score": 12.7
   },
   {
    "id": "7b480c91428fe5a7",
@@ -4418,7 +4460,7 @@
      "published": "2026-12-22T18:00:00+00:00"
     }
    ],
-   "score": 9.08
+   "score": 9.1
   },
   {
    "id": "3497d17adf44c14e",
@@ -4572,7 +4614,7 @@
      "published": "2026-12-22T07:21:28+00:00"
     }
    ],
-   "score": 30.0
+   "score": 30.18
   },
   {
    "id": "1f92d945aa9ebb6d",
@@ -5869,7 +5911,7 @@
      "published": "2026-12-22T02:18:16+00:00"
     }
    ],
-   "score": 26.76
+   "score": 26.78
   },
   {
    "id": "12229b52f80f81a9",
@@ -7454,7 +7496,7 @@
      "published": "2026-12-20T23:00:07+00:00"
     }
    ],
-   "score": 13.7
+   "score": 13.72
   },
   {
    "id": "1fb5f51d35397efd",
@@ -7538,7 +7580,7 @@
      "published": "2026-12-20T11:13:15+00:00"
     }
    ],
-   "score": 17.86
+   "score": 17.9
   },
   {
    "id": "d8bb5bc31996eba1",
@@ -7571,7 +7613,7 @@
      "published": "2026-12-20T01:22:26+00:00"
     }
    ],
-   "score": 13.46
+   "score": 13.48
   },
   {
    "id": "dbac23fc743de97b",
@@ -7814,7 +7856,7 @@
      "published": "2026-12-18T21:51:21+00:00"
     }
    ],
-   "score": 3.2800000000000002
+   "score": 3.3
   },
   {
    "id": "54092eafef1c44ac",
@@ -28910,146 +28952,6 @@
      "name": "Hugging Face",
      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
      "published": "2026-11-25T18:52:55+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "6359c2ce09004373",
-   "title": "FCC signs off on SpaceX\u2019s plan to put up to 1 million data center satellites into space",
-   "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first approval the agency [\u2026]",
-   "published": "2026-11-25T17:44:51+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-     "published": "2026-11-25T17:44:51+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "3e11caea3c279159",
-   "title": "The polynomial Hirsch conjecture is false [pdf]",
-   "summary": "",
-   "published": "2026-11-25T17:34:34+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
-     "published": "2026-11-25T17:34:34+00:00"
-    }
-   ],
-   "score": 5.6
-  },
-  {
-   "id": "6b1c4ab3d056003c",
-   "title": "Nothing offers a full look at its AI earbuds and charging case",
-   "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations.",
-   "published": "2026-11-25T16:00:59+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-     "published": "2026-11-25T16:00:59+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "6b48cdab7a5fdaf1",
-   "title": "In C++, = default and {} are not the same constructor",
-   "summary": "",
-   "published": "2026-11-25T15:20:15+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/",
-     "published": "2026-11-25T15:20:15+00:00"
-    }
-   ],
-   "score": 4.62
-  },
-  {
-   "id": "11947ff3967edc02",
-   "title": "Rumors swirling that labs might have cracked Factoring in P",
-   "summary": "",
-   "published": "2026-11-25T15:08:44+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
-     "published": "2026-11-25T15:08:44+00:00"
-    }
-   ],
-   "score": 12.4
-  },
-  {
-   "id": "38abfa10d7c5c55e",
-   "title": "Limiting Charging to 80 Percent",
-   "summary": "",
-   "published": "2026-11-25T15:00:05+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.jefftk.com/p/limiting-charging-to-80",
-     "published": "2026-11-25T15:00:05+00:00"
-    }
-   ],
-   "score": 3.52
-  },
-  {
-   "id": "e1845ee0b548d25f",
-   "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-   "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue.",
-   "published": "2026-11-25T14:12:33+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-     "published": "2026-11-25T14:12:33+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "929f2b2360df7688",
-   "title": "Has vibe coding made open source the new normal for synths?",
-   "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community.",
-   "published": "2026-11-25T13:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-     "published": "2026-11-25T13:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "d0a3a7f662b58965",
-   "title": "An Indic Voice Agent with CUGA",
-   "summary": "",
-   "published": "2026-11-25T10:22:09+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-     "published": "2026-11-25T10:22:09+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "cb4782794f2ff0ad",
-   "title": "AI is straining America\u2019s open records systems",
-   "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town\u2019s zoning supervisor and presiding elections officer.",
-   "published": "2026-11-25T10:00:00+00:00",
-   "sources": [
-    {
-     "name": "MIT Tech Review AI",
-     "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-     "published": "2026-11-25T10:00:00+00:00"
     }
    ],
    "score": 2.0

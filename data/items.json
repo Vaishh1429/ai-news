@@ -1,95 +1,5 @@
 [
  {
-  "id": "cb4782794f2ff0ad",
-  "source": "MIT Tech Review AI",
-  "title": "AI is straining America\u2019s open records systems",
-  "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-  "published": "2026-11-25T10:00:00+00:00",
-  "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town\u2019s zoning supervisor and presiding elections officer.",
-  "score": 0
- },
- {
-  "id": "d0a3a7f662b58965",
-  "source": "Hugging Face",
-  "title": "An Indic Voice Agent with CUGA",
-  "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-  "published": "2026-11-25T10:22:09+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "929f2b2360df7688",
-  "source": "The Verge AI",
-  "title": "Has vibe coding made open source the new normal for synths?",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-  "published": "2026-11-25T13:00:00+00:00",
-  "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community.",
-  "score": 0
- },
- {
-  "id": "e1845ee0b548d25f",
-  "source": "The Verge AI",
-  "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-  "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-  "published": "2026-11-25T14:12:33+00:00",
-  "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue.",
-  "score": 0
- },
- {
-  "id": "38abfa10d7c5c55e",
-  "source": "Hacker News",
-  "title": "Limiting Charging to 80 Percent",
-  "url": "https://www.jefftk.com/p/limiting-charging-to-80",
-  "published": "2026-11-25T15:00:05+00:00",
-  "summary": "",
-  "score": 76
- },
- {
-  "id": "11947ff3967edc02",
-  "source": "Hacker News",
-  "title": "Rumors swirling that labs might have cracked Factoring in P",
-  "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
-  "published": "2026-11-25T15:08:44+00:00",
-  "summary": "",
-  "score": 520
- },
- {
-  "id": "6b48cdab7a5fdaf1",
-  "source": "Hacker News",
-  "title": "In C++, = default and {} are not the same constructor",
-  "url": "https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/",
-  "published": "2026-11-25T15:20:15+00:00",
-  "summary": "",
-  "score": 131
- },
- {
-  "id": "6b1c4ab3d056003c",
-  "source": "The Verge AI",
-  "title": "Nothing offers a full look at its AI earbuds and charging case",
-  "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-  "published": "2026-11-25T16:00:59+00:00",
-  "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations.",
-  "score": 0
- },
- {
-  "id": "3e11caea3c279159",
-  "source": "Hacker News",
-  "title": "The polynomial Hirsch conjecture is false [pdf]",
-  "url": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
-  "published": "2026-11-25T17:34:34+00:00",
-  "summary": "",
-  "score": 180
- },
- {
-  "id": "6359c2ce09004373",
-  "source": "The Verge AI",
-  "title": "FCC signs off on SpaceX\u2019s plan to put up to 1 million data center satellites into space",
-  "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-  "published": "2026-11-25T17:44:51+00:00",
-  "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first approval the agency [\u2026]",
-  "score": 0
- },
- {
   "id": "37b5c9ba93266751",
   "source": "Hugging Face",
   "title": "Where scientists draw the line on AI agents",
@@ -15576,7 +15486,7 @@
   "url": "https://news.ycombinator.com/item?id=50957838",
   "published": "2026-12-18T21:51:21+00:00",
   "summary": "",
-  "score": 64
+  "score": 65
  },
  {
   "id": "d2f963af8d6bf8f7",
@@ -15738,7 +15648,7 @@
   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
   "published": "2026-12-20T00:59:15+00:00",
   "summary": "",
-  "score": 386
+  "score": 387
  },
  {
   "id": "1718d8664132d383",
@@ -15765,7 +15675,7 @@
   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
   "published": "2026-12-20T11:13:15+00:00",
   "summary": "",
-  "score": 793
+  "score": 795
  },
  {
   "id": "c42d35410246bad7",
@@ -15819,7 +15729,7 @@
   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
   "published": "2026-12-20T23:00:07+00:00",
   "summary": "",
-  "score": 585
+  "score": 586
  },
  {
   "id": "a93e991505fd1630",
@@ -16872,7 +16782,7 @@
   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
   "published": "2026-12-22T02:18:16+00:00",
   "summary": "",
-  "score": 1238
+  "score": 1239
  },
  {
   "id": "beabcd4d735eb0f7",
@@ -17628,7 +17538,7 @@
   "url": "https://news.ycombinator.com/item?id=51002896",
   "published": "2026-12-22T07:21:28+00:00",
   "summary": "",
-  "score": 1400
+  "score": 1409
  },
  {
   "id": "b441cd3bb9720430",
@@ -17736,7 +17646,7 @@
   "url": "https://news.ycombinator.com/item?id=51010557",
   "published": "2026-12-22T18:00:00+00:00",
   "summary": "",
-  "score": 354
+  "score": 355
  },
  {
   "id": "a3020c32e9040e65",
@@ -17745,7 +17655,7 @@
   "url": "https://news.ycombinator.com/item?id=51010756",
   "published": "2026-12-22T18:13:58+00:00",
   "summary": "",
-  "score": 533
+  "score": 535
  },
  {
   "id": "aeb6ccc70b9b6bc6",
@@ -17808,7 +17718,7 @@
   "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
   "published": "2026-12-22T21:57:43+00:00",
   "summary": "",
-  "score": 126
+  "score": 131
  },
  {
   "id": "589d91e60ecd1eb6",
@@ -17853,7 +17763,7 @@
   "url": "https://news.ycombinator.com/item?id=51016411",
   "published": "2026-12-23T00:28:03+00:00",
   "summary": "",
-  "score": 837
+  "score": 839
  },
  {
   "id": "ca38dfe0e5b295ad",
@@ -18600,7 +18510,7 @@
   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
   "published": "2026-12-23T06:40:37+00:00",
   "summary": "",
-  "score": 230
+  "score": 232
  },
  {
   "id": "accfebce9b9418be",
@@ -18609,7 +18519,7 @@
   "url": "https://news.ycombinator.com/item?id=51020354",
   "published": "2026-12-23T08:57:45+00:00",
   "summary": "",
-  "score": 536
+  "score": 537
  },
  {
   "id": "6c0ddd2485f43fe8",
@@ -18654,7 +18564,7 @@
   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
   "published": "2026-12-23T13:19:20+00:00",
   "summary": "",
-  "score": 596
+  "score": 599
  },
  {
   "id": "caf11fb46704aa2d",
@@ -18663,7 +18573,7 @@
   "url": "https://github.com/erfanzar/inferrex",
   "published": "2026-12-23T13:43:24+00:00",
   "summary": "",
-  "score": 335
+  "score": 336
  },
  {
   "id": "52e902b33b11ed20",
@@ -18681,7 +18591,7 @@
   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
   "published": "2026-12-23T14:17:17+00:00",
   "summary": "",
-  "score": 133
+  "score": 138
  },
  {
   "id": "8d83c6f157babb31",
@@ -18690,7 +18600,7 @@
   "url": "https://huggingface.co/zai-org/GLM-5.4",
   "published": "2026-12-23T14:42:01+00:00",
   "summary": "",
-  "score": 348
+  "score": 350
  },
  {
   "id": "5998c93a595b856c",
@@ -18726,7 +18636,7 @@
   "url": "https://news.ycombinator.com/item?id=51025085",
   "published": "2026-12-23T16:17:24+00:00",
   "summary": "",
-  "score": 97
+  "score": 99
  },
  {
   "id": "2bed31aabf7ad9aa",
@@ -18762,7 +18672,7 @@
   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
   "published": "2026-12-23T19:02:35+00:00",
   "summary": "",
-  "score": 140
+  "score": 142
  },
  {
   "id": "a2b4d40c2b165209",
@@ -18771,7 +18681,7 @@
   "url": "https://news.ycombinator.com/item?id=51027707",
   "published": "2026-12-23T19:26:21+00:00",
   "summary": "",
-  "score": 567
+  "score": 571
  },
  {
   "id": "b25b0c7bdc80fdef",
@@ -18780,7 +18690,7 @@
   "url": "https://news.ycombinator.com/item?id=51028704",
   "published": "2026-12-23T20:49:18+00:00",
   "summary": "",
-  "score": 401
+  "score": 421
  },
  {
   "id": "887eb3050ac993b8",
@@ -18798,7 +18708,7 @@
   "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
   "published": "2026-12-24T00:09:53+00:00",
   "summary": "",
-  "score": 55
+  "score": 60
  },
  {
   "id": "7857054aa29a9816",
@@ -18807,7 +18717,7 @@
   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
   "published": "2026-12-24T02:13:48+00:00",
   "summary": "",
-  "score": 452
+  "score": 459
  },
  {
   "id": "94a1dddc6aba7f73",
@@ -19536,7 +19446,7 @@
   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
   "published": "2026-12-24T05:23:39+00:00",
   "summary": "",
-  "score": 199
+  "score": 200
  },
  {
   "id": "340dca1f8d315e30",
@@ -19581,7 +19491,7 @@
   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
   "published": "2026-12-24T12:47:51+00:00",
   "summary": "",
-  "score": 347
+  "score": 350
  },
  {
   "id": "ef080b5efb9135a8",
@@ -19599,7 +19509,7 @@
   "url": "https://news.ycombinator.com/item?id=51039208",
   "published": "2026-12-24T15:58:39+00:00",
   "summary": "",
-  "score": 132
+  "score": 133
  },
  {
   "id": "dd87d41dc2fa5cdd",
@@ -19617,7 +19527,7 @@
   "url": "https://github.com/openai/codex/issues/70477",
   "published": "2026-12-24T20:02:13+00:00",
   "summary": "",
-  "score": 487
+  "score": 508
  },
  {
   "id": "4f51a83d38add7bd",
@@ -19626,7 +19536,7 @@
   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
   "published": "2026-12-24T22:16:21+00:00",
   "summary": "",
-  "score": 106
+  "score": 112
  },
  {
   "id": "3fe07798b3d8972f",
@@ -20347,5 +20257,32 @@
   "published": "2026-12-25T05:00:00+00:00",
   "summary": "arXiv:2612.40610v1 Announce Type: new Abstract: Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, yet frozen weights can hide optimizer-state corruption and equally wide masks can incur very different backward costs. We deconstruct selective post-training atop stock DeepSpeed ZeRO-2 and vLLM via a controlled harness (FREELUNCH).",
   "score": 0
+ },
+ {
+  "id": "c1091c55604d60f6",
+  "source": "The Verge AI",
+  "title": "Jensen Huang and the dark side of the founder myth",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+  "published": "2026-12-25T12:00:00+00:00",
+  "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "2f7888b38015f388",
+  "source": "Hacker News",
+  "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+  "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+  "published": "2026-12-25T14:59:14+00:00",
+  "summary": "",
+  "score": 55
+ },
+ {
+  "id": "4f2ac1f041582053",
+  "source": "Hacker News",
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "url": "https://news.ycombinator.com/item?id=51050528",
+  "published": "2026-12-25T15:34:21+00:00",
+  "summary": "",
+  "score": 115
  }
 ]
