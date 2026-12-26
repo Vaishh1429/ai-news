@@ -1,392 +1,5 @@
 [
  {
-  "id": "244a3e8cb4f170fa",
-  "source": "Hacker News",
-  "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-  "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-  "published": "2026-11-26T03:36:58+00:00",
-  "summary": "",
-  "score": 517
- },
- {
-  "id": "4ab332767a702d50",
-  "source": "arXiv cs.LG",
-  "title": "Attributing Agentic Failure in Reasoning Vision-Language Models with Interactive 2D Environments",
-  "url": "https://arxiv.org/abs/2611.33162",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33162v1 Announce Type: new Abstract: Agentic benchmarks report a success rate that confounds distinct causes of failure: misreading the environment, never working out how components of the environment operates, operating the components in the wrong order, and failing to recover from a mistake, each of which calls for a different fix. We present an early preview of MultiNet v2.0-Gridworl",
-  "score": 0
- },
- {
-  "id": "820a650720614414",
-  "source": "arXiv cs.LG",
-  "title": "Quantum Machine Learning for Signature Forgery Detection",
-  "url": "https://arxiv.org/abs/2611.33163",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33163v1 Announce Type: new Abstract: Offline handwritten signatures remain a primary behavioural biometric in legal and financial documents. Detecting skilled forgeries from a static raster image is hard because pen pressure, timing and stroke order are missing.",
-  "score": 0
- },
- {
-  "id": "daa35a7e3fdab963",
-  "source": "arXiv cs.LG",
-  "title": "Code availability is not enough: schemas for documenting and extending data analysis",
-  "url": "https://arxiv.org/abs/2611.33167",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33167v1 Announce Type: new Abstract: A data analysis involves a sequence of decisions, from data cleaning to model specification, each of which can affect the reported result. Reproducing that result is not the same as understanding the sequence of decisions that produced it and the reasons for each: the code mixes those decisions with implementation details, while the manuscript states",
-  "score": 0
- },
- {
-  "id": "cbe7975a38cc54c4",
-  "source": "arXiv cs.LG",
-  "title": "Temporal Exposure to Byzantine Vulnerability Under Intermittent Participation in Federated Learning",
-  "url": "https://arxiv.org/abs/2611.33168",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33168v1 Announce Type: new Abstract: In this paper, we study the effect of participation variability on per-round Byzantine vulnerability. We formalise Dynamic Participation Exposure (DPE), a phenomenon in which the global Byzantine fraction remains below an aggregation rule's tolerance threshold, while a participating client set violates, or approaches violation of, the assumptions req",
-  "score": 0
- },
- {
-  "id": "08b2309b7736a819",
-  "source": "arXiv cs.LG",
-  "title": "Geophysics-informed invertible operator network for Bayesian geophysical inversion",
-  "url": "https://arxiv.org/abs/2611.33178",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33178v1 Announce Type: new Abstract: Geophysical inverse problems are inherently ill-posed because of sparse observations and measurement noise. Classical sampling-based Bayesian inference methods, such as Markov chain Monte Carlo (MCMC), are computationally prohibitive because they require many forward simulations.",
-  "score": 0
- },
- {
-  "id": "686d39168cc97472",
-  "source": "arXiv cs.LG",
-  "title": "Deep Learning-Based Mesoscopic Emission Modeling",
-  "url": "https://arxiv.org/abs/2611.33179",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33179v1 Announce Type: new Abstract: Traffic-related emissions are a major contributor to urban air pollution. However, existing emission models face a fundamental trade-off: macroscopic models are computationally efficient but rely on average speeds, leading to systematic errors, while microscopic models achieve high accuracy but are computationally prohibitive for large scale simulati",
-  "score": 0
- },
- {
-  "id": "e2e004cb8016e9db",
-  "source": "arXiv cs.LG",
-  "title": "Neighbor Crowding Predicts Feature Stability in Sparse Autoencoders",
-  "url": "https://arxiv.org/abs/2611.33182",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33182v1 Announce Type: new Abstract: Sparse Autoencoders (SAEs) offer an approach to identify language model representations by breaking apart polysemantic features into more sparse, interpretable ones. Yet, it is challenging to identify which of the learned features are actually stable, rather than artifacts of initialization.",
-  "score": 0
- },
- {
-  "id": "8beb4eff22732f08",
-  "source": "arXiv cs.LG",
-  "title": "REI: Learning Ideation from Repository Evolution",
-  "url": "https://arxiv.org/abs/2611.33183",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33183v1 Announce Type: new Abstract: As AI systems become increasingly capable of executing and evaluating experiments, ideation is emerging as a bottleneck in automated scientific and engineering iteration. In many real-world domains, useful ideas are sparse and their validation is costly, making direct online exploration inefficient.",
-  "score": 0
- },
- {
-  "id": "1027e0aa175b658b",
-  "source": "arXiv cs.LG",
-  "title": "Semantic Density Does Not Predict Agent-Memory Collapse",
-  "url": "https://arxiv.org/abs/2611.33184",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33184v1 Announce Type: new Abstract: Persistent textual memory can improve LLM agents, but repeated updates can erode task performance. We ask whether memory-store statistics warn before held-out accuracy declines.",
-  "score": 0
- },
- {
-  "id": "12158cf89a75c512",
-  "source": "arXiv cs.LG",
-  "title": "KiRA: Kronecker Input-Gated Rank Adaptation for Parameter-Efficient Fine-Tuning of Pretrained Models",
-  "url": "https://arxiv.org/abs/2611.33236",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33236v1 Announce Type: new Abstract: Full fine-tuning of large pretrained models is expensive, and parameter-efficient fine-tuning (PEFT) is the standard alternative. Most PEFT methods use low-rank updates, whose rank lies far below that of full fine-tuning and is the same for every input.",
-  "score": 0
- },
- {
-  "id": "97806e6e69089bb7",
-  "source": "arXiv cs.LG",
-  "title": "Resource-Efficient Multimodal Fusion for Early Rice Blast Forecasting in Sustainable Agriculture",
-  "url": "https://arxiv.org/abs/2611.33237",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33237v1 Announce Type: new Abstract: Resource-efficient artificial intelligence has become increasingly important for sustainable agriculture, where timely disease forecasting must be achieved under computational and energy constraints. Early estimation of rice blast can enhance food security by optimizing crop management practices while reducing excessive pesticide use.",
-  "score": 0
- },
- {
-  "id": "b6042980c647ec4e",
-  "source": "arXiv cs.LG",
-  "title": "Sequential Testing on Complex and High Dimensional Data Streams Leveraging Unsupervised Model Errors",
-  "url": "https://arxiv.org/abs/2611.33238",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33238v1 Announce Type: new Abstract: We propose two general, distribution-free test statistics for binary Sequential Hypothesis Testing (SHT) and Sequential Change Point Detection (SCPD) respectively, in streaming environments where the data (e.g., network traffic metadata) are too complicated for the exact probabilistic modeling required by conventional likelihood ratio-driven tests. O",
-  "score": 0
- },
- {
-  "id": "51309ec355c41af5",
-  "source": "arXiv cs.LG",
-  "title": "Typical Angina, Reversed: A Long-Standing Documentation Error in the UCI Heart Disease Data",
-  "url": "https://arxiv.org/abs/2611.33248",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33248v1 Announce Type: new Abstract: The UCI Heart Disease data are a widely used machine-learning benchmark. We show that their chest-pain variable is stored in reverse of its documentation.",
-  "score": 0
- },
- {
-  "id": "03562a0f59268c5d",
-  "source": "arXiv cs.LG",
-  "title": "FERRETS: A Scalable Symbolic Transform for Time Series Classification",
-  "url": "https://arxiv.org/abs/2611.33249",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33249v1 Announce Type: new Abstract: Dictionary methods for time series build bags of symbolic words from subsequences, but the accurate ones scale poorly. Against other families of methods, their accuracy no longer pays for their cost.",
-  "score": 0
- },
- {
-  "id": "49088bcf7e30f60b",
-  "source": "arXiv cs.LG",
-  "title": "One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks",
-  "url": "https://arxiv.org/abs/2611.33257",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33257v1 Announce Type: new Abstract: Linear attention compresses historical context into a fixed-size recurrent state, reducing the computational and memory costs of long-sequence modeling. From the perspective of test-time regression (TTR), the state matrix can be viewed as an online-learned regression model, where keys and values serve as inputs and targets respectively, and queries a",
-  "score": 0
- },
- {
-  "id": "b9e78b94d6cf1fc7",
-  "source": "arXiv cs.LG",
-  "title": "Fast and Scalable Abstract Interpretation for Deep Neural Networks",
-  "url": "https://arxiv.org/abs/2611.33259",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33259v1 Announce Type: new Abstract: Abstract interpretation can certify properties of Deep Neural Networks (DNNs), but precise analyses remain expensive. General implementations repeat work when analyzing the same architecture under different inputs and properties.",
-  "score": 0
- },
- {
-  "id": "3eccc060cdac1927",
-  "source": "arXiv cs.LG",
-  "title": "Two Timescales of Forgetting in Fine-tuning of Language Models: Fast Behavioral Suppression and Slow Representational Drift",
-  "url": "https://arxiv.org/abs/2611.33302",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33302v1 Announce Type: new Abstract: Today, a core pipeline of artificial intelligence systems is pretraining on a broad range of text corpora and then fine-tuning on specific tasks or desired behaviors. Yet we still have limited understanding of how fine-tuning on a restricted data distribution modifies representations acquired during pretraining.",
-  "score": 0
- },
- {
-  "id": "2c6133f180df035a",
-  "source": "arXiv cs.LG",
-  "title": "Change Partners at Every Layer: Balanced Random Regrouping for Model Merging",
-  "url": "https://arxiv.org/abs/2611.33308",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33308v1 Announce Type: new Abstract: Model merging combines fine-tuned experts into one model that serves many tasks without retraining, but merging many experts this way substantially reduces accuracy. Grouping offers a middle ground: at every layer or weight matrix, the $N$ experts are divided into $K<N$ groups, the experts in a group are merged into one shared module, and a task uses",
-  "score": 0
- },
- {
-  "id": "721414a3763c5495",
-  "source": "arXiv cs.LG",
-  "title": "Sparse Adaptation for In-Context Learning on Data Streams",
-  "url": "https://arxiv.org/abs/2611.33325",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33325v1 Announce Type: new Abstract: The Internet of Things (IoT) generates massive data streams, making edge computing essential for low-latency applications and 5G networks. Tabular foundation models (TFMs) enable adaptation through in-context examples rather than parameter updates, but evolving streams challenge context relevance and computational efficiency.",
-  "score": 0
- },
- {
-  "id": "f7acdb5740dd2ca9",
-  "source": "arXiv cs.LG",
-  "title": "Online Prediction System for Proactive Autoscaling",
-  "url": "https://arxiv.org/abs/2611.33332",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33332v1 Announce Type: new Abstract: We present an online learning system for short-term time series forecasting that enables proactive autoscaling in large-scale distributed systems. Unlike traditional forecasting methods that focus on modeling seasonality and long-term trends, the system targets high-accuracy, low-latency predictions for immediate future intervals for dynamic resource",
-  "score": 0
- },
- {
-  "id": "285745fc49118d13",
-  "source": "arXiv cs.LG",
-  "title": "A Hierarchy of Risk Certificates for Representation-Based Prediction",
-  "url": "https://arxiv.org/abs/2611.33333",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33333v1 Announce Type: new Abstract: Representation-based prediction underlies many machine-learning systems. Yet a fitted predictor's failure to meet an accuracy requirement does not establish that its representation-decoder class cannot meet it.",
-  "score": 0
- },
- {
-  "id": "198984a6bf90fd16",
-  "source": "arXiv cs.LG",
-  "title": "FlowersBench: A FluidFlower-Inspired Dataset for Benchmarking Carbon Storage Surrogates Across Geological Structures",
-  "url": "https://arxiv.org/abs/2611.33335",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33335v1 Announce Type: new Abstract: Machine learning surrogates are emerging as a computationally efficient tool for uncertainty quantification in geological carbon storage (GCS). Geological structure constitutes a major source of uncertainty; however, existing benchmark simulation datasets predominantly vary petrophysical and operational parameters within a fixed geological setting.",
-  "score": 0
- },
- {
-  "id": "48d48c5a1616b702",
-  "source": "arXiv cs.LG",
-  "title": "Understanding Failure Patterns in LLM-Based Mathematical Optimization Modeling",
-  "url": "https://arxiv.org/abs/2611.33351",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33351v1 Announce Type: new Abstract: Industrial optimization involves complex constraints, making optimization modeling difficult to automate. Large language models (LLMs) have been explored for generating optimization models from natural language, but their reliability in end-to-end settings remains limited, often producing non-executable, infeasible, or feasible but incorrect solution",
-  "score": 0
- },
- {
-  "id": "787552d18cc2e94b",
-  "source": "arXiv cs.LG",
-  "title": "The Marauder's Map: B\\'{e}zier Manifolds Reveal Hidden Surfaces for Model Merging and Ensembling",
-  "url": "https://arxiv.org/abs/2611.33353",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33353v1 Announce Type: new Abstract: Neural circuits are famously more robust than deep networks. This is often explained through degeneracy, where structurally distinct configurations support the same function.",
-  "score": 0
- },
- {
-  "id": "fcce3744e450a2f5",
-  "source": "arXiv cs.LG",
-  "title": "Discovering Explicit Magnetic Core-Loss Equations via Symbolic Sparse Identification",
-  "url": "https://arxiv.org/abs/2611.33364",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33364v1 Announce Type: new Abstract: Compact core loss equations are essential tools in magnetic component design, but existing approaches trade accuracy against interpretability. Empirical models such as the Steinmetz Equation (SE) yield compact expressions of limited accuracy, while machine learning methods achieve high accuracy as black-box predictors.",
-  "score": 0
- },
- {
-  "id": "9719f68ed9a1dd51",
-  "source": "arXiv cs.LG",
-  "title": "Federated Learning with Uncertainty Quantification on Pseudo Label Exchange",
-  "url": "https://arxiv.org/abs/2611.33395",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33395v1 Announce Type: new Abstract: In this work, we investigate federated stochastic operator learning for stochastic partial differential equations (SPDEs), with an emphasis on heterogeneous client data distributions and uncertainty quantification. Federated learning enables clients to collaboratively train models without exchanging their original solution data, but conventional fede",
-  "score": 0
- },
- {
-  "id": "5e908676b6166d22",
-  "source": "arXiv cs.LG",
-  "title": "Sequentially Acquiring Concept Knowledge to Guide Continual Learning",
-  "url": "https://arxiv.org/abs/2611.33399",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33399v1 Announce Type: new Abstract: The goal of continual learning (CL) is to adapt to new data (plasticity) while retaining the knowledge acquired from old data (stability). Existing methods are explicitly designed to focus on balancing stability and plasticity to mitigate the challenge of catastrophic forgetting while promoting learning.",
-  "score": 0
- },
- {
-  "id": "61dd4058af5ad022",
-  "source": "arXiv cs.LG",
-  "title": "Temporal Selective Exploration for Reinforcement Learning-Guided Continuous-Discrete Flow Matching in 3D Molecular Design",
-  "url": "https://arxiv.org/abs/2611.33417",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33417v1 Announce Type: new Abstract: Flow matching has shown strong potential in generative tasks, while its optimization via Reinforcement Learning (RL) remains underexplored, especially in continuous-discrete mixed settings. Moreover, flow matching is formulated as an Ordinary Differential Equation (ODE), whose deterministic trajectories do not naturally support RL optimization.",
-  "score": 0
- },
- {
-  "id": "bb919f33520b793a",
-  "source": "arXiv cs.LG",
-  "title": "Yet Another Concept Drift Benchmark? A Principled Framework for Evaluating Drift Detectors",
-  "url": "https://arxiv.org/abs/2611.33424",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33424v1 Announce Type: new Abstract: Concept drift detection is a fundamental component of data stream learning, yet its empirical evaluation remains based on loosely defined protocols, ambiguous alarm semantics, and inconsistent metrics. We propose a principled benchmark grounded in an explicit formulation of drift observability and alarm semantics.",
-  "score": 0
- },
- {
-  "id": "6b2d8b753d788fb6",
-  "source": "arXiv cs.LG",
-  "title": "Scalpel and Brush: Pruning and Targeted Weight Editing of a Small Language Model by a Single LLM Agent",
-  "url": "https://arxiv.org/abs/2611.33426",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33426v1 Announce Type: new Abstract: It has recently been shown that an LLM can itself edit the weights of a language model, yet it remains unclear which part of such a result is due to the agent and which part is reproduced by a random edit of the same shape, by an instruction in the prompt, or by a standard procedure without an LLM. We unify repair and pruning as sparse weight edits t",
-  "score": 0
- },
- {
-  "id": "e95e34aab981e4ea",
-  "source": "arXiv cs.LG",
-  "title": "Fast Muscle-Driven Whole-Body Motion Tracking with a Differentiable World Model",
-  "url": "https://arxiv.org/abs/2611.33460",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33460v1 Announce Type: new Abstract: Tracking motion capture with a whole-body musculoskeletal model means coordinating hundreds of muscles through contact, and current controllers take hours to days of GPU time to train, so every tuning decision is expensive. SuperMimic trains a tracking policy by backpropagating through the rollouts of a learned world model.",
-  "score": 0
- },
- {
-  "id": "b8e412eac360d882",
-  "source": "arXiv cs.LG",
-  "title": "Differentially Private Policy Optimization in Linear MDPs with Adversarial Rewards",
-  "url": "https://arxiv.org/abs/2611.33469",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33469v1 Announce Type: new Abstract: Reinforcement learning (RL) in personalized services often relies on sensitive interaction data. Motivated by the need to protect these data, we study differentially private (DP) policy optimization in episodic linear Markov decision processes (MDPs) with unknown transitions and adaptive adversarial linear rewards under full-information feedback.",
-  "score": 0
- },
- {
-  "id": "750faf8dffb5d1fe",
-  "source": "arXiv cs.LG",
-  "title": "The Geometry Is the Memory: Task-Density Routing for Continual LoRA",
-  "url": "https://arxiv.org/abs/2611.33487",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33487v1 Announce Type: new Abstract: Freezing older adapters does not ensure that a continual learner will select and use them properly at inference time. When multiple adapters exist, routing among them and identifying the adapter whose representation space matches the query's answer can be difficult.",
-  "score": 0
- },
- {
-  "id": "378f07cab1eb4be9",
-  "source": "arXiv cs.LG",
-  "title": "Evaluation and Restoration of Safety in Reasoning-Tuned LLMs",
-  "url": "https://arxiv.org/abs/2611.33515",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33515v1 Announce Type: new Abstract: Open-source LLMs that are optimized for reasoning, such as VibeThinker, aim to democratize AI by bringing high-capability models to users with limited resources. They are broadly available but lack regulation and external guardrails; therefore, in order to integrate them safely into human society, it is critical that they perform in a safe manner.",
-  "score": 0
- },
- {
-  "id": "81d79ce8291650da",
-  "source": "arXiv cs.LG",
-  "title": "A Perturbation-Driven Framework for Sensitivity Analysis of Dimensionality Reduction",
-  "url": "https://arxiv.org/abs/2611.33523",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33523v1 Announce Type: new Abstract: Low-dimensional representations produced by dimensionality reduction (DR) are commonly evaluated using distortion measures such as trustworthiness and continuity. In this paper, we study the sensitivity of DR methods to plausible input variations by quantifying changes in structural preservation and visually diagnosing how these changes manifest in t",
-  "score": 0
- },
- {
-  "id": "790221322887e4b3",
-  "source": "arXiv cs.LG",
-  "title": "Deletion You Can Check: Auditing LLM Unlearning",
-  "url": "https://arxiv.org/abs/2611.33525",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33525v1 Announce Type: new Abstract: A common indication that a fine-tuned model has forgotten a deleted record is a membership-inference score near chance (ROC-AUC $\\approx 0.5$). This reading is sound only if the comparison population represents how the record should behave after a valid deletion---a counterfactual that is rarely validated.",
-  "score": 0
- },
- {
-  "id": "6987e872ab49d35f",
-  "source": "arXiv cs.LG",
-  "title": "Casper: A Projection-Based Neurosymbolic Layer for Scalable & Guaranteed Constraint Satisfaction",
-  "url": "https://arxiv.org/abs/2611.33527",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33527v1 Announce Type: new Abstract: Many real-world problems demand exact constraint satisfaction to be meaningfully solved, yet existing neurosymbolic methods face a stark trade-off: those that guarantee satisfaction fail to scale, while those that scale must resort to approximation. Meanwhile, traditional deep learning approaches offer no satisfaction guarantees at all.",
-  "score": 0
- },
- {
-  "id": "6e847d25b50040fd",
-  "source": "arXiv cs.LG",
-  "title": "DiffER$^2$: Diffusion Ensembles for Retrosynthesis Prediction with SMILES Adapted Particle Guidance",
-  "url": "https://arxiv.org/abs/2611.33557",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33557v1 Announce Type: new Abstract: Computational retrosynthesis prediction has the potential to reduce development time for newly discovered drugs by automatically generating potential reactions for a target product. Data-driven approaches commonly treat this as a sequence-to-sequence generation task on SMILES strings.",
-  "score": 0
- },
- {
-  "id": "3154e1379d9a50a2",
-  "source": "arXiv cs.LG",
-  "title": "Trigger-Invariant Contrastive Unlearning for Backdoor Removal",
-  "url": "https://arxiv.org/abs/2611.33571",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33571v1 Announce Type: new Abstract: Backdoor attacks pose a severe threat to modern NLP models by embedding hidden triggers that induce malicious behavior at inference time. Recent unlearning methods such as gradient ascent (GA) attempt to remove backdoors by maximizing the loss on poisoned samples; however, these methods can suffer from a critical limitation: they may shift the trigge",
-  "score": 0
- },
- {
-  "id": "71bf3d51b5b7b3ea",
-  "source": "arXiv cs.LG",
-  "title": "Amortizing Exact Orthogonality: Drift-Triggered Restoration for Orthogonal Fine-Tuning",
-  "url": "https://arxiv.org/abs/2611.33589",
-  "published": "2026-11-26T05:00:00+00:00",
-  "summary": "arXiv:2611.33589v1 Announce Type: new Abstract: Orthogonal finetuning (OFT) adapts a pretrained weight by an orthogonal transform and preserves its singular values and row angles, but existing methods construct an exact or approximate orthogonal transform at every optimization step. We measure how far a transform $A$ is from orthogonal by its orthogonality defect $\\|A^\\top A-I\\|_2$.",
-  "score": 0
- },
- {
-  "id": "d3aa48daa62df585",
-  "source": "Hugging Face",
-  "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-  "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-  "published": "2026-11-26T05:05:36+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "9623bbd1d42a7aaa",
-  "source": "Hacker News",
-  "title": "OpenAI may be in cost control mode",
-  "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-  "published": "2026-11-26T07:33:12+00:00",
-  "summary": "",
-  "score": 360
- },
- {
   "id": "c0f2de19f05669ce",
   "source": "The Verge AI",
   "title": "42 state AGs are trying to stop Character.AI from selling users\u2019 chats",
@@ -11436,7 +11049,7 @@
   "url": "https://news.ycombinator.com/item?id=50891739",
   "published": "2026-12-14T15:50:47+00:00",
   "summary": "",
-  "score": 83
+  "score": 84
  },
  {
   "id": "4718acfa4fcf648a",
@@ -16710,7 +16323,7 @@
   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
   "published": "2026-12-22T00:09:39+00:00",
   "summary": "",
-  "score": 720
+  "score": 721
  },
  {
   "id": "12229b52f80f81a9",
@@ -16728,7 +16341,7 @@
   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
   "published": "2026-12-22T02:18:16+00:00",
   "summary": "",
-  "score": 1239
+  "score": 1240
  },
  {
   "id": "beabcd4d735eb0f7",
@@ -17664,7 +17277,7 @@
   "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
   "published": "2026-12-22T21:57:43+00:00",
   "summary": "",
-  "score": 131
+  "score": 132
  },
  {
   "id": "589d91e60ecd1eb6",
@@ -18501,7 +18114,7 @@
   "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
   "published": "2026-12-23T12:58:14+00:00",
   "summary": "",
-  "score": 120
+  "score": 121
  },
  {
   "id": "838522de5eff5aca",
@@ -18537,7 +18150,7 @@
   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
   "published": "2026-12-23T14:17:17+00:00",
   "summary": "",
-  "score": 140
+  "score": 142
  },
  {
   "id": "8d83c6f157babb31",
@@ -18627,7 +18240,7 @@
   "url": "https://news.ycombinator.com/item?id=51027707",
   "published": "2026-12-23T19:26:21+00:00",
   "summary": "",
-  "score": 572
+  "score": 573
  },
  {
   "id": "b25b0c7bdc80fdef",
@@ -18663,7 +18276,7 @@
   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
   "published": "2026-12-24T02:13:48+00:00",
   "summary": "",
-  "score": 462
+  "score": 465
  },
  {
   "id": "94a1dddc6aba7f73",
@@ -19392,7 +19005,7 @@
   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
   "published": "2026-12-24T05:23:39+00:00",
   "summary": "",
-  "score": 200
+  "score": 201
  },
  {
   "id": "340dca1f8d315e30",
@@ -19437,7 +19050,7 @@
   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
   "published": "2026-12-24T12:47:51+00:00",
   "summary": "",
-  "score": 354
+  "score": 358
  },
  {
   "id": "ef080b5efb9135a8",
@@ -19455,7 +19068,7 @@
   "url": "https://news.ycombinator.com/item?id=51039208",
   "published": "2026-12-24T15:58:39+00:00",
   "summary": "",
-  "score": 133
+  "score": 135
  },
  {
   "id": "dd87d41dc2fa5cdd",
@@ -19473,7 +19086,7 @@
   "url": "https://github.com/openai/codex/issues/70477",
   "published": "2026-12-24T20:02:13+00:00",
   "summary": "",
-  "score": 516
+  "score": 521
  },
  {
   "id": "4f51a83d38add7bd",
@@ -20220,7 +19833,7 @@
   "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
   "published": "2026-12-25T14:17:42+00:00",
   "summary": "",
-  "score": 33
+  "score": 34
  },
  {
   "id": "2f7888b38015f388",
@@ -20229,7 +19842,7 @@
   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
   "published": "2026-12-25T14:59:14+00:00",
   "summary": "",
-  "score": 68
+  "score": 74
  },
  {
   "id": "4f2ac1f041582053",
@@ -20238,7 +19851,16 @@
   "url": "https://news.ycombinator.com/item?id=51050528",
   "published": "2026-12-25T15:34:21+00:00",
   "summary": "",
-  "score": 246
+  "score": 306
+ },
+ {
+  "id": "10f1a0bf5879217a",
+  "source": "Hacker News",
+  "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+  "url": "https://news.ycombinator.com/item?id=51053043",
+  "published": "2026-12-25T19:42:37+00:00",
+  "summary": "",
+  "score": 32
  },
  {
   "id": "b10eee39ed43a75b",
@@ -20256,6 +19878,15 @@
   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
   "published": "2026-12-25T19:58:31+00:00",
   "summary": "",
-  "score": 174
+  "score": 363
+ },
+ {
+  "id": "43bbe3d2f1243da8",
+  "source": "Hacker News",
+  "title": "Evil Attractor States in LLMs",
+  "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+  "published": "2026-12-25T23:17:07+00:00",
+  "summary": "",
+  "score": 188
  }
 ]
