@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-25T18:06:56.989493+00:00",
+ "generated": "2026-12-26T00:46:03.233639+00:00",
  "stories": [
+  {
+   "id": "ed76c0b96ecda009",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "summary": "",
+   "published": "2026-12-25T19:58:31+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+     "published": "2026-12-25T19:58:31+00:00"
+    }
+   ],
+   "score": 5.48
+  },
+  {
+   "id": "b10eee39ed43a75b",
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "summary": "",
+   "published": "2026-12-25T19:53:20+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51053147",
+     "published": "2026-12-25T19:53:20+00:00"
+    }
+   ],
+   "score": 4.26
+  },
   {
    "id": "4f2ac1f041582053",
    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
@@ -13,7 +41,7 @@
      "published": "2026-12-25T15:34:21+00:00"
     }
    ],
-   "score": 4.3
+   "score": 6.92
   },
   {
    "id": "2f7888b38015f388",
@@ -27,7 +55,21 @@
      "published": "2026-12-25T14:59:14+00:00"
     }
    ],
-   "score": 3.1
+   "score": 3.3600000000000003
+  },
+  {
+   "id": "a0fa93e3b405874e",
+   "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+   "summary": "",
+   "published": "2026-12-25T14:17:42+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+     "published": "2026-12-25T14:17:42+00:00"
+    }
+   ],
+   "score": 2.66
   },
   {
    "id": "c1091c55604d60f6",
@@ -1307,7 +1349,7 @@
      "published": "2026-12-24T22:16:21+00:00"
     }
    ],
-   "score": 4.24
+   "score": 4.26
   },
   {
    "id": "ac82966bed0d2ad7",
@@ -1331,7 +1373,7 @@
      "published": "2026-12-24T20:02:13+00:00"
     }
    ],
-   "score": 27.16
+   "score": 27.4
   },
   {
    "id": "dd87d41dc2fa5cdd",
@@ -2724,7 +2766,7 @@
      "published": "2026-12-24T02:13:48+00:00"
     }
    ],
-   "score": 11.18
+   "score": 11.24
   },
   {
    "id": "4cd4f5fc8977587d",
@@ -2738,7 +2780,7 @@
      "published": "2026-12-24T00:09:53+00:00"
     }
    ],
-   "score": 3.2
+   "score": 3.24
   },
   {
    "id": "887eb3050ac993b8",
@@ -2766,7 +2808,7 @@
      "published": "2026-12-23T20:49:18+00:00"
     }
    ],
-   "score": 10.42
+   "score": 10.72
   },
   {
    "id": "a2b4d40c2b165209",
@@ -2780,7 +2822,7 @@
      "published": "2026-12-23T19:26:21+00:00"
     }
    ],
-   "score": 13.42
+   "score": 13.44
   },
   {
    "id": "67b74b64a53e3a34",
@@ -2911,7 +2953,7 @@
      "published": "2026-12-23T14:42:01+00:00"
     }
    ],
-   "score": 9.0
+   "score": 9.02
   },
   {
    "id": "dcb89f55b5ca5d1c",
@@ -2925,7 +2967,7 @@
      "published": "2026-12-23T14:17:17+00:00"
     }
    ],
-   "score": 4.76
+   "score": 4.8
   },
   {
    "id": "52e902b33b11ed20",
@@ -2967,7 +3009,7 @@
      "published": "2026-12-23T13:19:20+00:00"
     }
    ],
-   "score": 13.98
+   "score": 14.02
   },
   {
    "id": "a034944dd9a6b9c7",
@@ -4446,7 +4488,7 @@
      "published": "2026-12-22T18:13:58+00:00"
     }
    ],
-   "score": 12.7
+   "score": 12.74
   },
   {
    "id": "7b480c91428fe5a7",
@@ -4600,7 +4642,7 @@
      "published": "2026-12-22T07:34:38+00:00"
     }
    ],
-   "score": 28.24
+   "score": 28.26
   },
   {
    "id": "4df21df891e249af",
@@ -6210,7 +6252,7 @@
      "published": "2026-12-21T12:54:46+00:00"
     }
    ],
-   "score": 9.34
+   "score": 9.379999999999999
   },
   {
    "id": "590a5bff973cd79f",
@@ -7580,7 +7622,7 @@
      "published": "2026-12-20T11:13:15+00:00"
     }
    ],
-   "score": 17.9
+   "score": 17.92
   },
   {
    "id": "d8bb5bc31996eba1",
@@ -7594,7 +7636,7 @@
      "published": "2026-12-20T09:50:06+00:00"
     }
    ],
-   "score": 11.68
+   "score": 11.7
   },
   {
    "id": "53b2031ed3417b77",
@@ -7613,7 +7655,7 @@
      "published": "2026-12-20T01:22:26+00:00"
     }
    ],
-   "score": 13.48
+   "score": 13.5
   },
   {
    "id": "dbac23fc743de97b",
@@ -7627,7 +7669,7 @@
      "published": "2026-12-19T18:29:30+00:00"
     }
    ],
-   "score": 39.84
+   "score": 39.86
   },
   {
    "id": "2c39a11c4d8d5249",
@@ -28868,90 +28910,6 @@
      "name": "arXiv cs.LG",
      "url": "https://arxiv.org/abs/2611.33589",
      "published": "2026-11-26T05:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "c01600d4160315a4",
-   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-   "summary": "",
-   "published": "2026-11-26T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/training-swarms",
-     "published": "2026-11-26T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "a1356d98cece1a51",
-   "title": "Bare Metal Qwen",
-   "summary": "",
-   "published": "2026-11-25T22:15:34+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
-     "published": "2026-11-25T22:15:34+00:00"
-    }
-   ],
-   "score": 6.8
-  },
-  {
-   "id": "ceecf9e348f1c1f1",
-   "title": "Google\u2019s patent for custom AI video feeds paints a bleak picture of entertainment\u2019s future",
-   "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come [\u2026]",
-   "published": "2026-11-25T21:51:26+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-     "published": "2026-11-25T21:51:26+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "f63f4cad14680799",
-   "title": "Much shorter version of GRH Lean verification from Anthropic",
-   "summary": "",
-   "published": "2026-11-25T21:48:10+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/lsernau/grh-lean",
-     "published": "2026-11-25T21:48:10+00:00"
-    }
-   ],
-   "score": 13.44
-  },
-  {
-   "id": "9e640d54cb607240",
-   "title": "Migrating Our Messages API to Rust",
-   "summary": "",
-   "published": "2026-11-25T19:33:10+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-     "published": "2026-11-25T19:33:10+00:00"
-    }
-   ],
-   "score": 2.74
-  },
-  {
-   "id": "37b5c9ba93266751",
-   "title": "Where scientists draw the line on AI agents",
-   "summary": "",
-   "published": "2026-11-25T18:52:55+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-     "published": "2026-11-25T18:52:55+00:00"
     }
    ],
    "score": 2.0

@@ -1,59 +1,5 @@
 [
  {
-  "id": "37b5c9ba93266751",
-  "source": "Hugging Face",
-  "title": "Where scientists draw the line on AI agents",
-  "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-  "published": "2026-11-25T18:52:55+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "9e640d54cb607240",
-  "source": "Hacker News",
-  "title": "Migrating Our Messages API to Rust",
-  "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-  "published": "2026-11-25T19:33:10+00:00",
-  "summary": "",
-  "score": 37
- },
- {
-  "id": "f63f4cad14680799",
-  "source": "Hacker News",
-  "title": "Much shorter version of GRH Lean verification from Anthropic",
-  "url": "https://github.com/lsernau/grh-lean",
-  "published": "2026-11-25T21:48:10+00:00",
-  "summary": "",
-  "score": 572
- },
- {
-  "id": "ceecf9e348f1c1f1",
-  "source": "The Verge AI",
-  "title": "Google\u2019s patent for custom AI video feeds paints a bleak picture of entertainment\u2019s future",
-  "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-  "published": "2026-11-25T21:51:26+00:00",
-  "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come [\u2026]",
-  "score": 0
- },
- {
-  "id": "a1356d98cece1a51",
-  "source": "Hacker News",
-  "title": "Bare Metal Qwen",
-  "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
-  "published": "2026-11-25T22:15:34+00:00",
-  "summary": "",
-  "score": 240
- },
- {
-  "id": "c01600d4160315a4",
-  "source": "Hugging Face",
-  "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-  "url": "https://huggingface.co/blog/training-swarms",
-  "published": "2026-11-26T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
   "id": "244a3e8cb4f170fa",
   "source": "Hacker News",
   "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
@@ -15639,7 +15585,7 @@
   "url": "https://news.ycombinator.com/item?id=50968353",
   "published": "2026-12-19T18:29:30+00:00",
   "summary": "",
-  "score": 1892
+  "score": 1893
  },
  {
   "id": "53b2031ed3417b77",
@@ -15648,7 +15594,7 @@
   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
   "published": "2026-12-20T00:59:15+00:00",
   "summary": "",
-  "score": 387
+  "score": 388
  },
  {
   "id": "1718d8664132d383",
@@ -15666,7 +15612,7 @@
   "url": "https://news.ycombinator.com/item?id=50975131",
   "published": "2026-12-20T09:50:06+00:00",
   "summary": "",
-  "score": 484
+  "score": 485
  },
  {
   "id": "fb54b814ab50558d",
@@ -15675,7 +15621,7 @@
   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
   "published": "2026-12-20T11:13:15+00:00",
   "summary": "",
-  "score": 795
+  "score": 796
  },
  {
   "id": "c42d35410246bad7",
@@ -16584,7 +16530,7 @@
   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
   "published": "2026-12-21T12:54:46+00:00",
   "summary": "",
-  "score": 367
+  "score": 369
  },
  {
   "id": "b8cf0e397a1fd065",
@@ -17547,7 +17493,7 @@
   "url": "https://news.ycombinator.com/item?id=51002983",
   "published": "2026-12-22T07:34:38+00:00",
   "summary": "",
-  "score": 1312
+  "score": 1313
  },
  {
   "id": "064271520ffc18ce",
@@ -17655,7 +17601,7 @@
   "url": "https://news.ycombinator.com/item?id=51010756",
   "published": "2026-12-22T18:13:58+00:00",
   "summary": "",
-  "score": 535
+  "score": 537
  },
  {
   "id": "aeb6ccc70b9b6bc6",
@@ -18564,7 +18510,7 @@
   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
   "published": "2026-12-23T13:19:20+00:00",
   "summary": "",
-  "score": 599
+  "score": 601
  },
  {
   "id": "caf11fb46704aa2d",
@@ -18591,7 +18537,7 @@
   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
   "published": "2026-12-23T14:17:17+00:00",
   "summary": "",
-  "score": 138
+  "score": 140
  },
  {
   "id": "8d83c6f157babb31",
@@ -18600,7 +18546,7 @@
   "url": "https://huggingface.co/zai-org/GLM-5.4",
   "published": "2026-12-23T14:42:01+00:00",
   "summary": "",
-  "score": 350
+  "score": 351
  },
  {
   "id": "5998c93a595b856c",
@@ -18681,7 +18627,7 @@
   "url": "https://news.ycombinator.com/item?id=51027707",
   "published": "2026-12-23T19:26:21+00:00",
   "summary": "",
-  "score": 571
+  "score": 572
  },
  {
   "id": "b25b0c7bdc80fdef",
@@ -18690,7 +18636,7 @@
   "url": "https://news.ycombinator.com/item?id=51028704",
   "published": "2026-12-23T20:49:18+00:00",
   "summary": "",
-  "score": 421
+  "score": 436
  },
  {
   "id": "887eb3050ac993b8",
@@ -18708,7 +18654,7 @@
   "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
   "published": "2026-12-24T00:09:53+00:00",
   "summary": "",
-  "score": 60
+  "score": 62
  },
  {
   "id": "7857054aa29a9816",
@@ -18717,7 +18663,7 @@
   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
   "published": "2026-12-24T02:13:48+00:00",
   "summary": "",
-  "score": 459
+  "score": 462
  },
  {
   "id": "94a1dddc6aba7f73",
@@ -19491,7 +19437,7 @@
   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
   "published": "2026-12-24T12:47:51+00:00",
   "summary": "",
-  "score": 350
+  "score": 354
  },
  {
   "id": "ef080b5efb9135a8",
@@ -19527,7 +19473,7 @@
   "url": "https://github.com/openai/codex/issues/70477",
   "published": "2026-12-24T20:02:13+00:00",
   "summary": "",
-  "score": 508
+  "score": 516
  },
  {
   "id": "4f51a83d38add7bd",
@@ -19536,7 +19482,7 @@
   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
   "published": "2026-12-24T22:16:21+00:00",
   "summary": "",
-  "score": 112
+  "score": 113
  },
  {
   "id": "3fe07798b3d8972f",
@@ -20268,13 +20214,22 @@
   "score": 0
  },
  {
+  "id": "a0fa93e3b405874e",
+  "source": "Hacker News",
+  "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+  "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+  "published": "2026-12-25T14:17:42+00:00",
+  "summary": "",
+  "score": 33
+ },
+ {
   "id": "2f7888b38015f388",
   "source": "Hacker News",
   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
   "published": "2026-12-25T14:59:14+00:00",
   "summary": "",
-  "score": 55
+  "score": 68
  },
  {
   "id": "4f2ac1f041582053",
@@ -20283,6 +20238,24 @@
   "url": "https://news.ycombinator.com/item?id=51050528",
   "published": "2026-12-25T15:34:21+00:00",
   "summary": "",
-  "score": 115
+  "score": 246
+ },
+ {
+  "id": "b10eee39ed43a75b",
+  "source": "Hacker News",
+  "title": "Ask HN: What fiction books have you been reading in 2026?",
+  "url": "https://news.ycombinator.com/item?id=51053147",
+  "published": "2026-12-25T19:53:20+00:00",
+  "summary": "",
+  "score": 113
+ },
+ {
+  "id": "ed76c0b96ecda009",
+  "source": "Hacker News",
+  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+  "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+  "published": "2026-12-25T19:58:31+00:00",
+  "summary": "",
+  "score": 174
  }
 ]
