@@ -1,32 +1,5 @@
 [
  {
-  "id": "1d45997e4997625f",
-  "source": "Hacker News",
-  "title": "AMD-specific fork of llama.cpp",
-  "url": "https://devnull.land/amd-specific-llama-cpp",
-  "published": "2026-11-26T17:11:29+00:00",
-  "summary": "",
-  "score": 450
- },
- {
-  "id": "253d81726cc99f64",
-  "source": "Hacker News",
-  "title": "An introduction to uncertainty in machine learning",
-  "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
-  "published": "2026-11-26T19:04:50+00:00",
-  "summary": "",
-  "score": 148
- },
- {
-  "id": "f9497730985b0689",
-  "source": "Hacker News",
-  "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-  "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
-  "published": "2026-11-26T21:08:05+00:00",
-  "summary": "",
-  "score": 523
- },
- {
   "id": "2d7f8b4f8454af31",
   "source": "Hugging Face",
   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -16251,7 +16224,7 @@
   "url": "https://commontraces.org/",
   "published": "2026-12-21T19:52:37+00:00",
   "summary": "",
-  "score": 944
+  "score": 945
  },
  {
   "id": "de838f9bd46e2500",
@@ -16332,7 +16305,7 @@
   "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
   "published": "2026-12-22T03:33:41+00:00",
   "summary": "",
-  "score": 277
+  "score": 278
  },
  {
   "id": "88d46843625abe16",
@@ -17061,7 +17034,7 @@
   "url": "https://news.ycombinator.com/item?id=51002896",
   "published": "2026-12-22T07:21:28+00:00",
   "summary": "",
-  "score": 1409
+  "score": 1410
  },
  {
   "id": "b441cd3bb9720430",
@@ -17088,7 +17061,7 @@
   "url": "https://news.ycombinator.com/item?id=51003559",
   "published": "2026-12-22T08:44:37+00:00",
   "summary": "",
-  "score": 47
+  "score": 48
  },
  {
   "id": "454545459dcac2b5",
@@ -18033,7 +18006,7 @@
   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
   "published": "2026-12-23T06:40:37+00:00",
   "summary": "",
-  "score": 232
+  "score": 234
  },
  {
   "id": "accfebce9b9418be",
@@ -18087,7 +18060,7 @@
   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
   "published": "2026-12-23T13:19:20+00:00",
   "summary": "",
-  "score": 601
+  "score": 602
  },
  {
   "id": "caf11fb46704aa2d",
@@ -18096,7 +18069,7 @@
   "url": "https://github.com/erfanzar/inferrex",
   "published": "2026-12-23T13:43:24+00:00",
   "summary": "",
-  "score": 336
+  "score": 337
  },
  {
   "id": "52e902b33b11ed20",
@@ -18114,7 +18087,7 @@
   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
   "published": "2026-12-23T14:17:17+00:00",
   "summary": "",
-  "score": 143
+  "score": 145
  },
  {
   "id": "8d83c6f157babb31",
@@ -18213,7 +18186,7 @@
   "url": "https://news.ycombinator.com/item?id=51028704",
   "published": "2026-12-23T20:49:18+00:00",
   "summary": "",
-  "score": 447
+  "score": 450
  },
  {
   "id": "887eb3050ac993b8",
@@ -18240,7 +18213,7 @@
   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
   "published": "2026-12-24T02:13:48+00:00",
   "summary": "",
-  "score": 465
+  "score": 466
  },
  {
   "id": "94a1dddc6aba7f73",
@@ -18978,7 +18951,7 @@
   "url": "https://twitter.com/choblin29/status/2135375741286338975",
   "published": "2026-12-24T07:32:26+00:00",
   "summary": "",
-  "score": 40
+  "score": 41
  },
  {
   "id": "28332c26199ef9fd",
@@ -19014,7 +18987,7 @@
   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
   "published": "2026-12-24T12:47:51+00:00",
   "summary": "",
-  "score": 359
+  "score": 360
  },
  {
   "id": "ef080b5efb9135a8",
@@ -19032,7 +19005,7 @@
   "url": "https://news.ycombinator.com/item?id=51039208",
   "published": "2026-12-24T15:58:39+00:00",
   "summary": "",
-  "score": 136
+  "score": 137
  },
  {
   "id": "dd87d41dc2fa5cdd",
@@ -19806,7 +19779,7 @@
   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
   "published": "2026-12-25T14:59:14+00:00",
   "summary": "",
-  "score": 74
+  "score": 75
  },
  {
   "id": "4f2ac1f041582053",
@@ -19815,7 +19788,7 @@
   "url": "https://news.ycombinator.com/item?id=51050528",
   "published": "2026-12-25T15:34:21+00:00",
   "summary": "",
-  "score": 337
+  "score": 347
  },
  {
   "id": "10f1a0bf5879217a",
@@ -19824,7 +19797,7 @@
   "url": "https://news.ycombinator.com/item?id=51053043",
   "published": "2026-12-25T19:42:37+00:00",
   "summary": "",
-  "score": 40
+  "score": 43
  },
  {
   "id": "b10eee39ed43a75b",
@@ -19833,7 +19806,7 @@
   "url": "https://news.ycombinator.com/item?id=51053147",
   "published": "2026-12-25T19:53:20+00:00",
   "summary": "",
-  "score": 551
+  "score": 599
  },
  {
   "id": "ed76c0b96ecda009",
@@ -19842,7 +19815,7 @@
   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
   "published": "2026-12-25T19:58:31+00:00",
   "summary": "",
-  "score": 439
+  "score": 452
  },
  {
   "id": "43bbe3d2f1243da8",
@@ -19851,7 +19824,7 @@
   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
   "published": "2026-12-25T23:17:07+00:00",
   "summary": "",
-  "score": 235
+  "score": 242
  },
  {
   "id": "4c240012d94f5c98",
@@ -19860,7 +19833,7 @@
   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
   "published": "2026-12-26T06:21:09+00:00",
   "summary": "",
-  "score": 131
+  "score": 150
  },
  {
   "id": "b22f0f4dfc6cc722",
@@ -19869,6 +19842,15 @@
   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
   "published": "2026-12-26T15:20:23+00:00",
   "summary": "",
-  "score": 158
+  "score": 236
+ },
+ {
+  "id": "8fa88aba7f82266a",
+  "source": "Hacker News",
+  "title": "Ask HN: What is with the whole stop reading code posts?",
+  "url": "https://news.ycombinator.com/item?id=51063238",
+  "published": "2026-12-26T16:42:17+00:00",
+  "summary": "",
+  "score": 192
  }
 ]

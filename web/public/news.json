@@ -1,6 +1,20 @@
 {
- "generated": "2026-12-26T17:09:39.001059+00:00",
+ "generated": "2026-12-26T21:14:14.380827+00:00",
  "stories": [
+  {
+   "id": "8fa88aba7f82266a",
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "summary": "",
+   "published": "2026-12-26T16:42:17+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51063238",
+     "published": "2026-12-26T16:42:17+00:00"
+    }
+   ],
+   "score": 5.84
+  },
   {
    "id": "b22f0f4dfc6cc722",
    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
@@ -13,7 +27,7 @@
      "published": "2026-12-26T15:20:23+00:00"
     }
    ],
-   "score": 5.16
+   "score": 6.72
   },
   {
    "id": "4c240012d94f5c98",
@@ -27,7 +41,7 @@
      "published": "2026-12-26T06:21:09+00:00"
     }
    ],
-   "score": 4.62
+   "score": 5.0
   },
   {
    "id": "43bbe3d2f1243da8",
@@ -41,7 +55,7 @@
      "published": "2026-12-25T23:17:07+00:00"
     }
    ],
-   "score": 6.7
+   "score": 6.84
   },
   {
    "id": "ed76c0b96ecda009",
@@ -55,7 +69,7 @@
      "published": "2026-12-25T19:58:31+00:00"
     }
    ],
-   "score": 10.78
+   "score": 11.04
   },
   {
    "id": "b10eee39ed43a75b",
@@ -69,7 +83,7 @@
      "published": "2026-12-25T19:53:20+00:00"
     }
    ],
-   "score": 13.02
+   "score": 13.98
   },
   {
    "id": "10f1a0bf5879217a",
@@ -83,7 +97,7 @@
      "published": "2026-12-25T19:42:37+00:00"
     }
    ],
-   "score": 2.8
+   "score": 2.86
   },
   {
    "id": "4f2ac1f041582053",
@@ -97,7 +111,7 @@
      "published": "2026-12-25T15:34:21+00:00"
     }
    ],
-   "score": 8.74
+   "score": 8.940000000000001
   },
   {
    "id": "2f7888b38015f388",
@@ -111,7 +125,7 @@
      "published": "2026-12-25T14:59:14+00:00"
     }
    ],
-   "score": 3.48
+   "score": 3.5
   },
   {
    "id": "a0fa93e3b405874e",
@@ -1439,7 +1453,7 @@
      "published": "2026-12-24T20:02:13+00:00"
     }
    ],
-   "score": 27.74
+   "score": 27.76
   },
   {
    "id": "dd87d41dc2fa5cdd",
@@ -1467,7 +1481,7 @@
      "published": "2026-12-24T15:58:39+00:00"
     }
    ],
-   "score": 4.720000000000001
+   "score": 4.74
   },
   {
    "id": "ef080b5efb9135a8",
@@ -1537,7 +1551,7 @@
      "published": "2026-12-24T07:32:26+00:00"
     }
    ],
-   "score": 2.8
+   "score": 2.82
   },
   {
    "id": "0b3165cb6908791a",
@@ -2912,7 +2926,7 @@
      "published": "2026-12-24T02:13:48+00:00"
     }
    ],
-   "score": 11.3
+   "score": 11.32
   },
   {
    "id": "4cd4f5fc8977587d",
@@ -2954,7 +2968,7 @@
      "published": "2026-12-23T20:49:18+00:00"
     }
    ],
-   "score": 10.94
+   "score": 11.0
   },
   {
    "id": "a2b4d40c2b165209",
@@ -3113,7 +3127,7 @@
      "published": "2026-12-23T14:17:17+00:00"
     }
    ],
-   "score": 4.859999999999999
+   "score": 4.9
   },
   {
    "id": "52e902b33b11ed20",
@@ -3141,7 +3155,7 @@
      "published": "2026-12-23T13:43:24+00:00"
     }
    ],
-   "score": 8.719999999999999
+   "score": 8.74
   },
   {
    "id": "838522de5eff5aca",
@@ -3155,7 +3169,7 @@
      "published": "2026-12-23T13:19:20+00:00"
     }
    ],
-   "score": 14.02
+   "score": 14.04
   },
   {
    "id": "a034944dd9a6b9c7",
@@ -3259,7 +3273,7 @@
      "published": "2026-12-23T06:40:37+00:00"
     }
    ],
-   "score": 6.64
+   "score": 6.68
   },
   {
    "id": "22d532f7f5141a92",
@@ -4736,7 +4750,7 @@
      "published": "2026-12-22T08:44:37+00:00"
     }
    ],
-   "score": 2.94
+   "score": 2.96
   },
   {
    "id": "064271520ffc18ce",
@@ -4778,7 +4792,7 @@
      "published": "2026-12-22T07:21:28+00:00"
     }
    ],
-   "score": 30.18
+   "score": 30.2
   },
   {
    "id": "1f92d945aa9ebb6d",
@@ -6048,7 +6062,7 @@
      "published": "2026-12-22T03:33:41+00:00"
     }
    ],
-   "score": 7.54
+   "score": 7.56
   },
   {
    "id": "5898df30591fd410",
@@ -6174,7 +6188,7 @@
      "published": "2026-12-21T19:52:37+00:00"
     }
    ],
-   "score": 20.88
+   "score": 20.9
   },
   {
    "id": "945597f48594e545",
@@ -25324,23 +25338,18 @@
    "score": 3.5
   },
   {
-   "id": "253d81726cc99f64",
-   "title": "An introduction to uncertainty in machine learning",
+   "id": "3bae4f033d02ce17",
+   "title": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
    "summary": "arXiv:2611.37960v1 Announce Type: new Abstract: The topic of uncertainty in machine learning intersects both statistics and machine learning. Statistics is the art of data and uncertainty, while machine learning is the science of building models that learn from data and attempt to make correct predictions.",
    "published": "2026-12-01T05:00:00+00:00",
    "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
-     "published": "2026-11-26T19:04:50+00:00"
-    },
     {
      "name": "arXiv cs.LG",
      "url": "https://arxiv.org/abs/2611.37960",
      "published": "2026-12-01T05:00:00+00:00"
     }
    ],
-   "score": 6.96
+   "score": 2.0
   },
   {
    "id": "469bd96a7c2f0bf3",
@@ -28319,34 +28328,6 @@
     }
    ],
    "score": 2.0
-  },
-  {
-   "id": "f9497730985b0689",
-   "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-   "summary": "",
-   "published": "2026-11-26T21:08:05+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
-     "published": "2026-11-26T21:08:05+00:00"
-    }
-   ],
-   "score": 12.46
-  },
-  {
-   "id": "1d45997e4997625f",
-   "title": "AMD-specific fork of llama.cpp",
-   "summary": "",
-   "published": "2026-11-26T17:11:29+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://devnull.land/amd-specific-llama-cpp",
-     "published": "2026-11-26T17:11:29+00:00"
-    }
-   ],
-   "score": 11.0
   }
  ]
 }
