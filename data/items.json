@@ -1,41 +1,5 @@
 [
  {
-  "id": "c0f2de19f05669ce",
-  "source": "The Verge AI",
-  "title": "42 state AGs are trying to stop Character.AI from selling users\u2019 chats",
-  "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-  "published": "2026-11-26T09:54:40+00:00",
-  "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S.",
-  "score": 0
- },
- {
-  "id": "02a088434703556c",
-  "source": "Hugging Face",
-  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-  "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-  "published": "2026-11-26T11:37:17+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "fc590a80550ef756",
-  "source": "Hacker News",
-  "title": "Show HN: I wrote an entire Vim manual over 4 years",
-  "url": "http://themouseless.dev/vim/",
-  "published": "2026-11-26T14:44:22+00:00",
-  "summary": "",
-  "score": 315
- },
- {
-  "id": "4fdce5f029afb0e4",
-  "source": "Hacker News",
-  "title": "One guy is doing a hunger strike outside Anthropic, currently in his 3rd day",
-  "url": "https://twitter.com/ElliotC1/status/2125689373337489419",
-  "published": "2026-11-26T16:55:15+00:00",
-  "summary": "",
-  "score": 61
- },
- {
   "id": "1d45997e4997625f",
   "source": "Hacker News",
   "title": "AMD-specific fork of llama.cpp",
@@ -15045,7 +15009,7 @@
   "url": "https://news.ycombinator.com/item?id=50957838",
   "published": "2026-12-18T21:51:21+00:00",
   "summary": "",
-  "score": 65
+  "score": 66
  },
  {
   "id": "d2f963af8d6bf8f7",
@@ -16152,7 +16116,7 @@
   "url": "https://openai.com/index/gpt-ada-physics/",
   "published": "2026-12-21T13:56:21+00:00",
   "summary": "",
-  "score": 362
+  "score": 363
  },
  {
   "id": "e337acc79ce4427e",
@@ -16341,7 +16305,7 @@
   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
   "published": "2026-12-22T02:18:16+00:00",
   "summary": "",
-  "score": 1240
+  "score": 1241
  },
  {
   "id": "beabcd4d735eb0f7",
@@ -17115,7 +17079,7 @@
   "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
   "published": "2026-12-22T08:37:11+00:00",
   "summary": "",
-  "score": 98
+  "score": 99
  },
  {
   "id": "53f6b127dcadd882",
@@ -17250,7 +17214,7 @@
   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
   "published": "2026-12-22T20:11:22+00:00",
   "summary": "",
-  "score": 197
+  "score": 198
  },
  {
   "id": "0ec3c7ae131e7a16",
@@ -17277,7 +17241,7 @@
   "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
   "published": "2026-12-22T21:57:43+00:00",
   "summary": "",
-  "score": 132
+  "score": 133
  },
  {
   "id": "589d91e60ecd1eb6",
@@ -17286,7 +17250,7 @@
   "url": "https://openai.com/index/openai-safety-cases-update/",
   "published": "2026-12-22T22:40:46+00:00",
   "summary": "",
-  "score": 80
+  "score": 81
  },
  {
   "id": "21babb00ff7ff72f",
@@ -17331,7 +17295,7 @@
   "url": "https://news.ycombinator.com/item?id=51017485",
   "published": "2026-12-23T02:26:06+00:00",
   "summary": "",
-  "score": 86
+  "score": 87
  },
  {
   "id": "f5ba3c758e702372",
@@ -18078,7 +18042,7 @@
   "url": "https://news.ycombinator.com/item?id=51020354",
   "published": "2026-12-23T08:57:45+00:00",
   "summary": "",
-  "score": 537
+  "score": 539
  },
  {
   "id": "6c0ddd2485f43fe8",
@@ -18150,7 +18114,7 @@
   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
   "published": "2026-12-23T14:17:17+00:00",
   "summary": "",
-  "score": 142
+  "score": 143
  },
  {
   "id": "8d83c6f157babb31",
@@ -18231,7 +18195,7 @@
   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
   "published": "2026-12-23T19:02:35+00:00",
   "summary": "",
-  "score": 142
+  "score": 143
  },
  {
   "id": "a2b4d40c2b165209",
@@ -18240,7 +18204,7 @@
   "url": "https://news.ycombinator.com/item?id=51027707",
   "published": "2026-12-23T19:26:21+00:00",
   "summary": "",
-  "score": 573
+  "score": 574
  },
  {
   "id": "b25b0c7bdc80fdef",
@@ -18249,7 +18213,7 @@
   "url": "https://news.ycombinator.com/item?id=51028704",
   "published": "2026-12-23T20:49:18+00:00",
   "summary": "",
-  "score": 436
+  "score": 447
  },
  {
   "id": "887eb3050ac993b8",
@@ -18267,7 +18231,7 @@
   "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
   "published": "2026-12-24T00:09:53+00:00",
   "summary": "",
-  "score": 62
+  "score": 66
  },
  {
   "id": "7857054aa29a9816",
@@ -19050,7 +19014,7 @@
   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
   "published": "2026-12-24T12:47:51+00:00",
   "summary": "",
-  "score": 358
+  "score": 359
  },
  {
   "id": "ef080b5efb9135a8",
@@ -19068,7 +19032,7 @@
   "url": "https://news.ycombinator.com/item?id=51039208",
   "published": "2026-12-24T15:58:39+00:00",
   "summary": "",
-  "score": 135
+  "score": 136
  },
  {
   "id": "dd87d41dc2fa5cdd",
@@ -19086,7 +19050,7 @@
   "url": "https://github.com/openai/codex/issues/70477",
   "published": "2026-12-24T20:02:13+00:00",
   "summary": "",
-  "score": 521
+  "score": 527
  },
  {
   "id": "4f51a83d38add7bd",
@@ -19095,7 +19059,7 @@
   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
   "published": "2026-12-24T22:16:21+00:00",
   "summary": "",
-  "score": 113
+  "score": 114
  },
  {
   "id": "3fe07798b3d8972f",
@@ -19851,7 +19815,7 @@
   "url": "https://news.ycombinator.com/item?id=51050528",
   "published": "2026-12-25T15:34:21+00:00",
   "summary": "",
-  "score": 306
+  "score": 337
  },
  {
   "id": "10f1a0bf5879217a",
@@ -19860,7 +19824,7 @@
   "url": "https://news.ycombinator.com/item?id=51053043",
   "published": "2026-12-25T19:42:37+00:00",
   "summary": "",
-  "score": 32
+  "score": 40
  },
  {
   "id": "b10eee39ed43a75b",
@@ -19869,7 +19833,7 @@
   "url": "https://news.ycombinator.com/item?id=51053147",
   "published": "2026-12-25T19:53:20+00:00",
   "summary": "",
-  "score": 113
+  "score": 551
  },
  {
   "id": "ed76c0b96ecda009",
@@ -19878,7 +19842,7 @@
   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
   "published": "2026-12-25T19:58:31+00:00",
   "summary": "",
-  "score": 363
+  "score": 439
  },
  {
   "id": "43bbe3d2f1243da8",
@@ -19887,6 +19851,24 @@
   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
   "published": "2026-12-25T23:17:07+00:00",
   "summary": "",
-  "score": 188
+  "score": 235
+ },
+ {
+  "id": "4c240012d94f5c98",
+  "source": "Hacker News",
+  "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+  "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+  "published": "2026-12-26T06:21:09+00:00",
+  "summary": "",
+  "score": 131
+ },
+ {
+  "id": "b22f0f4dfc6cc722",
+  "source": "Hacker News",
+  "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+  "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+  "published": "2026-12-26T15:20:23+00:00",
+  "summary": "",
+  "score": 158
  }
 ]
