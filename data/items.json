@@ -1,14 +1,5 @@
 [
  {
-  "id": "2d7f8b4f8454af31",
-  "source": "Hugging Face",
-  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-  "url": "https://huggingface.co/blog/video-trainium3",
-  "published": "2026-11-27T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
   "id": "f3b43de57243de1c",
   "source": "arXiv cs.CL",
   "title": "The Bundesrat corpus: A dataset of political discourse in the German Federal Council",
@@ -15162,7 +15153,7 @@
   "url": "https://news.ycombinator.com/item?id=50975131",
   "published": "2026-12-20T09:50:06+00:00",
   "summary": "",
-  "score": 485
+  "score": 486
  },
  {
   "id": "fb54b814ab50558d",
@@ -16260,7 +16251,7 @@
   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
   "published": "2026-12-22T00:09:39+00:00",
   "summary": "",
-  "score": 721
+  "score": 722
  },
  {
   "id": "12229b52f80f81a9",
@@ -16287,7 +16278,7 @@
   "url": "https://news.ycombinator.com/item?id=51000903",
   "published": "2026-12-22T02:25:42+00:00",
   "summary": "",
-  "score": 857
+  "score": 858
  },
  {
   "id": "5898df30591fd410",
@@ -17034,7 +17025,7 @@
   "url": "https://news.ycombinator.com/item?id=51002896",
   "published": "2026-12-22T07:21:28+00:00",
   "summary": "",
-  "score": 1410
+  "score": 1411
  },
  {
   "id": "b441cd3bb9720430",
@@ -18069,7 +18060,7 @@
   "url": "https://github.com/erfanzar/inferrex",
   "published": "2026-12-23T13:43:24+00:00",
   "summary": "",
-  "score": 337
+  "score": 338
  },
  {
   "id": "52e902b33b11ed20",
@@ -18087,7 +18078,7 @@
   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
   "published": "2026-12-23T14:17:17+00:00",
   "summary": "",
-  "score": 145
+  "score": 148
  },
  {
   "id": "8d83c6f157babb31",
@@ -18177,7 +18168,7 @@
   "url": "https://news.ycombinator.com/item?id=51027707",
   "published": "2026-12-23T19:26:21+00:00",
   "summary": "",
-  "score": 574
+  "score": 575
  },
  {
   "id": "b25b0c7bdc80fdef",
@@ -18186,7 +18177,7 @@
   "url": "https://news.ycombinator.com/item?id=51028704",
   "published": "2026-12-23T20:49:18+00:00",
   "summary": "",
-  "score": 450
+  "score": 455
  },
  {
   "id": "887eb3050ac993b8",
@@ -18204,7 +18195,7 @@
   "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
   "published": "2026-12-24T00:09:53+00:00",
   "summary": "",
-  "score": 66
+  "score": 67
  },
  {
   "id": "7857054aa29a9816",
@@ -18213,7 +18204,7 @@
   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
   "published": "2026-12-24T02:13:48+00:00",
   "summary": "",
-  "score": 466
+  "score": 467
  },
  {
   "id": "94a1dddc6aba7f73",
@@ -19023,7 +19014,7 @@
   "url": "https://github.com/openai/codex/issues/70477",
   "published": "2026-12-24T20:02:13+00:00",
   "summary": "",
-  "score": 527
+  "score": 528
  },
  {
   "id": "4f51a83d38add7bd",
@@ -19032,7 +19023,7 @@
   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
   "published": "2026-12-24T22:16:21+00:00",
   "summary": "",
-  "score": 114
+  "score": 115
  },
  {
   "id": "3fe07798b3d8972f",
@@ -19770,7 +19761,7 @@
   "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
   "published": "2026-12-25T14:17:42+00:00",
   "summary": "",
-  "score": 34
+  "score": 35
  },
  {
   "id": "2f7888b38015f388",
@@ -19779,7 +19770,7 @@
   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
   "published": "2026-12-25T14:59:14+00:00",
   "summary": "",
-  "score": 75
+  "score": 76
  },
  {
   "id": "4f2ac1f041582053",
@@ -19788,7 +19779,7 @@
   "url": "https://news.ycombinator.com/item?id=51050528",
   "published": "2026-12-25T15:34:21+00:00",
   "summary": "",
-  "score": 347
+  "score": 348
  },
  {
   "id": "10f1a0bf5879217a",
@@ -19797,7 +19788,7 @@
   "url": "https://news.ycombinator.com/item?id=51053043",
   "published": "2026-12-25T19:42:37+00:00",
   "summary": "",
-  "score": 43
+  "score": 48
  },
  {
   "id": "b10eee39ed43a75b",
@@ -19806,7 +19797,7 @@
   "url": "https://news.ycombinator.com/item?id=51053147",
   "published": "2026-12-25T19:53:20+00:00",
   "summary": "",
-  "score": 599
+  "score": 616
  },
  {
   "id": "ed76c0b96ecda009",
@@ -19815,7 +19806,7 @@
   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
   "published": "2026-12-25T19:58:31+00:00",
   "summary": "",
-  "score": 452
+  "score": 464
  },
  {
   "id": "43bbe3d2f1243da8",
@@ -19824,7 +19815,7 @@
   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
   "published": "2026-12-25T23:17:07+00:00",
   "summary": "",
-  "score": 242
+  "score": 246
  },
  {
   "id": "4c240012d94f5c98",
@@ -19833,7 +19824,7 @@
   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
   "published": "2026-12-26T06:21:09+00:00",
   "summary": "",
-  "score": 150
+  "score": 196
  },
  {
   "id": "b22f0f4dfc6cc722",
@@ -19842,7 +19833,7 @@
   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
   "published": "2026-12-26T15:20:23+00:00",
   "summary": "",
-  "score": 236
+  "score": 250
  },
  {
   "id": "8fa88aba7f82266a",
@@ -19851,6 +19842,6 @@
   "url": "https://news.ycombinator.com/item?id=51063238",
   "published": "2026-12-26T16:42:17+00:00",
   "summary": "",
-  "score": 192
+  "score": 283
  }
 ]
