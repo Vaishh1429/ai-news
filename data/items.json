@@ -1,41 +1,5 @@
 [
  {
-  "id": "24644713102c0e39",
-  "source": "The Verge AI",
-  "title": "Android\u2019s DIY widgets are a bit of vibe-coding fun",
-  "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-  "published": "2026-11-27T14:00:00+00:00",
-  "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget.",
-  "score": 0
- },
- {
-  "id": "783463322e3cfb62",
-  "source": "Hacker News",
-  "title": "Show HN: DragDropMath \u2013 Learn math by feel",
-  "url": "https://dragdropmath.com/",
-  "published": "2026-11-27T17:56:28+00:00",
-  "summary": "",
-  "score": 182
- },
- {
-  "id": "03c7729ee4f110b0",
-  "source": "Hacker News",
-  "title": "Euclidean geometry in the asymptotic spectrum of tensors [pdf]",
-  "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
-  "published": "2026-11-27T18:28:29+00:00",
-  "summary": "",
-  "score": 43
- },
- {
-  "id": "592bb52db4cfb9b9",
-  "source": "Hacker News",
-  "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-  "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
-  "published": "2026-11-27T18:59:55+00:00",
-  "summary": "",
-  "score": 64
- },
- {
   "id": "8e49ed977203b2c3",
   "source": "Hugging Face",
   "title": "Evaluating agents entirely on the Hub",
@@ -14604,7 +14568,7 @@
   "url": "https://github.com/emberian/swarmholler",
   "published": "2026-12-18T18:04:36+00:00",
   "summary": "",
-  "score": 369
+  "score": 370
  },
  {
   "id": "e3e34fc67c47688a",
@@ -14613,7 +14577,7 @@
   "url": "https://news.ycombinator.com/item?id=50957838",
   "published": "2026-12-18T21:51:21+00:00",
   "summary": "",
-  "score": 66
+  "score": 68
  },
  {
   "id": "d2f963af8d6bf8f7",
@@ -14793,7 +14757,7 @@
   "url": "https://news.ycombinator.com/item?id=50975131",
   "published": "2026-12-20T09:50:06+00:00",
   "summary": "",
-  "score": 486
+  "score": 487
  },
  {
   "id": "fb54b814ab50558d",
@@ -14856,7 +14820,7 @@
   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
   "published": "2026-12-20T23:00:07+00:00",
   "summary": "",
-  "score": 587
+  "score": 588
  },
  {
   "id": "a93e991505fd1630",
@@ -15918,7 +15882,7 @@
   "url": "https://news.ycombinator.com/item?id=51000903",
   "published": "2026-12-22T02:25:42+00:00",
   "summary": "",
-  "score": 858
+  "score": 860
  },
  {
   "id": "5898df30591fd410",
@@ -16665,7 +16629,7 @@
   "url": "https://news.ycombinator.com/item?id=51002896",
   "published": "2026-12-22T07:21:28+00:00",
   "summary": "",
-  "score": 1414
+  "score": 1416
  },
  {
   "id": "b441cd3bb9720430",
@@ -16845,7 +16809,7 @@
   "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
   "published": "2026-12-22T21:57:43+00:00",
   "summary": "",
-  "score": 133
+  "score": 134
  },
  {
   "id": "589d91e60ecd1eb6",
@@ -17691,7 +17655,7 @@
   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
   "published": "2026-12-23T13:19:20+00:00",
   "summary": "",
-  "score": 603
+  "score": 604
  },
  {
   "id": "caf11fb46704aa2d",
@@ -17718,7 +17682,7 @@
   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
   "published": "2026-12-23T14:17:17+00:00",
   "summary": "",
-  "score": 148
+  "score": 149
  },
  {
   "id": "8d83c6f157babb31",
@@ -17727,7 +17691,7 @@
   "url": "https://huggingface.co/zai-org/GLM-5.4",
   "published": "2026-12-23T14:42:01+00:00",
   "summary": "",
-  "score": 351
+  "score": 352
  },
  {
   "id": "5998c93a595b856c",
@@ -17817,7 +17781,7 @@
   "url": "https://news.ycombinator.com/item?id=51028704",
   "published": "2026-12-23T20:49:18+00:00",
   "summary": "",
-  "score": 458
+  "score": 460
  },
  {
   "id": "887eb3050ac993b8",
@@ -19419,7 +19383,7 @@
   "url": "https://news.ycombinator.com/item?id=51050528",
   "published": "2026-12-25T15:34:21+00:00",
   "summary": "",
-  "score": 348
+  "score": 349
  },
  {
   "id": "10f1a0bf5879217a",
@@ -19437,7 +19401,7 @@
   "url": "https://news.ycombinator.com/item?id=51053147",
   "published": "2026-12-25T19:53:20+00:00",
   "summary": "",
-  "score": 624
+  "score": 633
  },
  {
   "id": "ed76c0b96ecda009",
@@ -19446,7 +19410,7 @@
   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
   "published": "2026-12-25T19:58:31+00:00",
   "summary": "",
-  "score": 469
+  "score": 472
  },
  {
   "id": "43bbe3d2f1243da8",
@@ -19455,7 +19419,7 @@
   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
   "published": "2026-12-25T23:17:07+00:00",
   "summary": "",
-  "score": 247
+  "score": 252
  },
  {
   "id": "4c240012d94f5c98",
@@ -19464,7 +19428,7 @@
   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
   "published": "2026-12-26T06:21:09+00:00",
   "summary": "",
-  "score": 213
+  "score": 215
  },
  {
   "id": "b22f0f4dfc6cc722",
@@ -19473,7 +19437,7 @@
   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
   "published": "2026-12-26T15:20:23+00:00",
   "summary": "",
-  "score": 259
+  "score": 269
  },
  {
   "id": "8fa88aba7f82266a",
@@ -19482,6 +19446,33 @@
   "url": "https://news.ycombinator.com/item?id=51063238",
   "published": "2026-12-26T16:42:17+00:00",
   "summary": "",
-  "score": 316
+  "score": 336
+ },
+ {
+  "id": "1ac3745ea724d923",
+  "source": "Hacker News",
+  "title": "Full Birch and Swinnerton-Dyer Conjecture",
+  "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+  "published": "2026-12-27T10:10:21+00:00",
+  "summary": "",
+  "score": 85
+ },
+ {
+  "id": "98d6b11e0d4de913",
+  "source": "Hacker News",
+  "title": "Ask HN: What software is made by humans?",
+  "url": "https://news.ycombinator.com/item?id=51073954",
+  "published": "2026-12-27T14:08:15+00:00",
+  "summary": "",
+  "score": 55
+ },
+ {
+  "id": "7ae5d5093d752f77",
+  "source": "Google DeepMind",
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "published": "2026-12-27T14:50:31+00:00",
+  "summary": "",
+  "score": 0
  }
 ]
