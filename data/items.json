@@ -1,14 +1,5 @@
 [
  {
-  "id": "353a978363de204e",
-  "source": "Hacker News",
-  "title": "Show HN: Fleetlayer \u2013 Framework for running many AI agents on multiple machines",
-  "url": "https://fleetlayer.ai/",
-  "published": "2026-11-28T08:37:09+00:00",
-  "summary": "",
-  "score": 36
- },
- {
   "id": "6756fa08646cc466",
   "source": "Hacker News",
   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -14559,7 +14550,7 @@
   "url": "https://news.ycombinator.com/item?id=50957838",
   "published": "2026-12-18T21:51:21+00:00",
   "summary": "",
-  "score": 68
+  "score": 69
  },
  {
   "id": "d2f963af8d6bf8f7",
@@ -14802,7 +14793,7 @@
   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
   "published": "2026-12-20T23:00:07+00:00",
   "summary": "",
-  "score": 588
+  "score": 589
  },
  {
   "id": "a93e991505fd1630",
@@ -15666,7 +15657,7 @@
   "url": "https://openai.com/index/gpt-ada-physics/",
   "published": "2026-12-21T13:56:21+00:00",
   "summary": "",
-  "score": 363
+  "score": 364
  },
  {
   "id": "e337acc79ce4427e",
@@ -15675,7 +15666,7 @@
   "url": "https://openai.com/index/voyager/",
   "published": "2026-12-21T13:58:01+00:00",
   "summary": "",
-  "score": 650
+  "score": 651
  },
  {
   "id": "6c6bf9729b708b2e",
@@ -17583,7 +17574,7 @@
   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
   "published": "2026-12-23T06:40:37+00:00",
   "summary": "",
-  "score": 234
+  "score": 235
  },
  {
   "id": "accfebce9b9418be",
@@ -17763,7 +17754,7 @@
   "url": "https://news.ycombinator.com/item?id=51028704",
   "published": "2026-12-23T20:49:18+00:00",
   "summary": "",
-  "score": 460
+  "score": 461
  },
  {
   "id": "887eb3050ac993b8",
@@ -19374,7 +19365,7 @@
   "url": "https://news.ycombinator.com/item?id=51053043",
   "published": "2026-12-25T19:42:37+00:00",
   "summary": "",
-  "score": 49
+  "score": 51
  },
  {
   "id": "b10eee39ed43a75b",
@@ -19383,7 +19374,7 @@
   "url": "https://news.ycombinator.com/item?id=51053147",
   "published": "2026-12-25T19:53:20+00:00",
   "summary": "",
-  "score": 637
+  "score": 641
  },
  {
   "id": "ed76c0b96ecda009",
@@ -19392,7 +19383,7 @@
   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
   "published": "2026-12-25T19:58:31+00:00",
   "summary": "",
-  "score": 477
+  "score": 479
  },
  {
   "id": "43bbe3d2f1243da8",
@@ -19401,7 +19392,7 @@
   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
   "published": "2026-12-25T23:17:07+00:00",
   "summary": "",
-  "score": 253
+  "score": 254
  },
  {
   "id": "4c240012d94f5c98",
@@ -19410,7 +19401,7 @@
   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
   "published": "2026-12-26T06:21:09+00:00",
   "summary": "",
-  "score": 215
+  "score": 218
  },
  {
   "id": "b22f0f4dfc6cc722",
@@ -19419,7 +19410,7 @@
   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
   "published": "2026-12-26T15:20:23+00:00",
   "summary": "",
-  "score": 275
+  "score": 276
  },
  {
   "id": "8fa88aba7f82266a",
@@ -19428,7 +19419,25 @@
   "url": "https://news.ycombinator.com/item?id=51063238",
   "published": "2026-12-26T16:42:17+00:00",
   "summary": "",
-  "score": 347
+  "score": 353
+ },
+ {
+  "id": "e2858d5283ab1861",
+  "source": "Hacker News",
+  "title": "A C++ compiler that is 40 times faster than GCC",
+  "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/",
+  "published": "2026-12-26T19:01:49+00:00",
+  "summary": "",
+  "score": 31
+ },
+ {
+  "id": "1cb23b769cfbd920",
+  "source": "Hacker News",
+  "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+  "url": "https://github.com/MuhammadSadiyev/zllm",
+  "published": "2026-12-26T20:11:08+00:00",
+  "summary": "",
+  "score": 31
  },
  {
   "id": "1ac3745ea724d923",
@@ -19437,7 +19446,7 @@
   "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
   "published": "2026-12-27T10:10:21+00:00",
   "summary": "",
-  "score": 103
+  "score": 107
  },
  {
   "id": "98d6b11e0d4de913",
@@ -19446,7 +19455,7 @@
   "url": "https://news.ycombinator.com/item?id=51073954",
   "published": "2026-12-27T14:08:15+00:00",
   "summary": "",
-  "score": 58
+  "score": 59
  },
  {
   "id": "7ae5d5093d752f77",
@@ -19465,5 +19474,68 @@
   "published": "2026-12-27T23:05:55+00:00",
   "summary": "",
   "score": 59
+ },
+ {
+  "id": "594b78570a58d7f8",
+  "source": "Hacker News",
+  "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+  "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+  "published": "2026-12-27T23:05:55+00:00",
+  "summary": "",
+  "score": 416
+ },
+ {
+  "id": "2004935c3fac39a8",
+  "source": "Hacker News",
+  "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+  "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+  "published": "2026-12-28T00:07:54+00:00",
+  "summary": "",
+  "score": 151
+ },
+ {
+  "id": "73b3b05399e72be2",
+  "source": "Hacker News",
+  "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+  "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+  "published": "2026-12-28T01:04:18+00:00",
+  "summary": "",
+  "score": 153
+ },
+ {
+  "id": "5837efec41d73713",
+  "source": "Hacker News",
+  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "published": "2026-12-28T02:32:15+00:00",
+  "summary": "",
+  "score": 1503
+ },
+ {
+  "id": "522784e822cb5075",
+  "source": "Hacker News",
+  "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+  "url": "https://news.ycombinator.com/item?id=51080871",
+  "published": "2026-12-28T02:37:09+00:00",
+  "summary": "",
+  "score": 298
+ },
+ {
+  "id": "8c2938359d34c4b0",
+  "source": "Hacker News",
+  "title": "\u2018The elite who are in control do not need to be human,\u2019 says Anthropic engineer",
+  "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
+  "published": "2026-12-28T03:56:36+00:00",
+  "summary": "",
+  "score": 52
+ },
+ {
+  "id": "0d236e150e2e7871",
+  "source": "Hacker News",
+  "title": "Time for Anthropic to Build the Tower",
+  "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+  "published": "2026-12-28T03:57:44+00:00",
+  "summary": "",
+  "score": 56
  }
 ]

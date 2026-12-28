@@ -1,19 +1,99 @@
 {
- "generated": "2026-12-28T00:26:59.810147+00:00",
+ "generated": "2026-12-28T10:39:02.123083+00:00",
  "stories": [
+  {
+   "id": "0d236e150e2e7871",
+   "title": "Time for Anthropic to Build the Tower",
+   "summary": "",
+   "published": "2026-12-28T03:57:44+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+     "published": "2026-12-28T03:57:44+00:00"
+    }
+   ],
+   "score": 3.12
+  },
+  {
+   "id": "8c2938359d34c4b0",
+   "title": "\u2018The elite who are in control do not need to be human,\u2019 says Anthropic engineer",
+   "summary": "",
+   "published": "2026-12-28T03:56:36+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
+     "published": "2026-12-28T03:56:36+00:00"
+    }
+   ],
+   "score": 3.04
+  },
+  {
+   "id": "522784e822cb5075",
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "summary": "",
+   "published": "2026-12-28T02:37:09+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51080871",
+     "published": "2026-12-28T02:37:09+00:00"
+    }
+   ],
+   "score": 7.96
+  },
+  {
+   "id": "5837efec41d73713",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "summary": "",
+   "published": "2026-12-28T02:32:15+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "published": "2026-12-28T02:32:15+00:00"
+    }
+   ],
+   "score": 32.06
+  },
+  {
+   "id": "73b3b05399e72be2",
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "summary": "",
+   "published": "2026-12-28T01:04:18+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+     "published": "2026-12-28T01:04:18+00:00"
+    }
+   ],
+   "score": 5.0600000000000005
+  },
   {
    "id": "ceb892929eaf4e09",
    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
    "summary": "",
-   "published": "2026-12-27T23:05:55+00:00",
+   "published": "2026-12-28T00:07:54+00:00",
    "sources": [
     {
      "name": "Hacker News",
      "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
      "published": "2026-12-27T23:05:55+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+     "published": "2026-12-27T23:05:55+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+     "published": "2026-12-28T00:07:54+00:00"
     }
    ],
-   "score": 3.1799999999999997
+   "score": 18.52
   },
   {
    "id": "7ae5d5093d752f77",
@@ -41,7 +121,7 @@
      "published": "2026-12-27T14:08:15+00:00"
     }
    ],
-   "score": 3.16
+   "score": 3.1799999999999997
   },
   {
    "id": "53b2031ed3417b77",
@@ -65,7 +145,35 @@
      "published": "2026-12-27T10:10:21+00:00"
     }
    ],
-   "score": 17.560000000000002
+   "score": 17.64
+  },
+  {
+   "id": "1cb23b769cfbd920",
+   "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+   "summary": "",
+   "published": "2026-12-26T20:11:08+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/MuhammadSadiyev/zllm",
+     "published": "2026-12-26T20:11:08+00:00"
+    }
+   ],
+   "score": 2.62
+  },
+  {
+   "id": "e2858d5283ab1861",
+   "title": "A C++ compiler that is 40 times faster than GCC",
+   "summary": "",
+   "published": "2026-12-26T19:01:49+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/",
+     "published": "2026-12-26T19:01:49+00:00"
+    }
+   ],
+   "score": 2.62
   },
   {
    "id": "8fa88aba7f82266a",
@@ -79,7 +187,7 @@
      "published": "2026-12-26T16:42:17+00:00"
     }
    ],
-   "score": 8.940000000000001
+   "score": 9.059999999999999
   },
   {
    "id": "b22f0f4dfc6cc722",
@@ -93,7 +201,7 @@
      "published": "2026-12-26T15:20:23+00:00"
     }
    ],
-   "score": 7.5
+   "score": 7.52
   },
   {
    "id": "4c240012d94f5c98",
@@ -107,7 +215,7 @@
      "published": "2026-12-26T06:21:09+00:00"
     }
    ],
-   "score": 6.3
+   "score": 6.36
   },
   {
    "id": "43bbe3d2f1243da8",
@@ -121,7 +229,7 @@
      "published": "2026-12-25T23:17:07+00:00"
     }
    ],
-   "score": 7.06
+   "score": 7.08
   },
   {
    "id": "ed76c0b96ecda009",
@@ -135,7 +243,7 @@
      "published": "2026-12-25T19:58:31+00:00"
     }
    ],
-   "score": 11.54
+   "score": 11.58
   },
   {
    "id": "b10eee39ed43a75b",
@@ -149,7 +257,7 @@
      "published": "2026-12-25T19:53:20+00:00"
     }
    ],
-   "score": 14.74
+   "score": 14.82
   },
   {
    "id": "10f1a0bf5879217a",
@@ -163,7 +271,7 @@
      "published": "2026-12-25T19:42:37+00:00"
     }
    ],
-   "score": 2.98
+   "score": 3.02
   },
   {
    "id": "4f2ac1f041582053",
@@ -2934,7 +3042,7 @@
      "published": "2026-12-23T20:49:18+00:00"
     }
    ],
-   "score": 11.2
+   "score": 11.22
   },
   {
    "id": "a2b4d40c2b165209",
@@ -3239,7 +3347,7 @@
      "published": "2026-12-23T06:40:37+00:00"
     }
    ],
-   "score": 6.68
+   "score": 6.7
   },
   {
    "id": "ef51aa346e280ee9",
@@ -6336,7 +6444,7 @@
      "published": "2026-12-21T13:58:01+00:00"
     }
    ],
-   "score": 15.0
+   "score": 15.02
   },
   {
    "id": "161319e6b534ba7a",
@@ -6355,7 +6463,7 @@
      "published": "2026-12-21T13:56:21+00:00"
     }
    ],
-   "score": 11.26
+   "score": 11.280000000000001
   },
   {
    "id": "bd1888c24de18beb",
@@ -7645,7 +7753,7 @@
      "published": "2026-12-20T23:00:07+00:00"
     }
    ],
-   "score": 13.76
+   "score": 13.78
   },
   {
    "id": "1fb5f51d35397efd",
@@ -7986,7 +8094,7 @@
      "published": "2026-12-18T21:51:21+00:00"
     }
    ],
-   "score": 3.3600000000000003
+   "score": 3.38
   },
   {
    "id": "54092eafef1c44ac",
@@ -27865,20 +27973,6 @@
     }
    ],
    "score": 8.48
-  },
-  {
-   "id": "353a978363de204e",
-   "title": "Show HN: Fleetlayer \u2013 Framework for running many AI agents on multiple machines",
-   "summary": "",
-   "published": "2026-11-28T08:37:09+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://fleetlayer.ai/",
-     "published": "2026-11-28T08:37:09+00:00"
-    }
-   ],
-   "score": 2.7199999999999998
   }
  ]
 }
