@@ -1,23 +1,5 @@
 [
  {
-  "id": "8e49ed977203b2c3",
-  "source": "Hugging Face",
-  "title": "Evaluating agents entirely on the Hub",
-  "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-  "published": "2026-11-28T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "9c5bfbf87766fb29",
-  "source": "Hacker News",
-  "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
-  "url": "https://tesseracted.com/experiments-llm-os/",
-  "published": "2026-11-28T00:16:59+00:00",
-  "summary": "",
-  "score": 41
- },
- {
   "id": "353a978363de204e",
   "source": "Hacker News",
   "title": "Show HN: Fleetlayer \u2013 Framework for running many AI agents on multiple machines",
@@ -14730,7 +14712,7 @@
   "url": "https://news.ycombinator.com/item?id=50968353",
   "published": "2026-12-19T18:29:30+00:00",
   "summary": "",
-  "score": 1893
+  "score": 1894
  },
  {
   "id": "53b2031ed3417b77",
@@ -14757,7 +14739,7 @@
   "url": "https://news.ycombinator.com/item?id=50975131",
   "published": "2026-12-20T09:50:06+00:00",
   "summary": "",
-  "score": 487
+  "score": 488
  },
  {
   "id": "fb54b814ab50558d",
@@ -14766,7 +14748,7 @@
   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
   "published": "2026-12-20T11:13:15+00:00",
   "summary": "",
-  "score": 796
+  "score": 797
  },
  {
   "id": "c42d35410246bad7",
@@ -15693,7 +15675,7 @@
   "url": "https://openai.com/index/voyager/",
   "published": "2026-12-21T13:58:01+00:00",
   "summary": "",
-  "score": 649
+  "score": 650
  },
  {
   "id": "6c6bf9729b708b2e",
@@ -15819,7 +15801,7 @@
   "url": "https://commontraces.org/",
   "published": "2026-12-21T19:52:37+00:00",
   "summary": "",
-  "score": 946
+  "score": 947
  },
  {
   "id": "de838f9bd46e2500",
@@ -15873,7 +15855,7 @@
   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
   "published": "2026-12-22T02:18:16+00:00",
   "summary": "",
-  "score": 1243
+  "score": 1244
  },
  {
   "id": "beabcd4d735eb0f7",
@@ -15882,7 +15864,7 @@
   "url": "https://news.ycombinator.com/item?id=51000903",
   "published": "2026-12-22T02:25:42+00:00",
   "summary": "",
-  "score": 860
+  "score": 861
  },
  {
   "id": "5898df30591fd410",
@@ -16629,7 +16611,7 @@
   "url": "https://news.ycombinator.com/item?id=51002896",
   "published": "2026-12-22T07:21:28+00:00",
   "summary": "",
-  "score": 1416
+  "score": 1417
  },
  {
   "id": "b441cd3bb9720430",
@@ -16638,7 +16620,7 @@
   "url": "https://news.ycombinator.com/item?id=51002983",
   "published": "2026-12-22T07:34:38+00:00",
   "summary": "",
-  "score": 1313
+  "score": 1314
  },
  {
   "id": "064271520ffc18ce",
@@ -17610,7 +17592,7 @@
   "url": "https://news.ycombinator.com/item?id=51020354",
   "published": "2026-12-23T08:57:45+00:00",
   "summary": "",
-  "score": 540
+  "score": 541
  },
  {
   "id": "6c0ddd2485f43fe8",
@@ -17655,7 +17637,7 @@
   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
   "published": "2026-12-23T13:19:20+00:00",
   "summary": "",
-  "score": 604
+  "score": 605
  },
  {
   "id": "caf11fb46704aa2d",
@@ -17772,7 +17754,7 @@
   "url": "https://news.ycombinator.com/item?id=51027707",
   "published": "2026-12-23T19:26:21+00:00",
   "summary": "",
-  "score": 575
+  "score": 576
  },
  {
   "id": "b25b0c7bdc80fdef",
@@ -19392,7 +19374,7 @@
   "url": "https://news.ycombinator.com/item?id=51053043",
   "published": "2026-12-25T19:42:37+00:00",
   "summary": "",
-  "score": 48
+  "score": 49
  },
  {
   "id": "b10eee39ed43a75b",
@@ -19401,7 +19383,7 @@
   "url": "https://news.ycombinator.com/item?id=51053147",
   "published": "2026-12-25T19:53:20+00:00",
   "summary": "",
-  "score": 633
+  "score": 637
  },
  {
   "id": "ed76c0b96ecda009",
@@ -19410,7 +19392,7 @@
   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
   "published": "2026-12-25T19:58:31+00:00",
   "summary": "",
-  "score": 472
+  "score": 477
  },
  {
   "id": "43bbe3d2f1243da8",
@@ -19419,7 +19401,7 @@
   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
   "published": "2026-12-25T23:17:07+00:00",
   "summary": "",
-  "score": 252
+  "score": 253
  },
  {
   "id": "4c240012d94f5c98",
@@ -19437,7 +19419,7 @@
   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
   "published": "2026-12-26T15:20:23+00:00",
   "summary": "",
-  "score": 269
+  "score": 275
  },
  {
   "id": "8fa88aba7f82266a",
@@ -19446,7 +19428,7 @@
   "url": "https://news.ycombinator.com/item?id=51063238",
   "published": "2026-12-26T16:42:17+00:00",
   "summary": "",
-  "score": 336
+  "score": 347
  },
  {
   "id": "1ac3745ea724d923",
@@ -19455,7 +19437,7 @@
   "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
   "published": "2026-12-27T10:10:21+00:00",
   "summary": "",
-  "score": 85
+  "score": 103
  },
  {
   "id": "98d6b11e0d4de913",
@@ -19464,7 +19446,7 @@
   "url": "https://news.ycombinator.com/item?id=51073954",
   "published": "2026-12-27T14:08:15+00:00",
   "summary": "",
-  "score": 55
+  "score": 58
  },
  {
   "id": "7ae5d5093d752f77",
@@ -19474,5 +19456,14 @@
   "published": "2026-12-27T14:50:31+00:00",
   "summary": "",
   "score": 0
+ },
+ {
+  "id": "ceb892929eaf4e09",
+  "source": "Hacker News",
+  "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+  "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+  "published": "2026-12-27T23:05:55+00:00",
+  "summary": "",
+  "score": 59
  }
 ]

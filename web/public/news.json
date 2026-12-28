@@ -1,6 +1,20 @@
 {
- "generated": "2026-12-27T19:19:11.534952+00:00",
+ "generated": "2026-12-28T00:26:59.810147+00:00",
  "stories": [
+  {
+   "id": "ceb892929eaf4e09",
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "summary": "",
+   "published": "2026-12-27T23:05:55+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+     "published": "2026-12-27T23:05:55+00:00"
+    }
+   ],
+   "score": 3.1799999999999997
+  },
   {
    "id": "7ae5d5093d752f77",
    "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -27,7 +41,7 @@
      "published": "2026-12-27T14:08:15+00:00"
     }
    ],
-   "score": 3.1
+   "score": 3.16
   },
   {
    "id": "53b2031ed3417b77",
@@ -51,7 +65,7 @@
      "published": "2026-12-27T10:10:21+00:00"
     }
    ],
-   "score": 17.2
+   "score": 17.560000000000002
   },
   {
    "id": "8fa88aba7f82266a",
@@ -65,7 +79,7 @@
      "published": "2026-12-26T16:42:17+00:00"
     }
    ],
-   "score": 8.719999999999999
+   "score": 8.940000000000001
   },
   {
    "id": "b22f0f4dfc6cc722",
@@ -79,7 +93,7 @@
      "published": "2026-12-26T15:20:23+00:00"
     }
    ],
-   "score": 7.38
+   "score": 7.5
   },
   {
    "id": "4c240012d94f5c98",
@@ -107,7 +121,7 @@
      "published": "2026-12-25T23:17:07+00:00"
     }
    ],
-   "score": 7.04
+   "score": 7.06
   },
   {
    "id": "ed76c0b96ecda009",
@@ -121,7 +135,7 @@
      "published": "2026-12-25T19:58:31+00:00"
     }
    ],
-   "score": 11.44
+   "score": 11.54
   },
   {
    "id": "b10eee39ed43a75b",
@@ -135,7 +149,7 @@
      "published": "2026-12-25T19:53:20+00:00"
     }
    ],
-   "score": 14.66
+   "score": 14.74
   },
   {
    "id": "10f1a0bf5879217a",
@@ -149,7 +163,7 @@
      "published": "2026-12-25T19:42:37+00:00"
     }
    ],
-   "score": 2.96
+   "score": 2.98
   },
   {
    "id": "4f2ac1f041582053",
@@ -2934,7 +2948,7 @@
      "published": "2026-12-23T19:26:21+00:00"
     }
    ],
-   "score": 13.5
+   "score": 13.52
   },
   {
    "id": "67b74b64a53e3a34",
@@ -3121,7 +3135,7 @@
      "published": "2026-12-23T13:19:20+00:00"
     }
    ],
-   "score": 14.08
+   "score": 14.1
   },
   {
    "id": "a034944dd9a6b9c7",
@@ -3211,7 +3225,7 @@
      "published": "2026-12-23T08:57:45+00:00"
     }
    ],
-   "score": 12.8
+   "score": 12.82
   },
   {
    "id": "921f33a44e667ab4",
@@ -4702,7 +4716,7 @@
      "published": "2026-12-22T07:34:38+00:00"
     }
    ],
-   "score": 28.26
+   "score": 28.28
   },
   {
    "id": "4df21df891e249af",
@@ -4716,7 +4730,7 @@
      "published": "2026-12-22T07:21:28+00:00"
     }
    ],
-   "score": 30.32
+   "score": 30.34
   },
   {
    "id": "1f92d945aa9ebb6d",
@@ -6042,7 +6056,7 @@
      "published": "2026-12-22T02:25:42+00:00"
     }
    ],
-   "score": 19.2
+   "score": 19.22
   },
   {
    "id": "139e0500aea2892f",
@@ -6056,7 +6070,7 @@
      "published": "2026-12-22T02:18:16+00:00"
     }
    ],
-   "score": 26.86
+   "score": 26.88
   },
   {
    "id": "12229b52f80f81a9",
@@ -6140,7 +6154,7 @@
      "published": "2026-12-21T19:52:37+00:00"
     }
    ],
-   "score": 20.92
+   "score": 20.94
   },
   {
    "id": "945597f48594e545",
@@ -6322,7 +6336,7 @@
      "published": "2026-12-21T13:58:01+00:00"
     }
    ],
-   "score": 14.98
+   "score": 15.0
   },
   {
    "id": "161319e6b534ba7a",
@@ -7715,7 +7729,7 @@
      "published": "2026-12-20T11:13:15+00:00"
     }
    ],
-   "score": 17.92
+   "score": 17.939999999999998
   },
   {
    "id": "d8bb5bc31996eba1",
@@ -7729,7 +7743,7 @@
      "published": "2026-12-20T09:50:06+00:00"
     }
    ],
-   "score": 11.74
+   "score": 11.76
   },
   {
    "id": "dbac23fc743de97b",
@@ -7743,7 +7757,7 @@
      "published": "2026-12-19T18:29:30+00:00"
     }
    ],
-   "score": 39.86
+   "score": 39.88
   },
   {
    "id": "2c39a11c4d8d5249",
@@ -27865,34 +27879,6 @@
     }
    ],
    "score": 2.7199999999999998
-  },
-  {
-   "id": "9c5bfbf87766fb29",
-   "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
-   "summary": "",
-   "published": "2026-11-28T00:16:59+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://tesseracted.com/experiments-llm-os/",
-     "published": "2026-11-28T00:16:59+00:00"
-    }
-   ],
-   "score": 2.82
-  },
-  {
-   "id": "8e49ed977203b2c3",
-   "title": "Evaluating agents entirely on the Hub",
-   "summary": "",
-   "published": "2026-11-28T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-     "published": "2026-11-28T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
   }
  ]
 }
