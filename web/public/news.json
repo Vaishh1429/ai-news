@@ -1,6 +1,160 @@
 {
- "generated": "2026-12-28T10:39:02.123083+00:00",
+ "generated": "2026-12-28T21:50:19.387374+00:00",
  "stories": [
+  {
+   "id": "1ade9793ca892de8",
+   "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+   "summary": "",
+   "published": "2026-12-28T20:39:24+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+     "published": "2026-12-28T20:39:24+00:00"
+    }
+   ],
+   "score": 2.86
+  },
+  {
+   "id": "555a67047e05af7f",
+   "title": "Tell HN: I am still not convinced",
+   "summary": "",
+   "published": "2026-12-28T19:28:44+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51092820",
+     "published": "2026-12-28T19:28:44+00:00"
+    }
+   ],
+   "score": 6.18
+  },
+  {
+   "id": "395610435555f54b",
+   "title": "Why is everyone excited to be unemployed?",
+   "summary": "",
+   "published": "2026-12-28T18:39:27+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://foal.neocities.org/post/llm_programming",
+     "published": "2026-12-28T18:39:27+00:00"
+    }
+   ],
+   "score": 3.3200000000000003
+  },
+  {
+   "id": "9077f78836cda0a3",
+   "title": "Doomerism is more exhausting than AI",
+   "summary": "",
+   "published": "2026-12-28T16:29:37+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51089986",
+     "published": "2026-12-28T16:29:37+00:00"
+    }
+   ],
+   "score": 3.2199999999999998
+  },
+  {
+   "id": "4489be778a72fadf",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+   "published": "2026-12-28T16:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+     "published": "2026-12-28T16:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "15b7a4e9afcab762",
+   "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
+   "published": "2026-12-28T15:13:10+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "published": "2026-12-28T15:13:10+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "a24939665b5636bd",
+   "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+   "summary": "",
+   "published": "2026-12-28T14:30:45+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51088098",
+     "published": "2026-12-28T14:30:45+00:00"
+    }
+   ],
+   "score": 2.9
+  },
+  {
+   "id": "a996544897333d40",
+   "title": "I\u2019m ready to hand my inbox over to AI",
+   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day.",
+   "published": "2026-12-28T13:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+     "published": "2026-12-28T13:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "b5ded3646b579c03",
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "summary": "",
+   "published": "2026-12-28T12:36:17+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+     "published": "2026-12-28T12:36:17+00:00"
+    }
+   ],
+   "score": 33.8
+  },
+  {
+   "id": "ceb80ababb200ff3",
+   "title": "The year AI broke our faith in the written world",
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models.",
+   "published": "2026-12-28T12:30:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+     "published": "2026-12-28T12:30:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "24aa254149a06849",
+   "title": "The AI race to where?",
+   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [\u2026]",
+   "published": "2026-12-28T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+     "published": "2026-12-28T12:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
   {
    "id": "0d236e150e2e7871",
    "title": "Time for Anthropic to Build the Tower",
@@ -13,7 +167,7 @@
      "published": "2026-12-28T03:57:44+00:00"
     }
    ],
-   "score": 3.12
+   "score": 3.2
   },
   {
    "id": "8c2938359d34c4b0",
@@ -27,7 +181,7 @@
      "published": "2026-12-28T03:56:36+00:00"
     }
    ],
-   "score": 3.04
+   "score": 3.1799999999999997
   },
   {
    "id": "522784e822cb5075",
@@ -41,7 +195,7 @@
      "published": "2026-12-28T02:37:09+00:00"
     }
    ],
-   "score": 7.96
+   "score": 8.66
   },
   {
    "id": "5837efec41d73713",
@@ -55,7 +209,7 @@
      "published": "2026-12-28T02:32:15+00:00"
     }
    ],
-   "score": 32.06
+   "score": 55.98
   },
   {
    "id": "73b3b05399e72be2",
@@ -69,7 +223,7 @@
      "published": "2026-12-28T01:04:18+00:00"
     }
    ],
-   "score": 5.0600000000000005
+   "score": 5.140000000000001
   },
   {
    "id": "ceb892929eaf4e09",
@@ -93,7 +247,7 @@
      "published": "2026-12-28T00:07:54+00:00"
     }
    ],
-   "score": 18.52
+   "score": 21.82
   },
   {
    "id": "7ae5d5093d752f77",
@@ -187,7 +341,7 @@
      "published": "2026-12-26T16:42:17+00:00"
     }
    ],
-   "score": 9.059999999999999
+   "score": 9.14
   },
   {
    "id": "b22f0f4dfc6cc722",
@@ -201,7 +355,7 @@
      "published": "2026-12-26T15:20:23+00:00"
     }
    ],
-   "score": 7.52
+   "score": 7.56
   },
   {
    "id": "4c240012d94f5c98",
@@ -257,7 +411,7 @@
      "published": "2026-12-25T19:53:20+00:00"
     }
    ],
-   "score": 14.82
+   "score": 14.96
   },
   {
    "id": "10f1a0bf5879217a",
@@ -3042,7 +3196,7 @@
      "published": "2026-12-23T20:49:18+00:00"
     }
    ],
-   "score": 11.22
+   "score": 11.3
   },
   {
    "id": "a2b4d40c2b165209",
@@ -3056,7 +3210,7 @@
      "published": "2026-12-23T19:26:21+00:00"
     }
    ],
-   "score": 13.52
+   "score": 13.54
   },
   {
    "id": "67b74b64a53e3a34",
@@ -3347,7 +3501,7 @@
      "published": "2026-12-23T06:40:37+00:00"
     }
    ],
-   "score": 6.7
+   "score": 6.74
   },
   {
    "id": "ef51aa346e280ee9",
@@ -4586,7 +4740,7 @@
      "published": "2026-12-22T21:57:43+00:00"
     }
    ],
-   "score": 4.68
+   "score": 4.7
   },
   {
    "id": "a721a295ca1ede2d",
@@ -4796,7 +4950,7 @@
      "published": "2026-12-22T08:44:37+00:00"
     }
    ],
-   "score": 2.96
+   "score": 2.98
   },
   {
    "id": "064271520ffc18ce",
@@ -6150,7 +6304,7 @@
      "published": "2026-12-22T02:39:45+00:00"
     }
    ],
-   "score": 4.7
+   "score": 4.720000000000001
   },
   {
    "id": "beabcd4d735eb0f7",
@@ -6262,7 +6416,7 @@
      "published": "2026-12-21T19:52:37+00:00"
     }
    ],
-   "score": 20.94
+   "score": 20.96
   },
   {
    "id": "945597f48594e545",
@@ -7851,7 +8005,7 @@
      "published": "2026-12-20T09:50:06+00:00"
     }
    ],
-   "score": 11.76
+   "score": 11.78
   },
   {
    "id": "dbac23fc743de97b",
@@ -8094,7 +8248,7 @@
      "published": "2026-12-18T21:51:21+00:00"
     }
    ],
-   "score": 3.38
+   "score": 3.42
   },
   {
    "id": "54092eafef1c44ac",
@@ -27903,76 +28057,6 @@
     }
    ],
    "score": 2.64
-  },
-  {
-   "id": "5b95cfe597097d40",
-   "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-   "summary": "",
-   "published": "2026-11-28T20:26:46+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-     "published": "2026-11-28T20:26:46+00:00"
-    }
-   ],
-   "score": 5.52
-  },
-  {
-   "id": "b48e4b0df7f3aa26",
-   "title": "Show HN: I made a tiny live replica of SFO",
-   "summary": "",
-   "published": "2026-11-28T20:19:37+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://tinysfo.com/",
-     "published": "2026-11-28T20:19:37+00:00"
-    }
-   ],
-   "score": 14.76
-  },
-  {
-   "id": "bd10cfb9fbf65128",
-   "title": "\"This message has been on the screen for almost two hours now.\"",
-   "summary": "",
-   "published": "2026-11-28T18:57:47+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-     "published": "2026-11-28T18:57:47+00:00"
-    }
-   ],
-   "score": 8.8
-  },
-  {
-   "id": "73f44d865de34c8b",
-   "title": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken",
-   "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool.",
-   "published": "2026-11-28T18:54:58+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-     "published": "2026-11-28T18:54:58+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "6756fa08646cc466",
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "summary": "",
-   "published": "2026-11-28T11:57:04+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-     "published": "2026-11-28T11:57:04+00:00"
-    }
-   ],
-   "score": 8.48
   }
  ]
 }

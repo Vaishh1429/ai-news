@@ -1,50 +1,5 @@
 [
  {
-  "id": "6756fa08646cc466",
-  "source": "Hacker News",
-  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-  "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-  "published": "2026-11-28T11:57:04+00:00",
-  "summary": "",
-  "score": 324
- },
- {
-  "id": "73f44d865de34c8b",
-  "source": "The Verge AI",
-  "title": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken",
-  "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-  "published": "2026-11-28T18:54:58+00:00",
-  "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool.",
-  "score": 0
- },
- {
-  "id": "bd10cfb9fbf65128",
-  "source": "Hacker News",
-  "title": "\"This message has been on the screen for almost two hours now.\"",
-  "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-  "published": "2026-11-28T18:57:47+00:00",
-  "summary": "",
-  "score": 340
- },
- {
-  "id": "b48e4b0df7f3aa26",
-  "source": "Hacker News",
-  "title": "Show HN: I made a tiny live replica of SFO",
-  "url": "https://tinysfo.com/",
-  "published": "2026-11-28T20:19:37+00:00",
-  "summary": "",
-  "score": 638
- },
- {
-  "id": "5b95cfe597097d40",
-  "source": "Hacker News",
-  "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-  "published": "2026-11-28T20:26:46+00:00",
-  "summary": "",
-  "score": 176
- },
- {
   "id": "407b7ee416333d0f",
   "source": "Hacker News",
   "title": "Show HN: WebBrain \u2013 Open-source browser agent for local LLMs (Ollama, llama.cpp)",
@@ -14550,7 +14505,7 @@
   "url": "https://news.ycombinator.com/item?id=50957838",
   "published": "2026-12-18T21:51:21+00:00",
   "summary": "",
-  "score": 69
+  "score": 71
  },
  {
   "id": "d2f963af8d6bf8f7",
@@ -14730,7 +14685,7 @@
   "url": "https://news.ycombinator.com/item?id=50975131",
   "published": "2026-12-20T09:50:06+00:00",
   "summary": "",
-  "score": 488
+  "score": 489
  },
  {
   "id": "fb54b814ab50558d",
@@ -15792,7 +15747,7 @@
   "url": "https://commontraces.org/",
   "published": "2026-12-21T19:52:37+00:00",
   "summary": "",
-  "score": 947
+  "score": 948
  },
  {
   "id": "de838f9bd46e2500",
@@ -15864,7 +15819,7 @@
   "url": "https://www.beautifulpublicdata.com/places-renamed/",
   "published": "2026-12-22T02:39:45+00:00",
   "summary": "",
-  "score": 135
+  "score": 136
  },
  {
   "id": "c12ab7ef3fb341e1",
@@ -16629,7 +16584,7 @@
   "url": "https://news.ycombinator.com/item?id=51003559",
   "published": "2026-12-22T08:44:37+00:00",
   "summary": "",
-  "score": 48
+  "score": 49
  },
  {
   "id": "454545459dcac2b5",
@@ -16782,7 +16737,7 @@
   "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
   "published": "2026-12-22T21:57:43+00:00",
   "summary": "",
-  "score": 134
+  "score": 135
  },
  {
   "id": "589d91e60ecd1eb6",
@@ -17574,7 +17529,7 @@
   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
   "published": "2026-12-23T06:40:37+00:00",
   "summary": "",
-  "score": 235
+  "score": 237
  },
  {
   "id": "accfebce9b9418be",
@@ -17745,7 +17700,7 @@
   "url": "https://news.ycombinator.com/item?id=51027707",
   "published": "2026-12-23T19:26:21+00:00",
   "summary": "",
-  "score": 576
+  "score": 577
  },
  {
   "id": "b25b0c7bdc80fdef",
@@ -17754,7 +17709,7 @@
   "url": "https://news.ycombinator.com/item?id=51028704",
   "published": "2026-12-23T20:49:18+00:00",
   "summary": "",
-  "score": 461
+  "score": 465
  },
  {
   "id": "887eb3050ac993b8",
@@ -19374,7 +19329,7 @@
   "url": "https://news.ycombinator.com/item?id=51053147",
   "published": "2026-12-25T19:53:20+00:00",
   "summary": "",
-  "score": 641
+  "score": 648
  },
  {
   "id": "ed76c0b96ecda009",
@@ -19410,7 +19365,7 @@
   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
   "published": "2026-12-26T15:20:23+00:00",
   "summary": "",
-  "score": 276
+  "score": 278
  },
  {
   "id": "8fa88aba7f82266a",
@@ -19419,7 +19374,7 @@
   "url": "https://news.ycombinator.com/item?id=51063238",
   "published": "2026-12-26T16:42:17+00:00",
   "summary": "",
-  "score": 353
+  "score": 357
  },
  {
   "id": "e2858d5283ab1861",
@@ -19482,7 +19437,7 @@
   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
   "published": "2026-12-27T23:05:55+00:00",
   "summary": "",
-  "score": 416
+  "score": 578
  },
  {
   "id": "2004935c3fac39a8",
@@ -19491,7 +19446,7 @@
   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
   "published": "2026-12-28T00:07:54+00:00",
   "summary": "",
-  "score": 151
+  "score": 154
  },
  {
   "id": "73b3b05399e72be2",
@@ -19500,7 +19455,7 @@
   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
   "published": "2026-12-28T01:04:18+00:00",
   "summary": "",
-  "score": 153
+  "score": 157
  },
  {
   "id": "5837efec41d73713",
@@ -19509,7 +19464,7 @@
   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
   "published": "2026-12-28T02:32:15+00:00",
   "summary": "",
-  "score": 1503
+  "score": 2699
  },
  {
   "id": "522784e822cb5075",
@@ -19518,7 +19473,7 @@
   "url": "https://news.ycombinator.com/item?id=51080871",
   "published": "2026-12-28T02:37:09+00:00",
   "summary": "",
-  "score": 298
+  "score": 333
  },
  {
   "id": "8c2938359d34c4b0",
@@ -19527,7 +19482,7 @@
   "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
   "published": "2026-12-28T03:56:36+00:00",
   "summary": "",
-  "score": 52
+  "score": 59
  },
  {
   "id": "0d236e150e2e7871",
@@ -19536,6 +19491,105 @@
   "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
   "published": "2026-12-28T03:57:44+00:00",
   "summary": "",
-  "score": 56
+  "score": 60
+ },
+ {
+  "id": "24aa254149a06849",
+  "source": "The Verge AI",
+  "title": "The AI race to where?",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+  "published": "2026-12-28T12:00:00+00:00",
+  "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "ceb80ababb200ff3",
+  "source": "The Verge AI",
+  "title": "The year AI broke our faith in the written world",
+  "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+  "published": "2026-12-28T12:30:00+00:00",
+  "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models.",
+  "score": 0
+ },
+ {
+  "id": "b5ded3646b579c03",
+  "source": "Hacker News",
+  "title": "Anthropic is stealing researchers' work and banning their accounts?",
+  "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+  "published": "2026-12-28T12:36:17+00:00",
+  "summary": "",
+  "score": 1590
+ },
+ {
+  "id": "a996544897333d40",
+  "source": "The Verge AI",
+  "title": "I\u2019m ready to hand my inbox over to AI",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+  "published": "2026-12-28T13:00:00+00:00",
+  "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day.",
+  "score": 0
+ },
+ {
+  "id": "a24939665b5636bd",
+  "source": "Hacker News",
+  "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+  "url": "https://news.ycombinator.com/item?id=51088098",
+  "published": "2026-12-28T14:30:45+00:00",
+  "summary": "",
+  "score": 45
+ },
+ {
+  "id": "15b7a4e9afcab762",
+  "source": "The Verge AI",
+  "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "published": "2026-12-28T15:13:10+00:00",
+  "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "4489be778a72fadf",
+  "source": "Google AI",
+  "title": "6 ways to stick to your 2027 resolutions with Search",
+  "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+  "published": "2026-12-28T16:00:00+00:00",
+  "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+  "score": 0
+ },
+ {
+  "id": "9077f78836cda0a3",
+  "source": "Hacker News",
+  "title": "Doomerism is more exhausting than AI",
+  "url": "https://news.ycombinator.com/item?id=51089986",
+  "published": "2026-12-28T16:29:37+00:00",
+  "summary": "",
+  "score": 61
+ },
+ {
+  "id": "395610435555f54b",
+  "source": "Hacker News",
+  "title": "Why is everyone excited to be unemployed?",
+  "url": "https://foal.neocities.org/post/llm_programming",
+  "published": "2026-12-28T18:39:27+00:00",
+  "summary": "",
+  "score": 66
+ },
+ {
+  "id": "555a67047e05af7f",
+  "source": "Hacker News",
+  "title": "Tell HN: I am still not convinced",
+  "url": "https://news.ycombinator.com/item?id=51092820",
+  "published": "2026-12-28T19:28:44+00:00",
+  "summary": "",
+  "score": 209
+ },
+ {
+  "id": "1ade9793ca892de8",
+  "source": "Hacker News",
+  "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+  "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+  "published": "2026-12-28T20:39:24+00:00",
+  "summary": "",
+  "score": 43
  }
 ]
