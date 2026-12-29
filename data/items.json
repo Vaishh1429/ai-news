@@ -1,23 +1,5 @@
 [
  {
-  "id": "407b7ee416333d0f",
-  "source": "Hacker News",
-  "title": "Show HN: WebBrain \u2013 Open-source browser agent for local LLMs (Ollama, llama.cpp)",
-  "url": "https://github.com/webbrain-one/webbrain",
-  "published": "2026-11-29T02:52:45+00:00",
-  "summary": "",
-  "score": 32
- },
- {
-  "id": "3168a8b0e795a1c5",
-  "source": "Hacker News",
-  "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
-  "url": "https://news.ycombinator.com/item?id=50685061",
-  "published": "2026-11-29T04:43:45+00:00",
-  "summary": "",
-  "score": 45
- },
- {
   "id": "abb9f28457f67533",
   "source": "Hacker News",
   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
@@ -19329,7 +19311,7 @@
   "url": "https://news.ycombinator.com/item?id=51053147",
   "published": "2026-12-25T19:53:20+00:00",
   "summary": "",
-  "score": 648
+  "score": 649
  },
  {
   "id": "ed76c0b96ecda009",
@@ -19338,7 +19320,7 @@
   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
   "published": "2026-12-25T19:58:31+00:00",
   "summary": "",
-  "score": 479
+  "score": 480
  },
  {
   "id": "43bbe3d2f1243da8",
@@ -19356,7 +19338,7 @@
   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
   "published": "2026-12-26T06:21:09+00:00",
   "summary": "",
-  "score": 218
+  "score": 219
  },
  {
   "id": "b22f0f4dfc6cc722",
@@ -19374,7 +19356,7 @@
   "url": "https://news.ycombinator.com/item?id=51063238",
   "published": "2026-12-26T16:42:17+00:00",
   "summary": "",
-  "score": 357
+  "score": 358
  },
  {
   "id": "e2858d5283ab1861",
@@ -19383,7 +19365,7 @@
   "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/",
   "published": "2026-12-26T19:01:49+00:00",
   "summary": "",
-  "score": 31
+  "score": 32
  },
  {
   "id": "1cb23b769cfbd920",
@@ -19410,7 +19392,7 @@
   "url": "https://news.ycombinator.com/item?id=51073954",
   "published": "2026-12-27T14:08:15+00:00",
   "summary": "",
-  "score": 59
+  "score": 61
  },
  {
   "id": "7ae5d5093d752f77",
@@ -19437,7 +19419,7 @@
   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
   "published": "2026-12-27T23:05:55+00:00",
   "summary": "",
-  "score": 578
+  "score": 607
  },
  {
   "id": "2004935c3fac39a8",
@@ -19446,7 +19428,7 @@
   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
   "published": "2026-12-28T00:07:54+00:00",
   "summary": "",
-  "score": 154
+  "score": 156
  },
  {
   "id": "73b3b05399e72be2",
@@ -19455,7 +19437,7 @@
   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
   "published": "2026-12-28T01:04:18+00:00",
   "summary": "",
-  "score": 157
+  "score": 159
  },
  {
   "id": "5837efec41d73713",
@@ -19464,7 +19446,7 @@
   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
   "published": "2026-12-28T02:32:15+00:00",
   "summary": "",
-  "score": 2699
+  "score": 2971
  },
  {
   "id": "522784e822cb5075",
@@ -19473,7 +19455,7 @@
   "url": "https://news.ycombinator.com/item?id=51080871",
   "published": "2026-12-28T02:37:09+00:00",
   "summary": "",
-  "score": 333
+  "score": 337
  },
  {
   "id": "8c2938359d34c4b0",
@@ -19518,7 +19500,7 @@
   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
   "published": "2026-12-28T12:36:17+00:00",
   "summary": "",
-  "score": 1590
+  "score": 1933
  },
  {
   "id": "a996544897333d40",
@@ -19536,7 +19518,7 @@
   "url": "https://news.ycombinator.com/item?id=51088098",
   "published": "2026-12-28T14:30:45+00:00",
   "summary": "",
-  "score": 45
+  "score": 66
  },
  {
   "id": "15b7a4e9afcab762",
@@ -19563,7 +19545,7 @@
   "url": "https://news.ycombinator.com/item?id=51089986",
   "published": "2026-12-28T16:29:37+00:00",
   "summary": "",
-  "score": 61
+  "score": 62
  },
  {
   "id": "395610435555f54b",
@@ -19572,7 +19554,7 @@
   "url": "https://foal.neocities.org/post/llm_programming",
   "published": "2026-12-28T18:39:27+00:00",
   "summary": "",
-  "score": 66
+  "score": 77
  },
  {
   "id": "555a67047e05af7f",
@@ -19581,15 +19563,33 @@
   "url": "https://news.ycombinator.com/item?id=51092820",
   "published": "2026-12-28T19:28:44+00:00",
   "summary": "",
-  "score": 209
+  "score": 275
+ },
+ {
+  "id": "c47fdff204bd3463",
+  "source": "Hacker News",
+  "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+  "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+  "published": "2026-12-28T20:15:36+00:00",
+  "summary": "",
+  "score": 34
  },
  {
   "id": "1ade9793ca892de8",
   "source": "Hacker News",
-  "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+  "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
   "url": "https://lamaterial.com/p/x2-six-flags-investigation",
   "published": "2026-12-28T20:39:24+00:00",
   "summary": "",
-  "score": 43
+  "score": 123
+ },
+ {
+  "id": "92c771ae9b48a732",
+  "source": "Hacker News",
+  "title": "Fraude \u2013 Anthropic Wall of Shame",
+  "url": "https://edison-land.github.io/fraude/?lang=en",
+  "published": "2026-12-28T20:39:57+00:00",
+  "summary": "",
+  "score": 467
  }
 ]

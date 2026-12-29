@@ -1,9 +1,23 @@
 {
- "generated": "2026-12-28T21:50:19.387374+00:00",
+ "generated": "2026-12-29T05:21:26.403691+00:00",
  "stories": [
   {
+   "id": "92c771ae9b48a732",
+   "title": "Fraude \u2013 Anthropic Wall of Shame",
+   "summary": "",
+   "published": "2026-12-28T20:39:57+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://edison-land.github.io/fraude/?lang=en",
+     "published": "2026-12-28T20:39:57+00:00"
+    }
+   ],
+   "score": 11.34
+  },
+  {
    "id": "1ade9793ca892de8",
-   "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+   "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
    "summary": "",
    "published": "2026-12-28T20:39:24+00:00",
    "sources": [
@@ -13,7 +27,21 @@
      "published": "2026-12-28T20:39:24+00:00"
     }
    ],
-   "score": 2.86
+   "score": 4.46
+  },
+  {
+   "id": "c47fdff204bd3463",
+   "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+   "summary": "",
+   "published": "2026-12-28T20:15:36+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+     "published": "2026-12-28T20:15:36+00:00"
+    }
+   ],
+   "score": 2.68
   },
   {
    "id": "555a67047e05af7f",
@@ -27,7 +55,7 @@
      "published": "2026-12-28T19:28:44+00:00"
     }
    ],
-   "score": 6.18
+   "score": 7.5
   },
   {
    "id": "395610435555f54b",
@@ -41,7 +69,7 @@
      "published": "2026-12-28T18:39:27+00:00"
     }
    ],
-   "score": 3.3200000000000003
+   "score": 3.54
   },
   {
    "id": "9077f78836cda0a3",
@@ -55,7 +83,7 @@
      "published": "2026-12-28T16:29:37+00:00"
     }
    ],
-   "score": 3.2199999999999998
+   "score": 3.24
   },
   {
    "id": "4489be778a72fadf",
@@ -97,7 +125,7 @@
      "published": "2026-12-28T14:30:45+00:00"
     }
    ],
-   "score": 2.9
+   "score": 3.3200000000000003
   },
   {
    "id": "a996544897333d40",
@@ -125,7 +153,7 @@
      "published": "2026-12-28T12:36:17+00:00"
     }
    ],
-   "score": 33.8
+   "score": 40.66
   },
   {
    "id": "ceb80ababb200ff3",
@@ -195,7 +223,7 @@
      "published": "2026-12-28T02:37:09+00:00"
     }
    ],
-   "score": 8.66
+   "score": 8.74
   },
   {
    "id": "5837efec41d73713",
@@ -209,7 +237,7 @@
      "published": "2026-12-28T02:32:15+00:00"
     }
    ],
-   "score": 55.98
+   "score": 61.42
   },
   {
    "id": "73b3b05399e72be2",
@@ -223,7 +251,7 @@
      "published": "2026-12-28T01:04:18+00:00"
     }
    ],
-   "score": 5.140000000000001
+   "score": 5.18
   },
   {
    "id": "ceb892929eaf4e09",
@@ -247,7 +275,7 @@
      "published": "2026-12-28T00:07:54+00:00"
     }
    ],
-   "score": 21.82
+   "score": 22.44
   },
   {
    "id": "7ae5d5093d752f77",
@@ -275,7 +303,7 @@
      "published": "2026-12-27T14:08:15+00:00"
     }
    ],
-   "score": 3.1799999999999997
+   "score": 3.2199999999999998
   },
   {
    "id": "53b2031ed3417b77",
@@ -327,7 +355,7 @@
      "published": "2026-12-26T19:01:49+00:00"
     }
    ],
-   "score": 2.62
+   "score": 2.64
   },
   {
    "id": "8fa88aba7f82266a",
@@ -341,7 +369,7 @@
      "published": "2026-12-26T16:42:17+00:00"
     }
    ],
-   "score": 9.14
+   "score": 9.16
   },
   {
    "id": "b22f0f4dfc6cc722",
@@ -369,7 +397,7 @@
      "published": "2026-12-26T06:21:09+00:00"
     }
    ],
-   "score": 6.36
+   "score": 6.38
   },
   {
    "id": "43bbe3d2f1243da8",
@@ -397,7 +425,7 @@
      "published": "2026-12-25T19:58:31+00:00"
     }
    ],
-   "score": 11.58
+   "score": 11.6
   },
   {
    "id": "b10eee39ed43a75b",
@@ -411,7 +439,7 @@
      "published": "2026-12-25T19:53:20+00:00"
     }
    ],
-   "score": 14.96
+   "score": 14.98
   },
   {
    "id": "10f1a0bf5879217a",
@@ -28029,34 +28057,6 @@
     }
    ],
    "score": 7.12
-  },
-  {
-   "id": "3168a8b0e795a1c5",
-   "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
-   "summary": "",
-   "published": "2026-11-29T04:43:45+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50685061",
-     "published": "2026-11-29T04:43:45+00:00"
-    }
-   ],
-   "score": 2.9
-  },
-  {
-   "id": "407b7ee416333d0f",
-   "title": "Show HN: WebBrain \u2013 Open-source browser agent for local LLMs (Ollama, llama.cpp)",
-   "summary": "",
-   "published": "2026-11-29T02:52:45+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/webbrain-one/webbrain",
-     "published": "2026-11-29T02:52:45+00:00"
-    }
-   ],
-   "score": 2.64
   }
  ]
 }
