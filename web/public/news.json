@@ -1,6 +1,123 @@
 {
- "generated": "2026-12-29T14:16:20.218241+00:00",
+ "generated": "2026-12-29T21:40:15.937061+00:00",
  "stories": [
+  {
+   "id": "123f8b6c96a2cf3a",
+   "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "summary": "",
+   "published": "2026-12-29T20:40:52+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51109643",
+     "published": "2026-12-29T20:40:52+00:00"
+    }
+   ],
+   "score": 2.94
+  },
+  {
+   "id": "deb5141cde3c9df4",
+   "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+   "summary": "",
+   "published": "2026-12-29T19:02:16+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+     "published": "2026-12-29T19:02:16+00:00"
+    }
+   ],
+   "score": 3.3200000000000003
+  },
+  {
+   "id": "9705894cc88f60a0",
+   "title": "Ask HN: What is the end game of AI?",
+   "summary": "",
+   "published": "2026-12-29T18:59:30+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51108165",
+     "published": "2026-12-29T18:59:30+00:00"
+    }
+   ],
+   "score": 2.86
+  },
+  {
+   "id": "87cedf3ae512a1c4",
+   "title": "Why I believe Anthropic is not trustworthy",
+   "summary": "",
+   "published": "2026-12-29T18:35:08+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+     "published": "2026-12-16T17:29:10+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://osano.ai/words/anthropic-is-evil",
+     "published": "2026-12-29T18:35:08+00:00"
+    }
+   ],
+   "score": 16.439999999999998
+  },
+  {
+   "id": "da9042ff8e70e1cd",
+   "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+   "summary": "",
+   "published": "2026-12-29T16:08:33+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+     "published": "2026-12-29T16:08:33+00:00"
+    }
+   ],
+   "score": 3.66
+  },
+  {
+   "id": "17a126bdef40b599",
+   "title": "60 of our biggest announcements in 2026",
+   "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+   "published": "2026-12-29T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+     "published": "2026-12-29T15:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "8f5e311dbe3680de",
+   "title": "The latest AI news we announced in December 2026",
+   "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+   "published": "2026-12-29T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+     "published": "2026-12-29T15:00:00+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "5e4be06c39206119",
+   "title": "Ask HN: With cheap cracked LLMs \u2013 will jailbreaking \"freemium\" services bloom?",
+   "summary": "",
+   "published": "2026-12-29T14:28:09+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51104172",
+     "published": "2026-12-29T14:28:09+00:00"
+    }
+   ],
+   "score": 3.2
+  },
   {
    "id": "91e4d69ff76f2535",
    "title": "PlayStation has been training AI on your personal data for months",
@@ -27,7 +144,7 @@
      "published": "2026-12-29T13:01:28+00:00"
     }
    ],
-   "score": 2.62
+   "score": 3.1
   },
   {
    "id": "6577ca1e06b83efc",
@@ -69,7 +186,7 @@
      "published": "2026-12-29T11:12:53+00:00"
     }
    ],
-   "score": 6.62
+   "score": 14.3
   },
   {
    "id": "e92f171618923742",
@@ -88,7 +205,7 @@
      "published": "2026-12-29T10:49:54+00:00"
     }
    ],
-   "score": 13.08
+   "score": 15.78
   },
   {
    "id": "cd82208e8f56abd7",
@@ -102,7 +219,7 @@
      "published": "2026-12-29T07:17:37+00:00"
     }
    ],
-   "score": 3.26
+   "score": 3.3600000000000003
   },
   {
    "id": "44b89d9f6b0b75bc",
@@ -116,7 +233,7 @@
      "published": "2026-12-29T05:03:20+00:00"
     }
    ],
-   "score": 3.2199999999999998
+   "score": 3.58
   },
   {
    "id": "6235f6cfcaa46260",
@@ -1482,7 +1599,7 @@
      "published": "2026-12-28T20:39:57+00:00"
     }
    ],
-   "score": 12.12
+   "score": 12.54
   },
   {
    "id": "1ade9793ca892de8",
@@ -1496,7 +1613,7 @@
      "published": "2026-12-28T20:39:24+00:00"
     }
    ],
-   "score": 4.58
+   "score": 4.66
   },
   {
    "id": "c47fdff204bd3463",
@@ -1510,7 +1627,7 @@
      "published": "2026-12-28T20:15:36+00:00"
     }
    ],
-   "score": 2.7800000000000002
+   "score": 2.8
   },
   {
    "id": "555a67047e05af7f",
@@ -1524,7 +1641,7 @@
      "published": "2026-12-28T19:28:44+00:00"
     }
    ],
-   "score": 7.86
+   "score": 8.0
   },
   {
    "id": "395610435555f54b",
@@ -1538,7 +1655,7 @@
      "published": "2026-12-28T18:39:27+00:00"
     }
    ],
-   "score": 3.84
+   "score": 3.96
   },
   {
    "id": "9077f78836cda0a3",
@@ -1552,7 +1669,7 @@
      "published": "2026-12-28T16:29:37+00:00"
     }
    ],
-   "score": 3.3
+   "score": 3.3200000000000003
   },
   {
    "id": "4489be778a72fadf",
@@ -1594,7 +1711,7 @@
      "published": "2026-12-28T14:30:45+00:00"
     }
    ],
-   "score": 3.6
+   "score": 3.7
   },
   {
    "id": "a996544897333d40",
@@ -1622,7 +1739,7 @@
      "published": "2026-12-28T12:36:17+00:00"
     }
    ],
-   "score": 42.16
+   "score": 42.76
   },
   {
    "id": "ceb80ababb200ff3",
@@ -1678,7 +1795,7 @@
      "published": "2026-12-28T03:56:36+00:00"
     }
    ],
-   "score": 3.1799999999999997
+   "score": 3.2
   },
   {
    "id": "522784e822cb5075",
@@ -1692,7 +1809,7 @@
      "published": "2026-12-28T02:37:09+00:00"
     }
    ],
-   "score": 8.82
+   "score": 8.879999999999999
   },
   {
    "id": "5837efec41d73713",
@@ -1706,7 +1823,7 @@
      "published": "2026-12-28T02:32:15+00:00"
     }
    ],
-   "score": 62.62
+   "score": 63.2
   },
   {
    "id": "73b3b05399e72be2",
@@ -1744,7 +1861,7 @@
      "published": "2026-12-28T00:07:54+00:00"
     }
    ],
-   "score": 22.74
+   "score": 22.86
   },
   {
    "id": "7ae5d5093d752f77",
@@ -1838,7 +1955,7 @@
      "published": "2026-12-26T16:42:17+00:00"
     }
    ],
-   "score": 9.18
+   "score": 9.2
   },
   {
    "id": "b22f0f4dfc6cc722",
@@ -1866,7 +1983,7 @@
      "published": "2026-12-26T06:21:09+00:00"
     }
    ],
-   "score": 6.38
+   "score": 6.4
   },
   {
    "id": "43bbe3d2f1243da8",
@@ -1908,7 +2025,7 @@
      "published": "2026-12-25T19:53:20+00:00"
     }
    ],
-   "score": 15.04
+   "score": 15.06
   },
   {
    "id": "10f1a0bf5879217a",
@@ -1936,7 +2053,7 @@
      "published": "2026-12-25T15:34:21+00:00"
     }
    ],
-   "score": 9.0
+   "score": 9.04
   },
   {
    "id": "2f7888b38015f388",
@@ -12161,20 +12278,6 @@
     }
    ],
    "score": 2.96
-  },
-  {
-   "id": "87cedf3ae512a1c4",
-   "title": "Why I believe Anthropic is not trustworthy",
-   "summary": "",
-   "published": "2026-12-16T17:29:10+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-     "published": "2026-12-16T17:29:10+00:00"
-    }
-   ],
-   "score": 4.82
   },
   {
    "id": "b58f395e0bf10354",
@@ -29081,34 +29184,6 @@
     }
    ],
    "score": 2.0
-  },
-  {
-   "id": "f85e2047fdfb6fdb",
-   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-   "summary": "",
-   "published": "2026-11-29T19:54:02+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-     "published": "2026-11-29T19:54:02+00:00"
-    }
-   ],
-   "score": 15.0
-  },
-  {
-   "id": "abb9f28457f67533",
-   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-   "summary": "",
-   "published": "2026-11-29T17:12:02+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://arxiv.org/abs/2611.27425",
-     "published": "2026-11-29T17:12:02+00:00"
-    }
-   ],
-   "score": 7.12
   }
  ]
 }
