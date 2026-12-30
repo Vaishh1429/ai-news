@@ -1,59 +1,5 @@
 [
  {
-  "id": "5e8e56494bfe8152",
-  "source": "The Verge AI",
-  "title": "Jensen Huang scheduled to testify before Congress this week",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-  "published": "2026-11-29T21:43:48+00:00",
-  "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
-  "score": 0
- },
- {
-  "id": "1af241637b31e81c",
-  "source": "Hacker News",
-  "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-  "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-  "published": "2026-11-29T21:46:02+00:00",
-  "summary": "",
-  "score": 291
- },
- {
-  "id": "12a3e9db5bea3392",
-  "source": "Hacker News",
-  "title": "Porting Old Llamasoft Games to iOS",
-  "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
-  "published": "2026-11-29T23:37:49+00:00",
-  "summary": "",
-  "score": 48
- },
- {
-  "id": "42e75c4eeacc3a39",
-  "source": "OpenAI",
-  "title": "People must remain in control of the future",
-  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-  "published": "2026-11-30T00:00:00+00:00",
-  "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-  "score": 0
- },
- {
-  "id": "e1c113cf7eac76ad",
-  "source": "OpenAI",
-  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-  "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-  "published": "2026-11-30T00:00:00+00:00",
-  "summary": "Founder Shawn Thornton\u2019s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-  "score": 0
- },
- {
-  "id": "c13346ae71210303",
-  "source": "Hacker News",
-  "title": "Ask HN: What software and hardware are you using for self hosted LLM rigs?",
-  "url": "https://news.ycombinator.com/item?id=50695664",
-  "published": "2026-11-30T04:12:57+00:00",
-  "summary": "",
-  "score": 39
- },
- {
   "id": "2afd919d30d08ea3",
   "source": "arXiv cs.LG",
   "title": "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference",
@@ -14712,7 +14658,7 @@
   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
   "published": "2026-12-20T23:00:07+00:00",
   "summary": "",
-  "score": 589
+  "score": 590
  },
  {
   "id": "a93e991505fd1630",
@@ -17664,7 +17610,7 @@
   "url": "https://news.ycombinator.com/item?id=51027707",
   "published": "2026-12-23T19:26:21+00:00",
   "summary": "",
-  "score": 577
+  "score": 578
  },
  {
   "id": "b25b0c7bdc80fdef",
@@ -17673,7 +17619,7 @@
   "url": "https://news.ycombinator.com/item?id=51028704",
   "published": "2026-12-23T20:49:18+00:00",
   "summary": "",
-  "score": 466
+  "score": 467
  },
  {
   "id": "887eb3050ac993b8",
@@ -19293,7 +19239,7 @@
   "url": "https://news.ycombinator.com/item?id=51053147",
   "published": "2026-12-25T19:53:20+00:00",
   "summary": "",
-  "score": 653
+  "score": 655
  },
  {
   "id": "ed76c0b96ecda009",
@@ -19338,7 +19284,7 @@
   "url": "https://news.ycombinator.com/item?id=51063238",
   "published": "2026-12-26T16:42:17+00:00",
   "summary": "",
-  "score": 360
+  "score": 361
  },
  {
   "id": "e2858d5283ab1861",
@@ -19401,7 +19347,7 @@
   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
   "published": "2026-12-27T23:05:55+00:00",
   "summary": "",
-  "score": 628
+  "score": 631
  },
  {
   "id": "2004935c3fac39a8",
@@ -19428,7 +19374,7 @@
   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
   "published": "2026-12-28T02:32:15+00:00",
   "summary": "",
-  "score": 3060
+  "score": 3073
  },
  {
   "id": "522784e822cb5075",
@@ -19437,7 +19383,7 @@
   "url": "https://news.ycombinator.com/item?id=51080871",
   "published": "2026-12-28T02:37:09+00:00",
   "summary": "",
-  "score": 344
+  "score": 345
  },
  {
   "id": "8c2938359d34c4b0",
@@ -19482,7 +19428,7 @@
   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
   "published": "2026-12-28T12:36:17+00:00",
   "summary": "",
-  "score": 2038
+  "score": 2047
  },
  {
   "id": "a996544897333d40",
@@ -19500,7 +19446,7 @@
   "url": "https://news.ycombinator.com/item?id=51088098",
   "published": "2026-12-28T14:30:45+00:00",
   "summary": "",
-  "score": 85
+  "score": 88
  },
  {
   "id": "15b7a4e9afcab762",
@@ -19536,7 +19482,7 @@
   "url": "https://foal.neocities.org/post/llm_programming",
   "published": "2026-12-28T18:39:27+00:00",
   "summary": "",
-  "score": 98
+  "score": 102
  },
  {
   "id": "555a67047e05af7f",
@@ -19545,7 +19491,7 @@
   "url": "https://news.ycombinator.com/item?id=51092820",
   "published": "2026-12-28T19:28:44+00:00",
   "summary": "",
-  "score": 300
+  "score": 302
  },
  {
   "id": "c47fdff204bd3463",
@@ -19563,7 +19509,7 @@
   "url": "https://lamaterial.com/p/x2-six-flags-investigation",
   "published": "2026-12-28T20:39:24+00:00",
   "summary": "",
-  "score": 133
+  "score": 134
  },
  {
   "id": "92c771ae9b48a732",
@@ -19572,7 +19518,7 @@
   "url": "https://edison-land.github.io/fraude/?lang=en",
   "published": "2026-12-28T20:39:57+00:00",
   "summary": "",
-  "score": 527
+  "score": 529
  },
  {
   "id": "4045cd2dbd2a8f1b",
@@ -20301,7 +20247,7 @@
   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
   "published": "2026-12-29T05:03:20+00:00",
   "summary": "",
-  "score": 79
+  "score": 81
  },
  {
   "id": "cd82208e8f56abd7",
@@ -20310,7 +20256,7 @@
   "url": "https://news.ycombinator.com/item?id=51100230",
   "published": "2026-12-29T07:17:37+00:00",
   "summary": "",
-  "score": 68
+  "score": 71
  },
  {
   "id": "a7b7571bad22e67e",
@@ -20319,7 +20265,7 @@
   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
   "published": "2026-12-29T10:49:54+00:00",
   "summary": "",
-  "score": 178
+  "score": 192
  },
  {
   "id": "711573dcb6334a91",
@@ -20328,7 +20274,16 @@
   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
   "published": "2026-12-29T11:12:53+00:00",
   "summary": "",
-  "score": 615
+  "score": 637
+ },
+ {
+  "id": "29fab4f810db6d38",
+  "source": "Hacker News",
+  "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+  "url": "https://github.com/colombo-77/trapman",
+  "published": "2026-12-29T11:30:35+00:00",
+  "summary": "",
+  "score": 83
  },
  {
   "id": "6577ca1e06b83efc",
@@ -20355,7 +20310,7 @@
   "url": "https://news.ycombinator.com/item?id=51103021",
   "published": "2026-12-29T13:01:28+00:00",
   "summary": "",
-  "score": 55
+  "score": 73
  },
  {
   "id": "91e4d69ff76f2535",
@@ -20373,7 +20328,7 @@
   "url": "https://news.ycombinator.com/item?id=51104172",
   "published": "2026-12-29T14:28:09+00:00",
   "summary": "",
-  "score": 60
+  "score": 72
  },
  {
   "id": "17a126bdef40b599",
@@ -20400,7 +20355,7 @@
   "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
   "published": "2026-12-29T16:08:33+00:00",
   "summary": "",
-  "score": 83
+  "score": 97
  },
  {
   "id": "316265e313d89da5",
@@ -20409,7 +20364,7 @@
   "url": "https://osano.ai/words/anthropic-is-evil",
   "published": "2026-12-29T18:35:08+00:00",
   "summary": "",
-  "score": 481
+  "score": 657
  },
  {
   "id": "9705894cc88f60a0",
@@ -20418,7 +20373,7 @@
   "url": "https://news.ycombinator.com/item?id=51108165",
   "published": "2026-12-29T18:59:30+00:00",
   "summary": "",
-  "score": 43
+  "score": 61
  },
  {
   "id": "deb5141cde3c9df4",
@@ -20427,7 +20382,7 @@
   "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
   "published": "2026-12-29T19:02:16+00:00",
   "summary": "",
-  "score": 66
+  "score": 86
  },
  {
   "id": "123f8b6c96a2cf3a",
@@ -20436,6 +20391,33 @@
   "url": "https://news.ycombinator.com/item?id=51109643",
   "published": "2026-12-29T20:40:52+00:00",
   "summary": "",
-  "score": 47
+  "score": 56
+ },
+ {
+  "id": "8ec4b2bf0b662bc1",
+  "source": "Hacker News",
+  "title": "Anthropic Uses Scientists' Research While Blocking Their Work",
+  "url": "https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/",
+  "published": "2026-12-29T22:40:36+00:00",
+  "summary": "",
+  "score": 35
+ },
+ {
+  "id": "f8c877cc7fa48dc0",
+  "source": "The Verge AI",
+  "title": "Meta\u2019s AI chief called humans \u2018stupid\u2019 and predicted a post-AI society where humans don\u2019t work",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+  "published": "2026-12-29T22:44:41+00:00",
+  "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards.",
+  "score": 0
+ },
+ {
+  "id": "30e8fd0ce7e2a2a2",
+  "source": "Hacker News",
+  "title": "Two New Anthropic Fingerprinting Software Found \u2013 Sift and Glistening Summit",
+  "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+  "published": "2026-12-29T22:54:00+00:00",
+  "summary": "",
+  "score": 37
  }
 ]

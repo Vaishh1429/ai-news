@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-29T21:40:15.937061+00:00",
+ "generated": "2026-12-30T04:15:13.998198+00:00",
  "stories": [
+  {
+   "id": "30e8fd0ce7e2a2a2",
+   "title": "Two New Anthropic Fingerprinting Software Found \u2013 Sift and Glistening Summit",
+   "summary": "",
+   "published": "2026-12-29T22:54:00+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+     "published": "2026-12-29T22:54:00+00:00"
+    }
+   ],
+   "score": 2.74
+  },
+  {
+   "id": "f8c877cc7fa48dc0",
+   "title": "Meta\u2019s AI chief called humans \u2018stupid\u2019 and predicted a post-AI society where humans don\u2019t work",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards.",
+   "published": "2026-12-29T22:44:41+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "published": "2026-12-29T22:44:41+00:00"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "id": "8ec4b2bf0b662bc1",
+   "title": "Anthropic Uses Scientists' Research While Blocking Their Work",
+   "summary": "",
+   "published": "2026-12-29T22:40:36+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/",
+     "published": "2026-12-29T22:40:36+00:00"
+    }
+   ],
+   "score": 2.7
+  },
   {
    "id": "123f8b6c96a2cf3a",
    "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
@@ -13,7 +55,7 @@
      "published": "2026-12-29T20:40:52+00:00"
     }
    ],
-   "score": 2.94
+   "score": 3.12
   },
   {
    "id": "deb5141cde3c9df4",
@@ -27,7 +69,7 @@
      "published": "2026-12-29T19:02:16+00:00"
     }
    ],
-   "score": 3.3200000000000003
+   "score": 3.7199999999999998
   },
   {
    "id": "9705894cc88f60a0",
@@ -41,7 +83,7 @@
      "published": "2026-12-29T18:59:30+00:00"
     }
    ],
-   "score": 2.86
+   "score": 3.2199999999999998
   },
   {
    "id": "87cedf3ae512a1c4",
@@ -60,7 +102,7 @@
      "published": "2026-12-29T18:35:08+00:00"
     }
    ],
-   "score": 16.439999999999998
+   "score": 19.96
   },
   {
    "id": "da9042ff8e70e1cd",
@@ -74,7 +116,7 @@
      "published": "2026-12-29T16:08:33+00:00"
     }
    ],
-   "score": 3.66
+   "score": 3.94
   },
   {
    "id": "17a126bdef40b599",
@@ -116,7 +158,7 @@
      "published": "2026-12-29T14:28:09+00:00"
     }
    ],
-   "score": 3.2
+   "score": 3.44
   },
   {
    "id": "91e4d69ff76f2535",
@@ -144,7 +186,7 @@
      "published": "2026-12-29T13:01:28+00:00"
     }
    ],
-   "score": 3.1
+   "score": 3.46
   },
   {
    "id": "6577ca1e06b83efc",
@@ -175,6 +217,20 @@
    "score": 2.0
   },
   {
+   "id": "29fab4f810db6d38",
+   "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+   "summary": "",
+   "published": "2026-12-29T11:30:35+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/colombo-77/trapman",
+     "published": "2026-12-29T11:30:35+00:00"
+    }
+   ],
+   "score": 3.66
+  },
+  {
    "id": "711573dcb6334a91",
    "title": "Anthropic removes Claude feature that silently scanned your devices",
    "summary": "",
@@ -186,7 +242,7 @@
      "published": "2026-12-29T11:12:53+00:00"
     }
    ],
-   "score": 14.3
+   "score": 14.74
   },
   {
    "id": "e92f171618923742",
@@ -205,7 +261,7 @@
      "published": "2026-12-29T10:49:54+00:00"
     }
    ],
-   "score": 15.78
+   "score": 16.060000000000002
   },
   {
    "id": "cd82208e8f56abd7",
@@ -219,7 +275,7 @@
      "published": "2026-12-29T07:17:37+00:00"
     }
    ],
-   "score": 3.3600000000000003
+   "score": 3.42
   },
   {
    "id": "44b89d9f6b0b75bc",
@@ -233,7 +289,7 @@
      "published": "2026-12-29T05:03:20+00:00"
     }
    ],
-   "score": 3.58
+   "score": 3.62
   },
   {
    "id": "6235f6cfcaa46260",
@@ -1599,7 +1655,7 @@
      "published": "2026-12-28T20:39:57+00:00"
     }
    ],
-   "score": 12.54
+   "score": 12.58
   },
   {
    "id": "1ade9793ca892de8",
@@ -1613,7 +1669,7 @@
      "published": "2026-12-28T20:39:24+00:00"
     }
    ],
-   "score": 4.66
+   "score": 4.68
   },
   {
    "id": "c47fdff204bd3463",
@@ -1641,7 +1697,7 @@
      "published": "2026-12-28T19:28:44+00:00"
     }
    ],
-   "score": 8.0
+   "score": 8.04
   },
   {
    "id": "395610435555f54b",
@@ -1655,7 +1711,7 @@
      "published": "2026-12-28T18:39:27+00:00"
     }
    ],
-   "score": 3.96
+   "score": 4.04
   },
   {
    "id": "9077f78836cda0a3",
@@ -1711,7 +1767,7 @@
      "published": "2026-12-28T14:30:45+00:00"
     }
    ],
-   "score": 3.7
+   "score": 3.76
   },
   {
    "id": "a996544897333d40",
@@ -1739,7 +1795,7 @@
      "published": "2026-12-28T12:36:17+00:00"
     }
    ],
-   "score": 42.76
+   "score": 42.94
   },
   {
    "id": "ceb80ababb200ff3",
@@ -1809,7 +1865,7 @@
      "published": "2026-12-28T02:37:09+00:00"
     }
    ],
-   "score": 8.879999999999999
+   "score": 8.9
   },
   {
    "id": "5837efec41d73713",
@@ -1823,7 +1879,7 @@
      "published": "2026-12-28T02:32:15+00:00"
     }
    ],
-   "score": 63.2
+   "score": 63.46
   },
   {
    "id": "73b3b05399e72be2",
@@ -1861,7 +1917,7 @@
      "published": "2026-12-28T00:07:54+00:00"
     }
    ],
-   "score": 22.86
+   "score": 22.92
   },
   {
    "id": "7ae5d5093d752f77",
@@ -1955,7 +2011,7 @@
      "published": "2026-12-26T16:42:17+00:00"
     }
    ],
-   "score": 9.2
+   "score": 9.219999999999999
   },
   {
    "id": "b22f0f4dfc6cc722",
@@ -2025,7 +2081,7 @@
      "published": "2026-12-25T19:53:20+00:00"
     }
    ],
-   "score": 15.06
+   "score": 15.1
   },
   {
    "id": "10f1a0bf5879217a",
@@ -4718,7 +4774,7 @@
      "published": "2026-12-23T20:49:18+00:00"
     }
    ],
-   "score": 11.32
+   "score": 11.34
   },
   {
    "id": "a2b4d40c2b165209",
@@ -4732,7 +4788,7 @@
      "published": "2026-12-23T19:26:21+00:00"
     }
    ],
-   "score": 13.54
+   "score": 13.56
   },
   {
    "id": "67b74b64a53e3a34",
@@ -9269,7 +9325,7 @@
      "published": "2026-12-20T23:00:07+00:00"
     }
    ],
-   "score": 13.78
+   "score": 13.8
   },
   {
    "id": "1fb5f51d35397efd",
@@ -9702,18 +9758,23 @@
    "score": 2.0
   },
   {
-   "id": "7937d54a3be5daec",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "id": "763f7b94f11864e5",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
    "published": "2026-12-18T11:30:00+00:00",
    "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/preserving-human-understanding",
+     "published": "2026-12-14T12:00:00+00:00"
+    },
     {
      "name": "OpenAI",
      "url": "https://openai.com/index/human-oversight-of-ai-research",
      "published": "2026-12-18T11:30:00+00:00"
     }
    ],
-   "score": 2.0
+   "score": 4.0
   },
   {
    "id": "d533510ced5d21a2",
@@ -15324,25 +15385,6 @@
     }
    ],
    "score": 2.74
-  },
-  {
-   "id": "42e75c4eeacc3a39",
-   "title": "People must remain in control of the future",
-   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-   "published": "2026-12-14T12:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-     "published": "2026-11-30T00:00:00+00:00"
-    },
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/preserving-human-understanding",
-     "published": "2026-12-14T12:00:00+00:00"
-    }
-   ],
-   "score": 4.0
   },
   {
    "id": "8dac99fb3516b556",
@@ -29111,76 +29153,6 @@
      "name": "arXiv cs.CL",
      "url": "https://arxiv.org/abs/2611.36170",
      "published": "2026-11-30T05:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "c13346ae71210303",
-   "title": "Ask HN: What software and hardware are you using for self hosted LLM rigs?",
-   "summary": "",
-   "published": "2026-11-30T04:12:57+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50695664",
-     "published": "2026-11-30T04:12:57+00:00"
-    }
-   ],
-   "score": 2.7800000000000002
-  },
-  {
-   "id": "e1c113cf7eac76ad",
-   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-   "summary": "Founder Shawn Thornton\u2019s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-   "published": "2026-11-30T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-     "published": "2026-11-30T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "12a3e9db5bea3392",
-   "title": "Porting Old Llamasoft Games to iOS",
-   "summary": "",
-   "published": "2026-11-29T23:37:49+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
-     "published": "2026-11-29T23:37:49+00:00"
-    }
-   ],
-   "score": 2.96
-  },
-  {
-   "id": "1af241637b31e81c",
-   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-   "summary": "",
-   "published": "2026-11-29T21:46:02+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-     "published": "2026-11-29T21:46:02+00:00"
-    }
-   ],
-   "score": 7.82
-  },
-  {
-   "id": "5e8e56494bfe8152",
-   "title": "Jensen Huang scheduled to testify before Congress this week",
-   "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
-   "published": "2026-11-29T21:43:48+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-     "published": "2026-11-29T21:43:48+00:00"
     }
    ],
    "score": 2.0
