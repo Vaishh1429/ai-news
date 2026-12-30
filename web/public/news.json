@@ -1,6 +1,62 @@
 {
- "generated": "2026-12-30T13:26:19.465119+00:00",
+ "generated": "2026-12-30T20:58:49.250533+00:00",
  "stories": [
+  {
+   "id": "067a916093b3e328",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "summary": "",
+   "published": "2026-12-30T16:38:29+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.jonathanlhuang.com/llms/",
+     "published": "2026-12-30T16:38:29+00:00"
+    }
+   ],
+   "score": 10.76
+  },
+  {
+   "id": "e8489d1ec8dbeebb",
+   "title": "Elon Musk Copied Anthropic's A.I. and Got Caught",
+   "summary": "",
+   "published": "2026-12-30T16:00:56+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "published": "2026-12-30T16:00:56+00:00"
+    }
+   ],
+   "score": 7.72
+  },
+  {
+   "id": "efe4aa8efe9e64a7",
+   "title": "Anthropic is building a program to get right wing medias on board",
+   "summary": "",
+   "published": "2026-12-30T15:05:26+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+     "published": "2026-12-30T15:05:26+00:00"
+    }
+   ],
+   "score": 3.06
+  },
+  {
+   "id": "cbb9f8e25f6fdb74",
+   "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+   "published": "2026-12-30T14:28:47+00:00",
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "published": "2026-12-30T14:28:47+00:00"
+    }
+   ],
+   "score": 2.0
+  },
   {
    "id": "14b2d5809146cac6",
    "title": "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging",
@@ -44,6 +100,20 @@
    "score": 2.0
   },
   {
+   "id": "ab0f502d32a40f1a",
+   "title": "Anthropic refused $100k refund to AI researcher",
+   "summary": "",
+   "published": "2026-12-30T05:54:05+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+     "published": "2026-12-30T05:54:05+00:00"
+    }
+   ],
+   "score": 2.7800000000000002
+  },
+  {
    "id": "711573dcb6334a91",
    "title": "Anthropic removes Claude feature that silently scanned your devices",
    "summary": "",
@@ -60,7 +130,7 @@
      "published": "2026-12-30T05:23:10+00:00"
     }
    ],
-   "score": 17.68
+   "score": 17.9
   },
   {
    "id": "b4ee75459365201e",
@@ -1404,7 +1474,7 @@
      "published": "2026-12-29T22:54:00+00:00"
     }
    ],
-   "score": 2.98
+   "score": 3.04
   },
   {
    "id": "f8c877cc7fa48dc0",
@@ -1432,7 +1502,7 @@
      "published": "2026-12-29T22:40:36+00:00"
     }
    ],
-   "score": 2.82
+   "score": 2.84
   },
   {
    "id": "123f8b6c96a2cf3a",
@@ -1446,7 +1516,7 @@
      "published": "2026-12-29T20:40:52+00:00"
     }
    ],
-   "score": 3.2
+   "score": 3.2199999999999998
   },
   {
    "id": "deb5141cde3c9df4",
@@ -1460,7 +1530,7 @@
      "published": "2026-12-29T19:02:16+00:00"
     }
    ],
-   "score": 3.8200000000000003
+   "score": 3.84
   },
   {
    "id": "9705894cc88f60a0",
@@ -1474,7 +1544,7 @@
      "published": "2026-12-29T18:59:30+00:00"
     }
    ],
-   "score": 3.26
+   "score": 3.3200000000000003
   },
   {
    "id": "87cedf3ae512a1c4",
@@ -1493,7 +1563,7 @@
      "published": "2026-12-29T18:35:08+00:00"
     }
    ],
-   "score": 21.62
+   "score": 22.18
   },
   {
    "id": "da9042ff8e70e1cd",
@@ -1507,7 +1577,7 @@
      "published": "2026-12-29T16:08:33+00:00"
     }
    ],
-   "score": 4.02
+   "score": 4.0600000000000005
   },
   {
    "id": "17a126bdef40b599",
@@ -1549,7 +1619,7 @@
      "published": "2026-12-29T14:28:09+00:00"
     }
    ],
-   "score": 3.66
+   "score": 3.74
   },
   {
    "id": "91e4d69ff76f2535",
@@ -1577,7 +1647,7 @@
      "published": "2026-12-29T13:01:28+00:00"
     }
    ],
-   "score": 3.76
+   "score": 3.9
   },
   {
    "id": "6577ca1e06b83efc",
@@ -1619,7 +1689,7 @@
      "published": "2026-12-29T11:30:35+00:00"
     }
    ],
-   "score": 4.9399999999999995
+   "score": 5.62
   },
   {
    "id": "e92f171618923742",
@@ -1638,7 +1708,7 @@
      "published": "2026-12-29T10:49:54+00:00"
     }
    ],
-   "score": 16.14
+   "score": 16.16
   },
   {
    "id": "cd82208e8f56abd7",
@@ -2889,7 +2959,7 @@
      "published": "2026-12-28T20:39:57+00:00"
     }
    ],
-   "score": 12.62
+   "score": 12.68
   },
   {
    "id": "1ade9793ca892de8",
@@ -2903,7 +2973,7 @@
      "published": "2026-12-28T20:39:24+00:00"
     }
    ],
-   "score": 4.720000000000001
+   "score": 4.76
   },
   {
    "id": "c47fdff204bd3463",
@@ -2931,7 +3001,7 @@
      "published": "2026-12-28T19:28:44+00:00"
     }
    ],
-   "score": 8.120000000000001
+   "score": 8.16
   },
   {
    "id": "395610435555f54b",
@@ -2945,7 +3015,7 @@
      "published": "2026-12-28T18:39:27+00:00"
     }
    ],
-   "score": 4.04
+   "score": 4.12
   },
   {
    "id": "9077f78836cda0a3",
@@ -2959,7 +3029,7 @@
      "published": "2026-12-28T16:29:37+00:00"
     }
    ],
-   "score": 3.3200000000000003
+   "score": 3.34
   },
   {
    "id": "4489be778a72fadf",
@@ -3029,7 +3099,7 @@
      "published": "2026-12-28T12:36:17+00:00"
     }
    ],
-   "score": 43.2
+   "score": 43.3
   },
   {
    "id": "ceb80ababb200ff3",
@@ -3085,7 +3155,7 @@
      "published": "2026-12-28T03:56:36+00:00"
     }
    ],
-   "score": 3.2
+   "score": 3.2199999999999998
   },
   {
    "id": "522784e822cb5075",
@@ -3113,7 +3183,7 @@
      "published": "2026-12-28T02:32:15+00:00"
     }
    ],
-   "score": 63.58
+   "score": 63.66
   },
   {
    "id": "73b3b05399e72be2",
@@ -5935,7 +6005,7 @@
      "published": "2026-12-23T20:49:18+00:00"
     }
    ],
-   "score": 11.36
+   "score": 11.38
   },
   {
    "id": "a2b4d40c2b165209",
@@ -6139,26 +6209,11 @@
    "score": 14.12
   },
   {
-   "id": "a034944dd9a6b9c7",
-   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "id": "cb810989b9de80d5",
+   "title": "Anthropic's Crypto-Notes",
    "summary": "",
    "published": "2026-12-23T12:58:14+00:00",
    "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-     "published": "2026-11-30T15:41:36+00:00"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://scottaaronson.blog/?p=10405",
-     "published": "2026-11-30T15:41:36+00:00"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
-     "published": "2026-12-08T20:59:19+00:00"
-    },
     {
      "name": "Hacker News",
      "url": "https://github.com/anthropics/crypto-notes",
@@ -6170,7 +6225,7 @@
      "published": "2026-12-23T12:58:14+00:00"
     }
    ],
-   "score": 39.68
+   "score": 10.98
   },
   {
    "id": "6ec7e19a83115e14",
@@ -10837,7 +10892,7 @@
      "published": "2026-12-18T21:51:21+00:00"
     }
    ],
-   "score": 3.48
+   "score": 3.52
   },
   {
    "id": "54092eafef1c44ac",
@@ -18889,23 +18944,18 @@
    "score": 2.0
   },
   {
-   "id": "5061806588bf27c0",
-   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-   "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS).",
+   "id": "2428f0133924e16a",
+   "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling",
+   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg.",
    "published": "2026-12-10T21:28:16+00:00",
    "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-     "published": "2026-11-30T15:03:11+00:00"
-    },
     {
      "name": "The Verge AI",
      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
      "published": "2026-12-10T21:28:16+00:00"
     }
    ],
-   "score": 4.0
+   "score": 2.0
   },
   {
    "id": "d02666a7309a68d7",
@@ -21352,18 +21402,23 @@
    "score": 2.0
   },
   {
-   "id": "e94cbfe696748877",
-   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "id": "ca4289cfd215d319",
+   "title": "Anthropic bans cryptography research using Claude",
    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
    "published": "2026-12-08T21:31:00+00:00",
    "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
+     "published": "2026-12-08T20:59:19+00:00"
+    },
     {
      "name": "The Verge AI",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
      "published": "2026-12-08T21:31:00+00:00"
     }
    ],
-   "score": 2.0
+   "score": 4.66
   },
   {
    "id": "c4d12c020c937e9f",
@@ -27536,23 +27591,18 @@
    "score": 2.0
   },
   {
-   "id": "35b69391322d1f0f",
-   "title": "We're rolling out a new model training control for Search Services History.",
-   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+   "id": "ec929b59765655d2",
+   "title": "Google will allow you to opt out of AI training without losing your search history",
+   "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI [\u2026]",
    "published": "2026-12-01T22:15:33+00:00",
    "sources": [
-    {
-     "name": "Google AI",
-     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-     "published": "2026-11-30T15:00:00+00:00"
-    },
     {
      "name": "The Verge AI",
      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
      "published": "2026-12-01T22:15:33+00:00"
     }
    ],
-   "score": 4.0
+   "score": 2.0
   },
   {
    "id": "5e53e110c5966edd",
@@ -28843,23 +28893,18 @@
    "score": 8.3
   },
   {
-   "id": "9cf986299ffeda10",
-   "title": "Homomorphically Encrypted Llama3-8B at 2 tokens/sec",
+   "id": "7b01205b9cf0c3f0",
+   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
    "summary": "",
    "published": "2026-11-30T22:27:19+00:00",
    "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
-     "published": "2026-11-30T17:50:58+00:00"
-    },
     {
      "name": "Hacker News",
      "url": "https://bel.belfortlabs.com/",
      "published": "2026-11-30T22:27:19+00:00"
     }
    ],
-   "score": 10.219999999999999
+   "score": 7.3
   },
   {
    "id": "e093bb0035b60f22",
@@ -28888,258 +28933,6 @@
     }
    ],
    "score": 9.9
-  },
-  {
-   "id": "abd4926eaff0987e",
-   "title": "The College Board says SAT test taker data was breached with help from AI",
-   "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to [\u2026]",
-   "published": "2026-11-30T20:32:52+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-     "published": "2026-11-30T20:32:52+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "a46770a50defb082",
-   "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
-   "summary": "",
-   "published": "2026-11-30T19:30:21+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
-     "published": "2026-11-30T19:30:21+00:00"
-    }
-   ],
-   "score": 2.94
-  },
-  {
-   "id": "374dcb223cd1bb10",
-   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-   "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
-   "published": "2026-11-30T19:14:07+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-     "published": "2026-11-30T19:14:07+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "359d91d616d951b4",
-   "title": "People must remain in control of the future",
-   "summary": "",
-   "published": "2026-11-30T18:49:06+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-     "published": "2026-11-30T18:49:06+00:00"
-    }
-   ],
-   "score": 8.32
-  },
-  {
-   "id": "8ccbf7d917397cd6",
-   "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
-   "summary": "",
-   "published": "2026-11-30T18:46:45+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-     "published": "2026-11-30T18:46:45+00:00"
-    }
-   ],
-   "score": 3.12
-  },
-  {
-   "id": "dc902ab0ee5aa6a8",
-   "title": "AI has helped crack the No. 1 problem in math. What now?",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
-   "published": "2026-11-30T18:19:07+00:00",
-   "sources": [
-    {
-     "name": "MIT Tech Review AI",
-     "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-     "published": "2026-11-30T18:19:07+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "d835ef33487caa5e",
-   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-   "summary": "",
-   "published": "2026-11-30T18:11:45+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-     "published": "2026-11-30T18:11:45+00:00"
-    }
-   ],
-   "score": 7.38
-  },
-  {
-   "id": "6711c1befe5c49c0",
-   "title": "Anthropic is pausing the release of advanced AI models to improve safety",
-   "summary": "",
-   "published": "2026-11-30T17:23:22+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
-     "published": "2026-11-30T17:23:22+00:00"
-    }
-   ],
-   "score": 3.0
-  },
-  {
-   "id": "8aca65860ea3c350",
-   "title": "How agents are reshaping software engineering",
-   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-   "published": "2026-11-30T17:00:00+00:00",
-   "sources": [
-    {
-     "name": "Google AI",
-     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-     "published": "2026-11-30T17:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "707585796694a31e",
-   "title": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption",
-   "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here.",
-   "published": "2026-11-30T16:40:30+00:00",
-   "sources": [
-    {
-     "name": "MIT Tech Review AI",
-     "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-     "published": "2026-11-30T16:40:30+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "4dbb5820bd85079e",
-   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-   "summary": "",
-   "published": "2026-11-30T16:17:39+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/allenai/olmicro",
-     "published": "2026-11-30T16:17:39+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "74bd35bb1a96fcd8",
-   "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-   "summary": "",
-   "published": "2026-11-30T15:52:05+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-     "published": "2026-11-30T15:52:05+00:00"
-    }
-   ],
-   "score": 5.4
-  },
-  {
-   "id": "82110fbe1c34aaa1",
-   "title": "Apple\u2019s improving Siri AI responses through licensing deals with several news publishers",
-   "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [\u2026]",
-   "published": "2026-11-30T15:15:41+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-     "published": "2026-11-30T15:15:41+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "bce8acca81d32af2",
-   "title": "Anthropic\u2019s CEO is still calling for someone to put the brakes on AI",
-   "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models.",
-   "published": "2026-11-30T15:10:04+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-     "published": "2026-11-30T15:10:04+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "7d9b2122caf56112",
-   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-   "summary": "",
-   "published": "2026-11-30T15:10:01+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-     "published": "2026-11-30T15:10:01+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "39c5aa0c0843bc0f",
-   "title": "AutoFA: Towards Targeted AI Improvement",
-   "summary": "",
-   "published": "2026-11-30T13:56:10+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/nvidia/autofa",
-     "published": "2026-11-30T13:56:10+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "e357eaaae9c80a4c",
-   "title": "We Must Pace the Frontier, Part 2",
-   "summary": "",
-   "published": "2026-11-30T13:35:52+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-     "published": "2026-11-30T13:35:52+00:00"
-    }
-   ],
-   "score": 13.12
-  },
-  {
-   "id": "5cc76b6f6547d2f5",
-   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-   "summary": "What else reaches back in time besides AI?",
-   "published": "2026-11-30T13:31:36+00:00",
-   "sources": [
-    {
-     "name": "Import AI",
-     "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-     "published": "2026-11-30T13:31:36+00:00"
-    }
-   ],
-   "score": 2.0
   }
  ]
 }
