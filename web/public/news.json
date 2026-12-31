@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T20:58:49.250533+00:00",
+ "generated": "2026-12-31T01:30:39.050513+00:00",
  "stories": [
   {
    "id": "067a916093b3e328",
@@ -13,7 +13,7 @@
      "published": "2026-12-30T16:38:29+00:00"
     }
    ],
-   "score": 10.76
+   "score": 16.54
   },
   {
    "id": "e8489d1ec8dbeebb",
@@ -27,7 +27,7 @@
      "published": "2026-12-30T16:00:56+00:00"
     }
    ],
-   "score": 7.72
+   "score": 10.98
   },
   {
    "id": "efe4aa8efe9e64a7",
@@ -41,7 +41,7 @@
      "published": "2026-12-30T15:05:26+00:00"
     }
    ],
-   "score": 3.06
+   "score": 3.1
   },
   {
    "id": "cbb9f8e25f6fdb74",
@@ -111,7 +111,7 @@
      "published": "2026-12-30T05:54:05+00:00"
     }
    ],
-   "score": 2.7800000000000002
+   "score": 2.84
   },
   {
    "id": "711573dcb6334a91",
@@ -1474,7 +1474,7 @@
      "published": "2026-12-29T22:54:00+00:00"
     }
    ],
-   "score": 3.04
+   "score": 3.06
   },
   {
    "id": "f8c877cc7fa48dc0",
@@ -1563,7 +1563,7 @@
      "published": "2026-12-29T18:35:08+00:00"
     }
    ],
-   "score": 22.18
+   "score": 22.34
   },
   {
    "id": "da9042ff8e70e1cd",
@@ -1619,7 +1619,7 @@
      "published": "2026-12-29T14:28:09+00:00"
     }
    ],
-   "score": 3.74
+   "score": 3.76
   },
   {
    "id": "91e4d69ff76f2535",
@@ -1647,7 +1647,7 @@
      "published": "2026-12-29T13:01:28+00:00"
     }
    ],
-   "score": 3.9
+   "score": 3.96
   },
   {
    "id": "6577ca1e06b83efc",
@@ -1689,7 +1689,7 @@
      "published": "2026-12-29T11:30:35+00:00"
     }
    ],
-   "score": 5.62
+   "score": 5.8
   },
   {
    "id": "e92f171618923742",
@@ -1708,7 +1708,7 @@
      "published": "2026-12-29T10:49:54+00:00"
     }
    ],
-   "score": 16.16
+   "score": 16.2
   },
   {
    "id": "cd82208e8f56abd7",
@@ -1722,7 +1722,7 @@
      "published": "2026-12-29T07:17:37+00:00"
     }
    ],
-   "score": 3.44
+   "score": 3.46
   },
   {
    "id": "44b89d9f6b0b75bc",
@@ -2959,7 +2959,7 @@
      "published": "2026-12-28T20:39:57+00:00"
     }
    ],
-   "score": 12.68
+   "score": 12.7
   },
   {
    "id": "1ade9793ca892de8",
@@ -3071,7 +3071,7 @@
      "published": "2026-12-28T14:30:45+00:00"
     }
    ],
-   "score": 3.7800000000000002
+   "score": 3.8200000000000003
   },
   {
    "id": "a996544897333d40",
@@ -3099,7 +3099,7 @@
      "published": "2026-12-28T12:36:17+00:00"
     }
    ],
-   "score": 43.3
+   "score": 43.38
   },
   {
    "id": "ceb80ababb200ff3",
@@ -3183,7 +3183,7 @@
      "published": "2026-12-28T02:32:15+00:00"
     }
    ],
-   "score": 63.66
+   "score": 63.74
   },
   {
    "id": "73b3b05399e72be2",
@@ -10803,7 +10803,7 @@
      "published": "2026-12-19T05:17:10+00:00"
     }
    ],
-   "score": 9.66
+   "score": 9.68
   },
   {
    "id": "550f5b152a1e19b5",
@@ -23864,25 +23864,20 @@
    "score": 2.66
   },
   {
-   "id": "aee7a0c119df9bdc",
-   "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
-   "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [\u2026]",
+   "id": "e60e38ec0b08d98a",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
    "published": "2026-12-05T19:49:32+00:00",
    "sources": [
     {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-     "published": "2026-11-30T23:06:28+00:00"
+     "name": "Hacker News",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "published": "2026-12-05T17:22:31+00:00"
     },
     {
-     "name": "MIT Tech Review AI",
-     "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-     "published": "2026-12-01T10:25:16+00:00"
-    },
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-     "published": "2026-12-05T09:00:00+00:00"
+     "name": "Hacker News",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+     "published": "2026-12-05T17:24:50+00:00"
     },
     {
      "name": "The Verge AI",
@@ -23890,7 +23885,7 @@
      "published": "2026-12-05T19:49:32+00:00"
     }
    ],
-   "score": 8.0
+   "score": 33.04
   },
   {
    "id": "c0c2044f0b38653e",
@@ -23905,30 +23900,6 @@
     }
    ],
    "score": 2.88
-  },
-  {
-   "id": "4debd8bd01343095",
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-   "summary": "",
-   "published": "2026-12-05T17:24:50+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://cirg.org/statements/1/",
-     "published": "2026-11-30T22:55:32+00:00"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-     "published": "2026-12-05T17:22:31+00:00"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-     "published": "2026-12-05T17:24:50+00:00"
-    }
-   ],
-   "score": 49.32
   },
   {
    "id": "368beba93e28ac7b",
@@ -24013,6 +23984,25 @@
     }
    ],
    "score": 4.8
+  },
+  {
+   "id": "bd0ad0ab08848bc1",
+   "title": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
+   "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a \u201cbombshell\u201d breakthrough in encryption, will come as something of a relief to those who\u2026",
+   "published": "2026-12-05T09:00:00+00:00",
+   "sources": [
+    {
+     "name": "MIT Tech Review AI",
+     "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+     "published": "2026-12-01T10:25:16+00:00"
+    },
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "published": "2026-12-05T09:00:00+00:00"
+    }
+   ],
+   "score": 4.0
   },
   {
    "id": "232aefebc891f2a9",
@@ -28863,76 +28853,6 @@
     }
    ],
    "score": 2.0
-  },
-  {
-   "id": "dba735d44ef05821",
-   "title": "GPT-6 Astra sabotages AI safety efforts",
-   "summary": "",
-   "published": "2026-12-01T00:22:15+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-     "published": "2026-12-01T00:22:15+00:00"
-    }
-   ],
-   "score": 3.7800000000000002
-  },
-  {
-   "id": "008e79103fab3d63",
-   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-   "summary": "",
-   "published": "2026-11-30T23:00:42+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-     "published": "2026-11-30T23:00:42+00:00"
-    }
-   ],
-   "score": 8.3
-  },
-  {
-   "id": "7b01205b9cf0c3f0",
-   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-   "summary": "",
-   "published": "2026-11-30T22:27:19+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://bel.belfortlabs.com/",
-     "published": "2026-11-30T22:27:19+00:00"
-    }
-   ],
-   "score": 7.3
-  },
-  {
-   "id": "e093bb0035b60f22",
-   "title": "State of Open Source on Hugging Face: Fall 2026",
-   "summary": "",
-   "published": "2026-11-30T22:15:02+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-     "published": "2026-11-30T22:15:02+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "7943bc8857cfaf59",
-   "title": "Writing a paper is no longer a signal",
-   "summary": "",
-   "published": "2026-11-30T21:27:13+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-     "published": "2026-11-30T21:27:13+00:00"
-    }
-   ],
-   "score": 9.9
   }
  ]
 }

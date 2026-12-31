@@ -1,68 +1,5 @@
 [
  {
-  "id": "7943bc8857cfaf59",
-  "source": "Hacker News",
-  "title": "Writing a paper is no longer a signal",
-  "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-  "published": "2026-11-30T21:27:13+00:00",
-  "summary": "",
-  "score": 395
- },
- {
-  "id": "e093bb0035b60f22",
-  "source": "Hugging Face",
-  "title": "State of Open Source on Hugging Face: Fall 2026",
-  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-  "published": "2026-11-30T22:15:02+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "7b01205b9cf0c3f0",
-  "source": "Hacker News",
-  "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-  "url": "https://bel.belfortlabs.com/",
-  "published": "2026-11-30T22:27:19+00:00",
-  "summary": "",
-  "score": 265
- },
- {
-  "id": "4debd8bd01343095",
-  "source": "Hacker News",
-  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-  "url": "https://cirg.org/statements/1/",
-  "published": "2026-11-30T22:55:32+00:00",
-  "summary": "",
-  "score": 814
- },
- {
-  "id": "008e79103fab3d63",
-  "source": "Hacker News",
-  "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-  "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-  "published": "2026-11-30T23:00:42+00:00",
-  "summary": "",
-  "score": 315
- },
- {
-  "id": "aee7a0c119df9bdc",
-  "source": "The Verge AI",
-  "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-  "published": "2026-11-30T23:06:28+00:00",
-  "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [\u2026]",
-  "score": 0
- },
- {
-  "id": "dba735d44ef05821",
-  "source": "Hacker News",
-  "title": "GPT-6 Astra sabotages AI safety efforts",
-  "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-  "published": "2026-12-01T00:22:15+00:00",
-  "summary": "",
-  "score": 89
- },
- {
   "id": "3bae4f033d02ce17",
   "source": "arXiv cs.LG",
   "title": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
@@ -13470,7 +13407,7 @@
   "url": "https://opendingo.com/research/2026-11-popular-websites",
   "published": "2026-12-19T05:17:10+00:00",
   "summary": "",
-  "score": 383
+  "score": 384
  },
  {
   "id": "8e43121a6f6e3f78",
@@ -18366,7 +18303,7 @@
   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
   "published": "2026-12-28T02:32:15+00:00",
   "summary": "",
-  "score": 3083
+  "score": 3087
  },
  {
   "id": "522784e822cb5075",
@@ -18420,7 +18357,7 @@
   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
   "published": "2026-12-28T12:36:17+00:00",
   "summary": "",
-  "score": 2065
+  "score": 2069
  },
  {
   "id": "a996544897333d40",
@@ -18438,7 +18375,7 @@
   "url": "https://news.ycombinator.com/item?id=51088098",
   "published": "2026-12-28T14:30:45+00:00",
   "summary": "",
-  "score": 89
+  "score": 91
  },
  {
   "id": "15b7a4e9afcab762",
@@ -18510,7 +18447,7 @@
   "url": "https://edison-land.github.io/fraude/?lang=en",
   "published": "2026-12-28T20:39:57+00:00",
   "summary": "",
-  "score": 534
+  "score": 535
  },
  {
   "id": "4045cd2dbd2a8f1b",
@@ -19248,7 +19185,7 @@
   "url": "https://news.ycombinator.com/item?id=51100230",
   "published": "2026-12-29T07:17:37+00:00",
   "summary": "",
-  "score": 72
+  "score": 73
  },
  {
   "id": "a7b7571bad22e67e",
@@ -19257,7 +19194,7 @@
   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
   "published": "2026-12-29T10:49:54+00:00",
   "summary": "",
-  "score": 197
+  "score": 199
  },
  {
   "id": "711573dcb6334a91",
@@ -19275,7 +19212,7 @@
   "url": "https://github.com/colombo-77/trapman",
   "published": "2026-12-29T11:30:35+00:00",
   "summary": "",
-  "score": 181
+  "score": 190
  },
  {
   "id": "6577ca1e06b83efc",
@@ -19302,7 +19239,7 @@
   "url": "https://news.ycombinator.com/item?id=51103021",
   "published": "2026-12-29T13:01:28+00:00",
   "summary": "",
-  "score": 95
+  "score": 98
  },
  {
   "id": "91e4d69ff76f2535",
@@ -19320,7 +19257,7 @@
   "url": "https://news.ycombinator.com/item?id=51104172",
   "published": "2026-12-29T14:28:09+00:00",
   "summary": "",
-  "score": 87
+  "score": 88
  },
  {
   "id": "17a126bdef40b599",
@@ -19356,7 +19293,7 @@
   "url": "https://osano.ai/words/anthropic-is-evil",
   "published": "2026-12-29T18:35:08+00:00",
   "summary": "",
-  "score": 768
+  "score": 776
  },
  {
   "id": "9705894cc88f60a0",
@@ -19410,7 +19347,7 @@
   "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
   "published": "2026-12-29T22:54:00+00:00",
   "summary": "",
-  "score": 52
+  "score": 53
  },
  {
   "id": "f0013ae7fb409488",
@@ -20148,7 +20085,7 @@
   "url": "https://twitter.com/VictorTaelin/status/2138069426578805175",
   "published": "2026-12-30T05:54:05+00:00",
   "summary": "",
-  "score": 39
+  "score": 42
  },
  {
   "id": "b0383381971fbc62",
@@ -20193,7 +20130,7 @@
   "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
   "published": "2026-12-30T15:05:26+00:00",
   "summary": "",
-  "score": 53
+  "score": 55
  },
  {
   "id": "e8489d1ec8dbeebb",
@@ -20202,7 +20139,7 @@
   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
   "published": "2026-12-30T16:00:56+00:00",
   "summary": "",
-  "score": 286
+  "score": 449
  },
  {
   "id": "067a916093b3e328",
@@ -20211,6 +20148,6 @@
   "url": "https://www.jonathanlhuang.com/llms/",
   "published": "2026-12-30T16:38:29+00:00",
   "summary": "",
-  "score": 438
+  "score": 727
  }
 ]
