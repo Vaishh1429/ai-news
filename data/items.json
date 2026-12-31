@@ -1,167 +1,5 @@
 [
  {
-  "id": "95f481b9110502c6",
-  "source": "Last Week in AI",
-  "title": "Last Week in AI #349 - Jensen\u2019s Back, AI solves Maths, Market Swings",
-  "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
-  "published": "2026-12-01T09:59:52+00:00",
-  "summary": "Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic\u2019s record IPO swings as Nvidia",
-  "score": 0
- },
- {
-  "id": "bd0ad0ab08848bc1",
-  "source": "MIT Tech Review AI",
-  "title": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
-  "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-  "published": "2026-12-01T10:25:16+00:00",
-  "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a \u201cbombshell\u201d breakthrough in encryption, will come as something of a relief to those who\u2026",
-  "score": 0
- },
- {
-  "id": "17b0270f7c539d6c",
-  "source": "The Verge AI",
-  "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-  "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-  "published": "2026-12-01T11:48:41+00:00",
-  "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure [\u2026]",
-  "score": 0
- },
- {
-  "id": "9a96ec1d45358487",
-  "source": "MIT Tech Review AI",
-  "title": "Raising the stakes for enterprise networks with AI modernization",
-  "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-  "published": "2026-12-01T12:00:00+00:00",
-  "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network.",
-  "score": 0
- },
- {
-  "id": "8240c66d18948650",
-  "source": "Hacker News",
-  "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-  "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-  "published": "2026-12-01T12:13:00+00:00",
-  "summary": "",
-  "score": 249
- },
- {
-  "id": "a599c67566d2e729",
-  "source": "MIT Tech Review AI",
-  "title": "Securing the enterprise with AI detection and response",
-  "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-  "published": "2026-12-01T13:00:00+00:00",
-  "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.",
-  "score": 0
- },
- {
-  "id": "d67c17247bc53687",
-  "source": "Hacker News",
-  "title": "Show HN: GoModel \u2013 an open-source AI gateway \u2013 LiteLLM alternative",
-  "url": "https://gomodel.enterpilot.io/",
-  "published": "2026-12-01T14:24:52+00:00",
-  "summary": "",
-  "score": 69
- },
- {
-  "id": "a628224de142afe1",
-  "source": "The Verge AI",
-  "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-  "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-  "published": "2026-12-01T14:55:32+00:00",
-  "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, [\u2026]",
-  "score": 0
- },
- {
-  "id": "a3190c09669c7c83",
-  "source": "MIT Tech Review AI",
-  "title": "Building the next cognitive network",
-  "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-  "published": "2026-12-01T15:00:00+00:00",
-  "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable\u2014perfect for mathematical logic, spreadsheets, and database management.",
-  "score": 0
- },
- {
-  "id": "7407e5910cc4fc2d",
-  "source": "The Verge AI",
-  "title": "Read Jensen Huang\u2019s opening remarks to Congress: \u2018I made serious mistakes\u2019",
-  "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-  "published": "2026-12-01T15:21:28+00:00",
-  "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed [\u2026]",
-  "score": 0
- },
- {
-  "id": "e7c9060d79bd8351",
-  "source": "Hacker News",
-  "title": "Cryptopocalypse",
-  "url": "https://www.argmin.net/p/cryptopocalypse",
-  "published": "2026-12-01T15:37:49+00:00",
-  "summary": "",
-  "score": 787
- },
- {
-  "id": "bf788f7212a3f890",
-  "source": "Hacker News",
-  "title": "Anthropic suspended us in the busiest week of the year",
-  "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-  "published": "2026-12-01T15:41:50+00:00",
-  "summary": "",
-  "score": 513
- },
- {
-  "id": "9481c9bad7bc5229",
-  "source": "Hugging Face",
-  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-  "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-  "published": "2026-12-01T15:50:26+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "8ce253a3f85cd04a",
-  "source": "Hugging Face",
-  "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-  "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-  "published": "2026-12-01T15:56:55+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "574d73863e278ecf",
-  "source": "OpenAI",
-  "title": "OpenAI and AWS expand partnership at re:Invent",
-  "url": "https://openai.com/index/openai-aws-reinvent-2026",
-  "published": "2026-12-01T16:30:00+00:00",
-  "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-  "score": 0
- },
- {
-  "id": "64c64f6e043c2a3e",
-  "source": "Google DeepMind",
-  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-  "published": "2026-12-01T16:58:29+00:00",
-  "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-  "score": 0
- },
- {
-  "id": "5568840391b08b4b",
-  "source": "Google DeepMind",
-  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-  "published": "2026-12-01T17:01:46+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "e1c1b76b659e4fbf",
-  "source": "The Verge AI",
-  "title": "Muse Charm launches this week, and it\u2019s going on sale today",
-  "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-  "published": "2026-12-01T17:34:13+00:00",
-  "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg.",
-  "score": 0
- },
- {
   "id": "9504de5d2f514240",
   "source": "The Verge AI",
   "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
@@ -12795,7 +12633,7 @@
   "url": "https://news.ycombinator.com/item?id=50975131",
   "published": "2026-12-20T09:50:06+00:00",
   "summary": "",
-  "score": 490
+  "score": 491
  },
  {
   "id": "fb54b814ab50558d",
@@ -17439,7 +17277,7 @@
   "url": "https://news.ycombinator.com/item?id=51053147",
   "published": "2026-12-25T19:53:20+00:00",
   "summary": "",
-  "score": 655
+  "score": 656
  },
  {
   "id": "ed76c0b96ecda009",
@@ -17574,7 +17412,7 @@
   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
   "published": "2026-12-28T02:32:15+00:00",
   "summary": "",
-  "score": 3089
+  "score": 3092
  },
  {
   "id": "522784e822cb5075",
@@ -17628,7 +17466,7 @@
   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
   "published": "2026-12-28T12:36:17+00:00",
   "summary": "",
-  "score": 2072
+  "score": 2073
  },
  {
   "id": "a996544897333d40",
@@ -17646,7 +17484,7 @@
   "url": "https://news.ycombinator.com/item?id=51088098",
   "published": "2026-12-28T14:30:45+00:00",
   "summary": "",
-  "score": 93
+  "score": 94
  },
  {
   "id": "15b7a4e9afcab762",
@@ -17682,7 +17520,7 @@
   "url": "https://foal.neocities.org/post/llm_programming",
   "published": "2026-12-28T18:39:27+00:00",
   "summary": "",
-  "score": 106
+  "score": 108
  },
  {
   "id": "555a67047e05af7f",
@@ -17691,7 +17529,7 @@
   "url": "https://news.ycombinator.com/item?id=51092820",
   "published": "2026-12-28T19:28:44+00:00",
   "summary": "",
-  "score": 309
+  "score": 310
  },
  {
   "id": "c47fdff204bd3463",
@@ -18465,7 +18303,7 @@
   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
   "published": "2026-12-29T10:49:54+00:00",
   "summary": "",
-  "score": 199
+  "score": 200
  },
  {
   "id": "711573dcb6334a91",
@@ -18483,7 +18321,7 @@
   "url": "https://github.com/colombo-77/trapman",
   "published": "2026-12-29T11:30:35+00:00",
   "summary": "",
-  "score": 191
+  "score": 199
  },
  {
   "id": "6577ca1e06b83efc",
@@ -18510,7 +18348,7 @@
   "url": "https://news.ycombinator.com/item?id=51103021",
   "published": "2026-12-29T13:01:28+00:00",
   "summary": "",
-  "score": 99
+  "score": 101
  },
  {
   "id": "91e4d69ff76f2535",
@@ -18528,7 +18366,7 @@
   "url": "https://news.ycombinator.com/item?id=51104172",
   "published": "2026-12-29T14:28:09+00:00",
   "summary": "",
-  "score": 91
+  "score": 92
  },
  {
   "id": "17a126bdef40b599",
@@ -18564,7 +18402,7 @@
   "url": "https://osano.ai/words/anthropic-is-evil",
   "published": "2026-12-29T18:35:08+00:00",
   "summary": "",
-  "score": 784
+  "score": 790
  },
  {
   "id": "9705894cc88f60a0",
@@ -18573,7 +18411,7 @@
   "url": "https://news.ycombinator.com/item?id=51108165",
   "published": "2026-12-29T18:59:30+00:00",
   "summary": "",
-  "score": 68
+  "score": 72
  },
  {
   "id": "deb5141cde3c9df4",
@@ -18619,6 +18457,15 @@
   "published": "2026-12-29T22:54:00+00:00",
   "summary": "",
   "score": 53
+ },
+ {
+  "id": "5ad9c8e16bd3f669",
+  "source": "Hugging Face",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "published": "2026-12-30T00:00:00+00:00",
+  "summary": "",
+  "score": 0
  },
  {
   "id": "f0013ae7fb409488",
@@ -19401,7 +19248,7 @@
   "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
   "published": "2026-12-30T15:05:26+00:00",
   "summary": "",
-  "score": 57
+  "score": 58
  },
  {
   "id": "e8489d1ec8dbeebb",
@@ -19410,7 +19257,7 @@
   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
   "published": "2026-12-30T16:00:56+00:00",
   "summary": "",
-  "score": 521
+  "score": 552
  },
  {
   "id": "067a916093b3e328",
@@ -19419,7 +19266,7 @@
   "url": "https://www.jonathanlhuang.com/llms/",
   "published": "2026-12-30T16:38:29+00:00",
   "summary": "",
-  "score": 1021
+  "score": 1111
  },
  {
   "id": "30b54bd9c8ee8a20",
@@ -19428,7 +19275,7 @@
   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
   "published": "2026-12-31T01:14:32+00:00",
   "summary": "",
-  "score": 522
+  "score": 590
  },
  {
   "id": "c8d5a04e89cfedfa",
@@ -20157,6 +20004,78 @@
   "url": "https://www.hallattorneys.com/dockets/anthropic",
   "published": "2026-12-31T05:56:02+00:00",
   "summary": "",
-  "score": 182
+  "score": 200
+ },
+ {
+  "id": "5ab3ca65f6691287",
+  "source": "Hacker News",
+  "title": "Anthropic Claude Desktop Privacy Class Action",
+  "url": "https://www.hallattorneys.com/anthropic",
+  "published": "2026-12-31T06:05:19+00:00",
+  "summary": "",
+  "score": 73
+ },
+ {
+  "id": "9850b68c763e4e92",
+  "source": "Hacker News",
+  "title": "I just stole $960 from the lemmy.1095.me spambots",
+  "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+  "published": "2026-12-31T11:11:00+00:00",
+  "summary": "",
+  "score": 196
+ },
+ {
+  "id": "c6effd7a310eec97",
+  "source": "The Verge AI",
+  "title": "2026\u2019s biggest power play",
+  "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "published": "2026-12-31T12:00:00+00:00",
+  "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project.",
+  "score": 0
+ },
+ {
+  "id": "d1da8a168b514199",
+  "source": "Hacker News",
+  "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+  "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+  "published": "2026-12-31T12:16:33+00:00",
+  "summary": "",
+  "score": 95
+ },
+ {
+  "id": "4ec137916908a673",
+  "source": "Hacker News",
+  "title": "ChatGPT Desktop uploads local code with training and analytics off",
+  "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "published": "2026-12-31T15:01:25+00:00",
+  "summary": "",
+  "score": 979
+ },
+ {
+  "id": "3fc130e1fa57935b",
+  "source": "Hacker News",
+  "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+  "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+  "published": "2026-12-31T15:09:24+00:00",
+  "summary": "",
+  "score": 188
+ },
+ {
+  "id": "48df318a4ebf3dbe",
+  "source": "Hacker News",
+  "title": "Microsoft's AI Chief: 15 predictions for 2027",
+  "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+  "published": "2026-12-31T16:34:00+00:00",
+  "summary": "",
+  "score": 55
+ },
+ {
+  "id": "d4ba8511066dbccf",
+  "source": "Hacker News",
+  "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+  "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+  "published": "2026-12-31T19:00:34+00:00",
+  "summary": "",
+  "score": 51
  }
 ]
