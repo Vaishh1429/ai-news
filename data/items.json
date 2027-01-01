@@ -1,77 +1,5 @@
 [
  {
-  "id": "9504de5d2f514240",
-  "source": "The Verge AI",
-  "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
-  "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-  "published": "2026-12-01T20:45:10+00:00",
-  "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search [\u2026]",
-  "score": 0
- },
- {
-  "id": "5e53e110c5966edd",
-  "source": "The Verge AI",
-  "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-  "published": "2026-12-01T21:07:43+00:00",
-  "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency.",
-  "score": 0
- },
- {
-  "id": "ec929b59765655d2",
-  "source": "The Verge AI",
-  "title": "Google will allow you to opt out of AI training without losing your search history",
-  "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-  "published": "2026-12-01T22:15:33+00:00",
-  "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI [\u2026]",
-  "score": 0
- },
- {
-  "id": "472e764eb88a464d",
-  "source": "OpenAI",
-  "title": "Bringing dots to more people in ChatGPT",
-  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-  "published": "2026-12-02T00:00:00+00:00",
-  "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-  "score": 0
- },
- {
-  "id": "d477ee79a8a9d96e",
-  "source": "Hugging Face",
-  "title": "Voice Code Bench joins the Open ASR Leaderboard",
-  "url": "https://huggingface.co/blog/voice-code-bench",
-  "published": "2026-12-02T00:00:00+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "257bab04e1f6a924",
-  "source": "OpenAI",
-  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-  "url": "https://openai.com/business/customer-stories/godaddy",
-  "published": "2026-12-02T00:00:00+00:00",
-  "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-  "score": 0
- },
- {
-  "id": "f9f78bf750281d1a",
-  "source": "OpenAI",
-  "title": "Momentic builds software tests that adapt as products change",
-  "url": "https://openai.com/business/customer-stories/momentic",
-  "published": "2026-12-02T00:00:00+00:00",
-  "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic\u2019s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-  "score": 0
- },
- {
-  "id": "a7ba952ed867e5a7",
-  "source": "OpenAI",
-  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-  "published": "2026-12-02T01:05:00+00:00",
-  "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-  "score": 0
- },
- {
   "id": "e0e7d72452fb946f",
   "source": "arXiv cs.LG",
   "title": "Slate-ANN: A Scalable Locality-Aware Traversal Engine for Disk-Backed Approximate Nearest Neighbor Search",
@@ -17322,7 +17250,7 @@
   "url": "https://news.ycombinator.com/item?id=51063238",
   "published": "2026-12-26T16:42:17+00:00",
   "summary": "",
-  "score": 361
+  "score": 362
  },
  {
   "id": "e2858d5283ab1861",
@@ -17349,7 +17277,7 @@
   "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
   "published": "2026-12-27T10:10:21+00:00",
   "summary": "",
-  "score": 107
+  "score": 108
  },
  {
   "id": "98d6b11e0d4de913",
@@ -17412,7 +17340,7 @@
   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
   "published": "2026-12-28T02:32:15+00:00",
   "summary": "",
-  "score": 3092
+  "score": 3096
  },
  {
   "id": "522784e822cb5075",
@@ -17421,7 +17349,7 @@
   "url": "https://news.ycombinator.com/item?id=51080871",
   "published": "2026-12-28T02:37:09+00:00",
   "summary": "",
-  "score": 345
+  "score": 346
  },
  {
   "id": "8c2938359d34c4b0",
@@ -17430,7 +17358,7 @@
   "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
   "published": "2026-12-28T03:56:36+00:00",
   "summary": "",
-  "score": 61
+  "score": 62
  },
  {
   "id": "0d236e150e2e7871",
@@ -17466,7 +17394,7 @@
   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
   "published": "2026-12-28T12:36:17+00:00",
   "summary": "",
-  "score": 2073
+  "score": 2074
  },
  {
   "id": "a996544897333d40",
@@ -17556,7 +17484,7 @@
   "url": "https://edison-land.github.io/fraude/?lang=en",
   "published": "2026-12-28T20:39:57+00:00",
   "summary": "",
-  "score": 535
+  "score": 537
  },
  {
   "id": "4045cd2dbd2a8f1b",
@@ -18321,7 +18249,7 @@
   "url": "https://github.com/colombo-77/trapman",
   "published": "2026-12-29T11:30:35+00:00",
   "summary": "",
-  "score": 199
+  "score": 201
  },
  {
   "id": "6577ca1e06b83efc",
@@ -18402,7 +18330,7 @@
   "url": "https://osano.ai/words/anthropic-is-evil",
   "published": "2026-12-29T18:35:08+00:00",
   "summary": "",
-  "score": 790
+  "score": 792
  },
  {
   "id": "9705894cc88f60a0",
@@ -19233,6 +19161,15 @@
   "score": 0
  },
  {
+  "id": "4ff6189c7664017d",
+  "source": "Hacker News",
+  "title": "Show HN: Raxis \u2013 I rebuilt PyTorch's core to understand how it works",
+  "url": "https://github.com/pgmesa/raxis",
+  "published": "2026-12-30T14:05:21+00:00",
+  "summary": "",
+  "score": 48
+ },
+ {
   "id": "cbb9f8e25f6fdb74",
   "source": "The Verge AI",
   "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
@@ -19257,7 +19194,7 @@
   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
   "published": "2026-12-30T16:00:56+00:00",
   "summary": "",
-  "score": 552
+  "score": 559
  },
  {
   "id": "067a916093b3e328",
@@ -19266,7 +19203,7 @@
   "url": "https://www.jonathanlhuang.com/llms/",
   "published": "2026-12-30T16:38:29+00:00",
   "summary": "",
-  "score": 1111
+  "score": 1126
  },
  {
   "id": "30b54bd9c8ee8a20",
@@ -19275,7 +19212,7 @@
   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
   "published": "2026-12-31T01:14:32+00:00",
   "summary": "",
-  "score": 590
+  "score": 601
  },
  {
   "id": "c8d5a04e89cfedfa",
@@ -20004,7 +19941,7 @@
   "url": "https://www.hallattorneys.com/dockets/anthropic",
   "published": "2026-12-31T05:56:02+00:00",
   "summary": "",
-  "score": 200
+  "score": 205
  },
  {
   "id": "5ab3ca65f6691287",
@@ -20013,7 +19950,7 @@
   "url": "https://www.hallattorneys.com/anthropic",
   "published": "2026-12-31T06:05:19+00:00",
   "summary": "",
-  "score": 73
+  "score": 79
  },
  {
   "id": "9850b68c763e4e92",
@@ -20022,7 +19959,7 @@
   "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
   "published": "2026-12-31T11:11:00+00:00",
   "summary": "",
-  "score": 196
+  "score": 210
  },
  {
   "id": "c6effd7a310eec97",
@@ -20040,7 +19977,7 @@
   "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
   "published": "2026-12-31T12:16:33+00:00",
   "summary": "",
-  "score": 95
+  "score": 100
  },
  {
   "id": "4ec137916908a673",
@@ -20049,7 +19986,7 @@
   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
   "published": "2026-12-31T15:01:25+00:00",
   "summary": "",
-  "score": 979
+  "score": 1309
  },
  {
   "id": "3fc130e1fa57935b",
@@ -20058,7 +19995,7 @@
   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
   "published": "2026-12-31T15:09:24+00:00",
   "summary": "",
-  "score": 188
+  "score": 252
  },
  {
   "id": "48df318a4ebf3dbe",
@@ -20070,12 +20007,39 @@
   "score": 55
  },
  {
+  "id": "34f8638aa56ba80e",
+  "source": "Hacker News",
+  "title": "Microsoft's AI Chief: 15 predictions for 2027",
+  "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+  "published": "2026-12-31T16:34:00+00:00",
+  "summary": "",
+  "score": 67
+ },
+ {
   "id": "d4ba8511066dbccf",
   "source": "Hacker News",
   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
   "published": "2026-12-31T19:00:34+00:00",
   "summary": "",
-  "score": 51
+  "score": 306
+ },
+ {
+  "id": "ba74a8e8f40814a5",
+  "source": "Hacker News",
+  "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+  "url": "https://twitter.com/thdxr/status/2138493207973376212",
+  "published": "2026-12-31T21:12:35+00:00",
+  "summary": "",
+  "score": 336
+ },
+ {
+  "id": "289ee55cfadf77b7",
+  "source": "Hacker News",
+  "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+  "url": "https://news.ycombinator.com/item?id=51140488",
+  "published": "2026-12-31T23:58:38+00:00",
+  "summary": "",
+  "score": 53
  }
 ]

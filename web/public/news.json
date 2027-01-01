@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-31T19:15:57.163448+00:00",
+ "generated": "2027-01-01T01:45:07.630542+00:00",
  "stories": [
+  {
+   "id": "289ee55cfadf77b7",
+   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "summary": "",
+   "published": "2026-12-31T23:58:38+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51140488",
+     "published": "2026-12-31T23:58:38+00:00"
+    }
+   ],
+   "score": 3.06
+  },
+  {
+   "id": "ba74a8e8f40814a5",
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "summary": "",
+   "published": "2026-12-31T21:12:35+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/thdxr/status/2138493207973376212",
+     "published": "2026-12-31T21:12:35+00:00"
+    }
+   ],
+   "score": 8.719999999999999
+  },
   {
    "id": "d4ba8511066dbccf",
    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
@@ -13,7 +41,7 @@
      "published": "2026-12-31T19:00:34+00:00"
     }
    ],
-   "score": 3.02
+   "score": 8.120000000000001
   },
   {
    "id": "48df318a4ebf3dbe",
@@ -25,9 +53,14 @@
      "name": "Hacker News",
      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
      "published": "2026-12-31T16:34:00+00:00"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+     "published": "2026-12-31T16:34:00+00:00"
     }
    ],
-   "score": 3.1
+   "score": 6.4399999999999995
   },
   {
    "id": "3fc130e1fa57935b",
@@ -41,7 +74,7 @@
      "published": "2026-12-31T15:09:24+00:00"
     }
    ],
-   "score": 5.76
+   "score": 7.04
   },
   {
    "id": "4ec137916908a673",
@@ -55,7 +88,7 @@
      "published": "2026-12-31T15:01:25+00:00"
     }
    ],
-   "score": 21.58
+   "score": 28.18
   },
   {
    "id": "d1da8a168b514199",
@@ -69,7 +102,7 @@
      "published": "2026-12-31T12:16:33+00:00"
     }
    ],
-   "score": 3.9
+   "score": 4.0
   },
   {
    "id": "51ece29d8d93b458",
@@ -102,7 +135,7 @@
      "published": "2026-12-31T11:11:00+00:00"
     }
    ],
-   "score": 5.92
+   "score": 6.2
   },
   {
    "id": "489bf7d77d5f21e7",
@@ -121,7 +154,7 @@
      "published": "2026-12-31T06:05:19+00:00"
     }
    ],
-   "score": 9.46
+   "score": 9.68
   },
   {
    "id": "debb3265f8f3ada7",
@@ -1501,7 +1534,7 @@
      "published": "2026-12-31T01:14:32+00:00"
     }
    ],
-   "score": 13.8
+   "score": 14.02
   },
   {
    "id": "067a916093b3e328",
@@ -1515,7 +1548,7 @@
      "published": "2026-12-30T16:38:29+00:00"
     }
    ],
-   "score": 24.22
+   "score": 24.52
   },
   {
    "id": "e8489d1ec8dbeebb",
@@ -1529,7 +1562,7 @@
      "published": "2026-12-30T16:00:56+00:00"
     }
    ],
-   "score": 13.04
+   "score": 13.18
   },
   {
    "id": "efe4aa8efe9e64a7",
@@ -1558,6 +1591,20 @@
     }
    ],
    "score": 2.0
+  },
+  {
+   "id": "4ff6189c7664017d",
+   "title": "Show HN: Raxis \u2013 I rebuilt PyTorch's core to understand how it works",
+   "summary": "",
+   "published": "2026-12-30T14:05:21+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/pgmesa/raxis",
+     "published": "2026-12-30T14:05:21+00:00"
+    }
+   ],
+   "score": 2.96
   },
   {
    "id": "14b2d5809146cac6",
@@ -2884,7 +2931,7 @@
      "published": "2026-12-29T18:35:08+00:00"
     }
    ],
-   "score": 22.62
+   "score": 22.66
   },
   {
    "id": "da9042ff8e70e1cd",
@@ -3010,7 +3057,7 @@
      "published": "2026-12-29T11:30:35+00:00"
     }
    ],
-   "score": 5.98
+   "score": 6.02
   },
   {
    "id": "e92f171618923742",
@@ -4281,7 +4328,7 @@
      "published": "2026-12-28T20:39:57+00:00"
     }
    ],
-   "score": 12.7
+   "score": 12.74
   },
   {
    "id": "1ade9793ca892de8",
@@ -4421,7 +4468,7 @@
      "published": "2026-12-28T12:36:17+00:00"
     }
    ],
-   "score": 43.46
+   "score": 43.48
   },
   {
    "id": "ceb80ababb200ff3",
@@ -4477,7 +4524,7 @@
      "published": "2026-12-28T03:56:36+00:00"
     }
    ],
-   "score": 3.2199999999999998
+   "score": 3.24
   },
   {
    "id": "522784e822cb5075",
@@ -4491,7 +4538,7 @@
      "published": "2026-12-28T02:37:09+00:00"
     }
    ],
-   "score": 8.9
+   "score": 8.92
   },
   {
    "id": "5837efec41d73713",
@@ -4505,7 +4552,7 @@
      "published": "2026-12-28T02:32:15+00:00"
     }
    ],
-   "score": 63.84
+   "score": 63.92
   },
   {
    "id": "73b3b05399e72be2",
@@ -4595,7 +4642,7 @@
      "published": "2026-12-27T10:10:21+00:00"
     }
    ],
-   "score": 17.64
+   "score": 17.66
   },
   {
    "id": "1cb23b769cfbd920",
@@ -4637,7 +4684,7 @@
      "published": "2026-12-26T16:42:17+00:00"
     }
    ],
-   "score": 9.219999999999999
+   "score": 9.24
   },
   {
    "id": "b22f0f4dfc6cc722",
@@ -28482,118 +28529,6 @@
      "name": "arXiv cs.CL",
      "url": "https://arxiv.org/abs/2612.01735",
      "published": "2026-12-02T05:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "a7ba952ed867e5a7",
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "published": "2026-12-02T01:05:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-     "published": "2026-12-02T01:05:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "472e764eb88a464d",
-   "title": "Bringing dots to more people in ChatGPT",
-   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-   "published": "2026-12-02T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-     "published": "2026-12-02T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "d477ee79a8a9d96e",
-   "title": "Voice Code Bench joins the Open ASR Leaderboard",
-   "summary": "",
-   "published": "2026-12-02T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/blog/voice-code-bench",
-     "published": "2026-12-02T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "257bab04e1f6a924",
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "published": "2026-12-02T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/customer-stories/godaddy",
-     "published": "2026-12-02T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "f9f78bf750281d1a",
-   "title": "Momentic builds software tests that adapt as products change",
-   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic\u2019s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "published": "2026-12-02T00:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/customer-stories/momentic",
-     "published": "2026-12-02T00:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "ec929b59765655d2",
-   "title": "Google will allow you to opt out of AI training without losing your search history",
-   "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI [\u2026]",
-   "published": "2026-12-01T22:15:33+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-     "published": "2026-12-01T22:15:33+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "5e53e110c5966edd",
-   "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
-   "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency.",
-   "published": "2026-12-01T21:07:43+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-     "published": "2026-12-01T21:07:43+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "9504de5d2f514240",
-   "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
-   "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search [\u2026]",
-   "published": "2026-12-01T20:45:10+00:00",
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-     "published": "2026-12-01T20:45:10+00:00"
     }
    ],
    "score": 2.0
