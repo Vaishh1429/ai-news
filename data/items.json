@@ -1,86 +1,5 @@
 [
  {
-  "id": "75b36f5df335fcf4",
-  "source": "The Verge AI",
-  "title": "Will Congress hunt Jensen Huang for sport?",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-  "published": "2026-12-02T12:00:00+00:00",
-  "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of [\u2026]",
-  "score": 0
- },
- {
-  "id": "896da53bd66e31ec",
-  "source": "The Verge AI",
-  "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-  "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-  "published": "2026-12-02T12:27:57+00:00",
-  "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search [\u2026]",
-  "score": 0
- },
- {
-  "id": "0497202c14d617c2",
-  "source": "The Verge AI",
-  "title": "OpenAI just dropped the cost of Dots by $80 a month",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-  "published": "2026-12-02T14:30:00+00:00",
-  "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users.",
-  "score": 0
- },
- {
-  "id": "1892b127ca8ef8d1",
-  "source": "Hugging Face",
-  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-  "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-  "published": "2026-12-02T15:06:47+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "0685f416d2325f01",
-  "source": "Hacker News",
-  "title": "Show HN: Pryzmera \u2013 Fast PDF viewer fully rendering on the GPU",
-  "url": "https://pryzmera.com/",
-  "published": "2026-12-02T15:27:15+00:00",
-  "summary": "",
-  "score": 179
- },
- {
-  "id": "622a06fa28d80911",
-  "source": "Hugging Face",
-  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-  "url": "https://huggingface.co/blog/allenai/molmoweb2",
-  "published": "2026-12-02T15:59:23+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "d34106b09ab5a0bd",
-  "source": "The Verge AI",
-  "title": "Instagram bans \u2018unlabeled realistic AI content\u2019 from recommendations",
-  "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-  "published": "2026-12-02T16:00:00+00:00",
-  "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations.",
-  "score": 0
- },
- {
-  "id": "78563b746a68aca5",
-  "source": "Hacker News",
-  "title": "SubQSavant: 4M Context Window LLM",
-  "url": "https://subq.ai/",
-  "published": "2026-12-02T16:21:27+00:00",
-  "summary": "",
-  "score": 66
- },
- {
-  "id": "1386aadd75d8fa8a",
-  "source": "The Verge AI",
-  "title": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
-  "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-  "published": "2026-12-02T19:01:43+00:00",
-  "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen [\u2026]",
-  "score": 0
- },
- {
   "id": "f5e50966e2678249",
   "source": "Hacker News",
   "title": "A counterexample to the invariant subspace problem [pdf]",
@@ -11796,7 +11715,7 @@
   "url": "https://news.ycombinator.com/item?id=50968353",
   "published": "2026-12-19T18:29:30+00:00",
   "summary": "",
-  "score": 1894
+  "score": 1895
  },
  {
   "id": "53b2031ed3417b77",
@@ -16746,7 +16665,16 @@
   "url": "https://edison-land.github.io/fraude/?lang=en",
   "published": "2026-12-28T20:39:57+00:00",
   "summary": "",
-  "score": 537
+  "score": 540
+ },
+ {
+  "id": "1b9eed0ad1a748a4",
+  "source": "Hacker News",
+  "title": "Show HN: Uncraq \u2013 Put Humpty Dumpty back together with AI in the browser",
+  "url": "https://omalled.com/projects/apps/uncraq/",
+  "published": "2026-12-29T00:28:19+00:00",
+  "summary": "",
+  "score": 34
  },
  {
   "id": "4045cd2dbd2a8f1b",
@@ -17511,7 +17439,7 @@
   "url": "https://github.com/colombo-77/trapman",
   "published": "2026-12-29T11:30:35+00:00",
   "summary": "",
-  "score": 202
+  "score": 203
  },
  {
   "id": "6577ca1e06b83efc",
@@ -17538,7 +17466,7 @@
   "url": "https://news.ycombinator.com/item?id=51103021",
   "published": "2026-12-29T13:01:28+00:00",
   "summary": "",
-  "score": 101
+  "score": 102
  },
  {
   "id": "91e4d69ff76f2535",
@@ -17556,7 +17484,7 @@
   "url": "https://news.ycombinator.com/item?id=51104172",
   "published": "2026-12-29T14:28:09+00:00",
   "summary": "",
-  "score": 92
+  "score": 93
  },
  {
   "id": "17a126bdef40b599",
@@ -17592,7 +17520,7 @@
   "url": "https://osano.ai/words/anthropic-is-evil",
   "published": "2026-12-29T18:35:08+00:00",
   "summary": "",
-  "score": 795
+  "score": 796
  },
  {
   "id": "9705894cc88f60a0",
@@ -17601,7 +17529,7 @@
   "url": "https://news.ycombinator.com/item?id=51108165",
   "published": "2026-12-29T18:59:30+00:00",
   "summary": "",
-  "score": 72
+  "score": 73
  },
  {
   "id": "deb5141cde3c9df4",
@@ -17647,15 +17575,6 @@
   "published": "2026-12-29T22:54:00+00:00",
   "summary": "",
   "score": 53
- },
- {
-  "id": "5ad9c8e16bd3f669",
-  "source": "Hugging Face",
-  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-  "url": "https://huggingface.co/blog/agentic-resource-discovery",
-  "published": "2026-12-30T00:00:00+00:00",
-  "summary": "",
-  "score": 0
  },
  {
   "id": "f0013ae7fb409488",
@@ -18429,7 +18348,7 @@
   "url": "https://github.com/pgmesa/raxis",
   "published": "2026-12-30T14:05:21+00:00",
   "summary": "",
-  "score": 51
+  "score": 53
  },
  {
   "id": "cbb9f8e25f6fdb74",
@@ -18456,7 +18375,7 @@
   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
   "published": "2026-12-30T16:00:56+00:00",
   "summary": "",
-  "score": 565
+  "score": 569
  },
  {
   "id": "067a916093b3e328",
@@ -18465,7 +18384,16 @@
   "url": "https://www.jonathanlhuang.com/llms/",
   "published": "2026-12-30T16:38:29+00:00",
   "summary": "",
-  "score": 1136
+  "score": 1144
+ },
+ {
+  "id": "5ad9c8e16bd3f669",
+  "source": "Hugging Face",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "published": "2026-12-31T00:00:00+00:00",
+  "summary": "",
+  "score": 0
  },
  {
   "id": "30b54bd9c8ee8a20",
@@ -18474,7 +18402,7 @@
   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
   "published": "2026-12-31T01:14:32+00:00",
   "summary": "",
-  "score": 610
+  "score": 618
  },
  {
   "id": "c8d5a04e89cfedfa",
@@ -19212,7 +19140,7 @@
   "url": "https://www.hallattorneys.com/anthropic",
   "published": "2026-12-31T06:05:19+00:00",
   "summary": "",
-  "score": 80
+  "score": 81
  },
  {
   "id": "9850b68c763e4e92",
@@ -19221,7 +19149,7 @@
   "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
   "published": "2026-12-31T11:11:00+00:00",
   "summary": "",
-  "score": 211
+  "score": 212
  },
  {
   "id": "c6effd7a310eec97",
@@ -19239,7 +19167,7 @@
   "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
   "published": "2026-12-31T12:16:33+00:00",
   "summary": "",
-  "score": 104
+  "score": 105
  },
  {
   "id": "4ec137916908a673",
@@ -19248,7 +19176,7 @@
   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
   "published": "2026-12-31T15:01:25+00:00",
   "summary": "",
-  "score": 1408
+  "score": 1458
  },
  {
   "id": "3fc130e1fa57935b",
@@ -19257,7 +19185,7 @@
   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
   "published": "2026-12-31T15:09:24+00:00",
   "summary": "",
-  "score": 261
+  "score": 264
  },
  {
   "id": "48df318a4ebf3dbe",
@@ -19275,7 +19203,16 @@
   "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
   "published": "2026-12-31T16:34:00+00:00",
   "summary": "",
-  "score": 74
+  "score": 77
+ },
+ {
+  "id": "107e339fd88fb689",
+  "source": "Hacker News",
+  "title": "Show HN: Big Wide \u2013 A social network built on RSS",
+  "url": "https://bigwide.net/",
+  "published": "2026-12-31T16:57:51+00:00",
+  "summary": "",
+  "score": 40
  },
  {
   "id": "d4ba8511066dbccf",
@@ -19284,7 +19221,7 @@
   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
   "published": "2026-12-31T19:00:34+00:00",
   "summary": "",
-  "score": 325
+  "score": 334
  },
  {
   "id": "ba74a8e8f40814a5",
@@ -19293,7 +19230,7 @@
   "url": "https://twitter.com/thdxr/status/2138493207973376212",
   "published": "2026-12-31T21:12:35+00:00",
   "summary": "",
-  "score": 393
+  "score": 406
  },
  {
   "id": "289ee55cfadf77b7",
@@ -19302,7 +19239,7 @@
   "url": "https://news.ycombinator.com/item?id=51140488",
   "published": "2026-12-31T23:58:38+00:00",
   "summary": "",
-  "score": 136
+  "score": 149
  },
  {
   "id": "e563934f05418505",
@@ -20025,12 +19962,48 @@
   "score": 0
  },
  {
+  "id": "1737ada5bd2df00a",
+  "source": "Hacker News",
+  "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+  "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+  "published": "2027-01-01T06:52:09+00:00",
+  "summary": "",
+  "score": 42
+ },
+ {
   "id": "32cc0a7aa8e26327",
   "source": "Hacker News",
   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
   "url": "https://github.com/openai/codex/issues/71902",
   "published": "2027-01-01T07:21:10+00:00",
   "summary": "",
-  "score": 306
+  "score": 959
+ },
+ {
+  "id": "21f74f94fecf8faf",
+  "source": "Hacker News",
+  "title": "Tell HN: You can't ever change your Anthropic email",
+  "url": "https://news.ycombinator.com/item?id=51145835",
+  "published": "2027-01-01T12:02:37+00:00",
+  "summary": "",
+  "score": 385
+ },
+ {
+  "id": "c6fd94d5401c2a25",
+  "source": "The Verge AI",
+  "title": "Meet the new tech laws of 2027",
+  "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "published": "2027-01-01T13:00:00+00:00",
+  "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [\u2026]",
+  "score": 0
+ },
+ {
+  "id": "953292800cf8febc",
+  "source": "The Verge AI",
+  "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "published": "2027-01-01T16:56:47+00:00",
+  "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider.",
+  "score": 0
  }
 ]
