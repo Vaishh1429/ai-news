@@ -1,19 +1,47 @@
 {
- "generated": "2027-01-01T19:15:45.969207+00:00",
+ "generated": "2027-01-02T01:46:29.944699+00:00",
  "stories": [
   {
-   "id": "953292800cf8febc",
-   "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
-   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider.",
-   "published": "2027-01-01T16:56:47+00:00",
+   "id": "51d23a277cd237a0",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+   "published": "2027-01-01T21:08:31+00:00",
    "sources": [
     {
      "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-     "published": "2027-01-01T16:56:47+00:00"
+     "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "published": "2027-01-01T21:08:31+00:00"
     }
    ],
    "score": 2.0
+  },
+  {
+   "id": "953292800cf8febc",
+   "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+   "summary": "",
+   "published": "2027-01-01T17:20:37+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "published": "2027-01-01T17:20:37+00:00"
+    }
+   ],
+   "score": 3.24
+  },
+  {
+   "id": "0cd76b46ab14c540",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "summary": "",
+   "published": "2027-01-01T14:12:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51147014",
+     "published": "2027-01-01T14:12:19+00:00"
+    }
+   ],
+   "score": 7.22
   },
   {
    "id": "c6fd94d5401c2a25",
@@ -41,7 +69,7 @@
      "published": "2027-01-01T12:02:37+00:00"
     }
    ],
-   "score": 9.7
+   "score": 10.32
   },
   {
    "id": "32cc0a7aa8e26327",
@@ -55,7 +83,7 @@
      "published": "2027-01-01T07:21:10+00:00"
     }
    ],
-   "score": 21.18
+   "score": 21.44
   },
   {
    "id": "1737ada5bd2df00a",
@@ -69,7 +97,7 @@
      "published": "2027-01-01T06:52:09+00:00"
     }
    ],
-   "score": 2.84
+   "score": 2.86
   },
   {
    "id": "54f981e8b1cc5ef1",
@@ -1426,7 +1454,7 @@
      "published": "2026-12-31T23:58:38+00:00"
     }
    ],
-   "score": 4.98
+   "score": 5.1
   },
   {
    "id": "ba74a8e8f40814a5",
@@ -1440,7 +1468,7 @@
      "published": "2026-12-31T21:12:35+00:00"
     }
    ],
-   "score": 10.12
+   "score": 10.2
   },
   {
    "id": "d4ba8511066dbccf",
@@ -1454,7 +1482,7 @@
      "published": "2026-12-31T19:00:34+00:00"
     }
    ],
-   "score": 8.68
+   "score": 8.76
   },
   {
    "id": "107e339fd88fb689",
@@ -1468,7 +1496,7 @@
      "published": "2026-12-31T16:57:51+00:00"
     }
    ],
-   "score": 2.8
+   "score": 4.4
   },
   {
    "id": "48df318a4ebf3dbe",
@@ -1501,7 +1529,7 @@
      "published": "2026-12-31T15:09:24+00:00"
     }
    ],
-   "score": 7.28
+   "score": 7.3
   },
   {
    "id": "4ec137916908a673",
@@ -1515,7 +1543,7 @@
      "published": "2026-12-31T15:01:25+00:00"
     }
    ],
-   "score": 31.16
+   "score": 31.62
   },
   {
    "id": "d1da8a168b514199",
@@ -1529,7 +1557,7 @@
      "published": "2026-12-31T12:16:33+00:00"
     }
    ],
-   "score": 4.1
+   "score": 4.12
   },
   {
    "id": "51ece29d8d93b458",
@@ -1562,7 +1590,7 @@
      "published": "2026-12-31T11:11:00+00:00"
     }
    ],
-   "score": 6.24
+   "score": 6.28
   },
   {
    "id": "489bf7d77d5f21e7",
@@ -1581,7 +1609,7 @@
      "published": "2026-12-31T06:05:19+00:00"
     }
    ],
-   "score": 9.74
+   "score": 9.8
   },
   {
    "id": "59e45340c58d5974",
@@ -2874,7 +2902,7 @@
      "published": "2026-12-31T01:14:32+00:00"
     }
    ],
-   "score": 14.36
+   "score": 14.42
   },
   {
    "id": "5ad9c8e16bd3f669",
@@ -2902,7 +2930,7 @@
      "published": "2026-12-30T16:38:29+00:00"
     }
    ],
-   "score": 24.88
+   "score": 24.96
   },
   {
    "id": "e8489d1ec8dbeebb",
@@ -2916,7 +2944,7 @@
      "published": "2026-12-30T16:00:56+00:00"
     }
    ],
-   "score": 13.38
+   "score": 13.4
   },
   {
    "id": "efe4aa8efe9e64a7",
@@ -3033,7 +3061,7 @@
      "published": "2026-12-30T05:23:10+00:00"
     }
    ],
-   "score": 18.0
+   "score": 18.02
   },
   {
    "id": "161635999cc4d830",
@@ -4270,7 +4298,7 @@
      "published": "2026-12-29T18:35:08+00:00"
     }
    ],
-   "score": 22.74
+   "score": 22.78
   },
   {
    "id": "da9042ff8e70e1cd",
@@ -4396,7 +4424,7 @@
      "published": "2026-12-29T11:30:35+00:00"
     }
    ],
-   "score": 6.06
+   "score": 6.1
   },
   {
    "id": "e92f171618923742",
@@ -5550,7 +5578,7 @@
      "published": "2026-12-29T00:28:19+00:00"
     }
    ],
-   "score": 2.68
+   "score": 2.7199999999999998
   },
   {
    "id": "92c771ae9b48a732",
@@ -5564,7 +5592,7 @@
      "published": "2026-12-28T20:39:57+00:00"
     }
    ],
-   "score": 12.8
+   "score": 12.82
   },
   {
    "id": "1ade9793ca892de8",
@@ -5607,6 +5635,20 @@
     }
    ],
    "score": 8.2
+  },
+  {
+   "id": "a70cb43774e8a2f2",
+   "title": "Vim flaw allows Linux, macOS command execution when opening files",
+   "summary": "",
+   "published": "2026-12-28T19:09:21+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+     "published": "2026-12-28T19:09:21+00:00"
+    }
+   ],
+   "score": 4.16
   },
   {
    "id": "395610435555f54b",
@@ -5704,7 +5746,7 @@
      "published": "2026-12-28T12:36:17+00:00"
     }
    ],
-   "score": 43.5
+   "score": 43.52
   },
   {
    "id": "ceb80ababb200ff3",
@@ -28388,76 +28430,6 @@
     }
    ],
    "score": 14.84
-  },
-  {
-   "id": "0678f35749f4958b",
-   "title": "Killed Any Mutants Lately?",
-   "summary": "",
-   "published": "2026-12-02T21:54:41+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://entropicthoughts.com/killed-any-mutants-recently",
-     "published": "2026-12-02T21:54:41+00:00"
-    }
-   ],
-   "score": 2.86
-  },
-  {
-   "id": "de23576704ff34f8",
-   "title": "Anthropic and OpenAI should release their secret internal models",
-   "summary": "",
-   "published": "2026-12-02T20:28:54+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-     "published": "2026-12-02T20:28:54+00:00"
-    }
-   ],
-   "score": 19.78
-  },
-  {
-   "id": "f2921a4160401be4",
-   "title": "The demand for frontier intelligence",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "published": "2026-12-02T20:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-     "published": "2026-12-02T20:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "94e1925493f4c6d4",
-   "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
-   "summary": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "published": "2026-12-02T20:00:00+00:00",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/customer-stories/leave-a-nest",
-     "published": "2026-12-02T20:00:00+00:00"
-    }
-   ],
-   "score": 2.0
-  },
-  {
-   "id": "f5e50966e2678249",
-   "title": "A counterexample to the invariant subspace problem [pdf]",
-   "summary": "",
-   "published": "2026-12-02T19:42:49+00:00",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
-     "published": "2026-12-02T19:42:49+00:00"
-    }
-   ],
-   "score": 2.62
   }
  ]
 }

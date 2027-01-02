@@ -1,50 +1,5 @@
 [
  {
-  "id": "f5e50966e2678249",
-  "source": "Hacker News",
-  "title": "A counterexample to the invariant subspace problem [pdf]",
-  "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
-  "published": "2026-12-02T19:42:49+00:00",
-  "summary": "",
-  "score": 31
- },
- {
-  "id": "f2921a4160401be4",
-  "source": "OpenAI",
-  "title": "The demand for frontier intelligence",
-  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-  "published": "2026-12-02T20:00:00+00:00",
-  "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-  "score": 0
- },
- {
-  "id": "94e1925493f4c6d4",
-  "source": "OpenAI",
-  "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
-  "url": "https://openai.com/business/customer-stories/leave-a-nest",
-  "published": "2026-12-02T20:00:00+00:00",
-  "summary": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-  "score": 0
- },
- {
-  "id": "de23576704ff34f8",
-  "source": "Hacker News",
-  "title": "Anthropic and OpenAI should release their secret internal models",
-  "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-  "published": "2026-12-02T20:28:54+00:00",
-  "summary": "",
-  "score": 889
- },
- {
-  "id": "0678f35749f4958b",
-  "source": "Hacker News",
-  "title": "Killed Any Mutants Lately?",
-  "url": "https://entropicthoughts.com/killed-any-mutants-recently",
-  "published": "2026-12-02T21:54:41+00:00",
-  "summary": "",
-  "score": 43
- },
- {
   "id": "276e5717eafe2f10",
   "source": "Hacker News",
   "title": "Joint statement on transition to post-quantum cryptography",
@@ -16575,7 +16530,7 @@
   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
   "published": "2026-12-28T12:36:17+00:00",
   "summary": "",
-  "score": 2075
+  "score": 2076
  },
  {
   "id": "a996544897333d40",
@@ -16632,6 +16587,15 @@
   "score": 108
  },
  {
+  "id": "a70cb43774e8a2f2",
+  "source": "Hacker News",
+  "title": "Vim flaw allows Linux, macOS command execution when opening files",
+  "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+  "published": "2026-12-28T19:09:21+00:00",
+  "summary": "",
+  "score": 108
+ },
+ {
   "id": "555a67047e05af7f",
   "source": "Hacker News",
   "title": "Tell HN: I am still not convinced",
@@ -16665,7 +16629,7 @@
   "url": "https://edison-land.github.io/fraude/?lang=en",
   "published": "2026-12-28T20:39:57+00:00",
   "summary": "",
-  "score": 540
+  "score": 541
  },
  {
   "id": "1b9eed0ad1a748a4",
@@ -16674,7 +16638,7 @@
   "url": "https://omalled.com/projects/apps/uncraq/",
   "published": "2026-12-29T00:28:19+00:00",
   "summary": "",
-  "score": 34
+  "score": 36
  },
  {
   "id": "4045cd2dbd2a8f1b",
@@ -17430,7 +17394,7 @@
   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
   "published": "2026-12-29T11:12:53+00:00",
   "summary": "",
-  "score": 666
+  "score": 667
  },
  {
   "id": "29fab4f810db6d38",
@@ -17439,7 +17403,7 @@
   "url": "https://github.com/colombo-77/trapman",
   "published": "2026-12-29T11:30:35+00:00",
   "summary": "",
-  "score": 203
+  "score": 205
  },
  {
   "id": "6577ca1e06b83efc",
@@ -17520,7 +17484,7 @@
   "url": "https://osano.ai/words/anthropic-is-evil",
   "published": "2026-12-29T18:35:08+00:00",
   "summary": "",
-  "score": 796
+  "score": 798
  },
  {
   "id": "9705894cc88f60a0",
@@ -18375,7 +18339,7 @@
   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
   "published": "2026-12-30T16:00:56+00:00",
   "summary": "",
-  "score": 569
+  "score": 570
  },
  {
   "id": "067a916093b3e328",
@@ -18384,7 +18348,7 @@
   "url": "https://www.jonathanlhuang.com/llms/",
   "published": "2026-12-30T16:38:29+00:00",
   "summary": "",
-  "score": 1144
+  "score": 1148
  },
  {
   "id": "5ad9c8e16bd3f669",
@@ -18402,7 +18366,7 @@
   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
   "published": "2026-12-31T01:14:32+00:00",
   "summary": "",
-  "score": 618
+  "score": 621
  },
  {
   "id": "c8d5a04e89cfedfa",
@@ -19131,7 +19095,7 @@
   "url": "https://www.hallattorneys.com/dockets/anthropic",
   "published": "2026-12-31T05:56:02+00:00",
   "summary": "",
-  "score": 206
+  "score": 208
  },
  {
   "id": "5ab3ca65f6691287",
@@ -19140,7 +19104,7 @@
   "url": "https://www.hallattorneys.com/anthropic",
   "published": "2026-12-31T06:05:19+00:00",
   "summary": "",
-  "score": 81
+  "score": 82
  },
  {
   "id": "9850b68c763e4e92",
@@ -19149,7 +19113,7 @@
   "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
   "published": "2026-12-31T11:11:00+00:00",
   "summary": "",
-  "score": 212
+  "score": 214
  },
  {
   "id": "c6effd7a310eec97",
@@ -19167,7 +19131,7 @@
   "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
   "published": "2026-12-31T12:16:33+00:00",
   "summary": "",
-  "score": 105
+  "score": 106
  },
  {
   "id": "4ec137916908a673",
@@ -19176,7 +19140,7 @@
   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
   "published": "2026-12-31T15:01:25+00:00",
   "summary": "",
-  "score": 1458
+  "score": 1481
  },
  {
   "id": "3fc130e1fa57935b",
@@ -19185,7 +19149,7 @@
   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
   "published": "2026-12-31T15:09:24+00:00",
   "summary": "",
-  "score": 264
+  "score": 265
  },
  {
   "id": "48df318a4ebf3dbe",
@@ -19212,7 +19176,7 @@
   "url": "https://bigwide.net/",
   "published": "2026-12-31T16:57:51+00:00",
   "summary": "",
-  "score": 40
+  "score": 120
  },
  {
   "id": "d4ba8511066dbccf",
@@ -19221,7 +19185,7 @@
   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
   "published": "2026-12-31T19:00:34+00:00",
   "summary": "",
-  "score": 334
+  "score": 338
  },
  {
   "id": "ba74a8e8f40814a5",
@@ -19230,7 +19194,7 @@
   "url": "https://twitter.com/thdxr/status/2138493207973376212",
   "published": "2026-12-31T21:12:35+00:00",
   "summary": "",
-  "score": 406
+  "score": 410
  },
  {
   "id": "289ee55cfadf77b7",
@@ -19239,7 +19203,7 @@
   "url": "https://news.ycombinator.com/item?id=51140488",
   "published": "2026-12-31T23:58:38+00:00",
   "summary": "",
-  "score": 149
+  "score": 155
  },
  {
   "id": "e563934f05418505",
@@ -19968,7 +19932,7 @@
   "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
   "published": "2027-01-01T06:52:09+00:00",
   "summary": "",
-  "score": 42
+  "score": 43
  },
  {
   "id": "32cc0a7aa8e26327",
@@ -19977,7 +19941,7 @@
   "url": "https://github.com/openai/codex/issues/71902",
   "published": "2027-01-01T07:21:10+00:00",
   "summary": "",
-  "score": 959
+  "score": 972
  },
  {
   "id": "21f74f94fecf8faf",
@@ -19986,7 +19950,7 @@
   "url": "https://news.ycombinator.com/item?id=51145835",
   "published": "2027-01-01T12:02:37+00:00",
   "summary": "",
-  "score": 385
+  "score": 416
  },
  {
   "id": "c6fd94d5401c2a25",
@@ -19998,12 +19962,30 @@
   "score": 0
  },
  {
+  "id": "0cd76b46ab14c540",
+  "source": "Hacker News",
+  "title": "Ask HN: What tools are you using to avoid AI lock in?",
+  "url": "https://news.ycombinator.com/item?id=51147014",
+  "published": "2027-01-01T14:12:19+00:00",
+  "summary": "",
+  "score": 261
+ },
+ {
   "id": "953292800cf8febc",
-  "source": "The Verge AI",
-  "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+  "source": "Hacker News",
+  "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-  "published": "2027-01-01T16:56:47+00:00",
-  "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider.",
+  "published": "2027-01-01T17:20:37+00:00",
+  "summary": "",
+  "score": 62
+ },
+ {
+  "id": "51d23a277cd237a0",
+  "source": "The Verge AI",
+  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "published": "2027-01-01T21:08:31+00:00",
+  "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
   "score": 0
  }
 ]
