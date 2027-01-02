@@ -1,140 +1,5 @@
 [
  {
-  "id": "8b4d9464aaafbe57",
-  "source": "Hacker News",
-  "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
-  "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
-  "published": "2026-12-03T10:20:19+00:00",
-  "summary": "",
-  "score": 48
- },
- {
-  "id": "73df32e1d0044056",
-  "source": "The Verge AI",
-  "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-  "published": "2026-12-03T10:28:30+00:00",
-  "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government \u200cguidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from [\u2026]",
-  "score": 0
- },
- {
-  "id": "95e8b4532190e3dd",
-  "source": "Hacker News",
-  "title": "Chess Openings",
-  "url": "https://chess-visualization.joshuadam.com/",
-  "published": "2026-12-03T11:34:14+00:00",
-  "summary": "",
-  "score": 199
- },
- {
-  "id": "ec02305e0a9f653f",
-  "source": "OpenAI",
-  "title": "How we measure alignment",
-  "url": "https://openai.com/index/how-we-measure-alignment",
-  "published": "2026-12-03T12:00:00+00:00",
-  "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-  "score": 0
- },
- {
-  "id": "b7d49b4f78db50b3",
-  "source": "Hacker News",
-  "title": "Show HN: HyScribe \u2013 A drop-in replacement for WordPress, written in Rust",
-  "url": "https://github.com/hyscaler/HyScribe",
-  "published": "2026-12-03T12:28:00+00:00",
-  "summary": "",
-  "score": 94
- },
- {
-  "id": "cf4c73d79350a6db",
-  "source": "OpenAI",
-  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-  "url": "https://openai.com/business/customer-stories/intuit",
-  "published": "2026-12-03T14:00:00+00:00",
-  "summary": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
-  "score": 0
- },
- {
-  "id": "7269235ed2cd95bd",
-  "source": "Google AI",
-  "title": "3 Gemini holiday trends \u2014 and prompts to try",
-  "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-  "published": "2026-12-03T14:00:00+00:00",
-  "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
-  "score": 0
- },
- {
-  "id": "67e1399c1f67df60",
-  "source": "MIT Tech Review AI",
-  "title": "Rethinking governance for AI at scale",
-  "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-  "published": "2026-12-03T14:00:00+00:00",
-  "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage.",
-  "score": 0
- },
- {
-  "id": "9f8537e6809ccea1",
-  "source": "MIT Tech Review AI",
-  "title": "Building for two complementary modes of AI work",
-  "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-  "published": "2026-12-03T14:00:00+00:00",
-  "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.",
-  "score": 0
- },
- {
-  "id": "d56b770f5c7f53ad",
-  "source": "The Verge AI",
-  "title": "The head of Zocdoc is preparing for a world without websites",
-  "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-  "published": "2026-12-03T15:00:00+00:00",
-  "summary": "Today, I\u2019m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments.",
-  "score": 0
- },
- {
-  "id": "79ba6ee54a20a2fa",
-  "source": "The Verge AI",
-  "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-  "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-  "published": "2026-12-03T15:16:24+00:00",
-  "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk.",
-  "score": 0
- },
- {
-  "id": "c794660dc50f3523",
-  "source": "Hugging Face",
-  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-  "url": "https://huggingface.co/blog/allenai/molmo3",
-  "published": "2026-12-03T15:55:32+00:00",
-  "summary": "",
-  "score": 0
- },
- {
-  "id": "20e06bbc9ff73c86",
-  "source": "The Verge AI",
-  "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-  "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-  "published": "2026-12-03T16:24:27+00:00",
-  "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is [\u2026]",
-  "score": 0
- },
- {
-  "id": "37e2b0d2c2bfc499",
-  "source": "Google AI",
-  "title": "The latest AI news we announced in November 2026",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-  "published": "2026-12-03T17:00:00+00:00",
-  "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-  "score": 0
- },
- {
-  "id": "09a2823483dfb1f7",
-  "source": "The Verge AI",
-  "title": "LinkedIn still has a ton of AI posts",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-  "published": "2026-12-03T17:30:05+00:00",
-  "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on [\u2026]",
-  "score": 0
- },
- {
   "id": "016489a39aedccde",
   "source": "The Verge AI",
   "title": "My AI shopping agent failed me on Black Friday",
@@ -12993,7 +12858,7 @@
   "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
   "published": "2026-12-22T21:57:43+00:00",
   "summary": "",
-  "score": 135
+  "score": 136
  },
  {
   "id": "589d91e60ecd1eb6",
@@ -15585,7 +15450,7 @@
   "url": "https://news.ycombinator.com/item?id=51053147",
   "published": "2026-12-25T19:53:20+00:00",
   "summary": "",
-  "score": 656
+  "score": 657
  },
  {
   "id": "ed76c0b96ecda009",
@@ -15837,7 +15702,7 @@
   "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
   "published": "2026-12-28T19:09:21+00:00",
   "summary": "",
-  "score": 257
+  "score": 324
  },
  {
   "id": "555a67047e05af7f",
@@ -16674,7 +16539,7 @@
   "url": "https://news.ycombinator.com/item?id=51103021",
   "published": "2026-12-29T13:01:28+00:00",
   "summary": "",
-  "score": 103
+  "score": 104
  },
  {
   "id": "91e4d69ff76f2535",
@@ -16692,7 +16557,7 @@
   "url": "https://news.ycombinator.com/item?id=51104172",
   "published": "2026-12-29T14:28:09+00:00",
   "summary": "",
-  "score": 94
+  "score": 95
  },
  {
   "id": "17a126bdef40b599",
@@ -16737,7 +16602,7 @@
   "url": "https://news.ycombinator.com/item?id=51108165",
   "published": "2026-12-29T18:59:30+00:00",
   "summary": "",
-  "score": 73
+  "score": 74
  },
  {
   "id": "deb5141cde3c9df4",
@@ -17583,7 +17448,7 @@
   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
   "published": "2026-12-30T16:00:56+00:00",
   "summary": "",
-  "score": 571
+  "score": 574
  },
  {
   "id": "067a916093b3e328",
@@ -17592,7 +17457,7 @@
   "url": "https://www.jonathanlhuang.com/llms/",
   "published": "2026-12-30T16:38:29+00:00",
   "summary": "",
-  "score": 1150
+  "score": 1156
  },
  {
   "id": "5ad9c8e16bd3f669",
@@ -18384,7 +18249,7 @@
   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
   "published": "2026-12-31T15:01:25+00:00",
   "summary": "",
-  "score": 1490
+  "score": 1504
  },
  {
   "id": "3fc130e1fa57935b",
@@ -18420,7 +18285,7 @@
   "url": "https://bigwide.net/",
   "published": "2026-12-31T16:57:51+00:00",
   "summary": "",
-  "score": 138
+  "score": 150
  },
  {
   "id": "d4ba8511066dbccf",
@@ -18429,7 +18294,7 @@
   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
   "published": "2026-12-31T19:00:34+00:00",
   "summary": "",
-  "score": 339
+  "score": 341
  },
  {
   "id": "ba74a8e8f40814a5",
@@ -18438,7 +18303,7 @@
   "url": "https://twitter.com/thdxr/status/2138493207973376212",
   "published": "2026-12-31T21:12:35+00:00",
   "summary": "",
-  "score": 411
+  "score": 412
  },
  {
   "id": "289ee55cfadf77b7",
@@ -18447,7 +18312,7 @@
   "url": "https://news.ycombinator.com/item?id=51140488",
   "published": "2026-12-31T23:58:38+00:00",
   "summary": "",
-  "score": 157
+  "score": 158
  },
  {
   "id": "67e14067cbeaa718",
@@ -18825,7 +18690,7 @@
   "url": "https://github.com/openai/codex/issues/71902",
   "published": "2027-01-01T07:21:10+00:00",
   "summary": "",
-  "score": 972
+  "score": 975
  },
  {
   "id": "21f74f94fecf8faf",
@@ -18834,7 +18699,7 @@
   "url": "https://news.ycombinator.com/item?id=51145835",
   "published": "2027-01-01T12:02:37+00:00",
   "summary": "",
-  "score": 425
+  "score": 431
  },
  {
   "id": "c6fd94d5401c2a25",
@@ -18852,7 +18717,7 @@
   "url": "https://news.ycombinator.com/item?id=51147014",
   "published": "2027-01-01T14:12:19+00:00",
   "summary": "",
-  "score": 538
+  "score": 707
  },
  {
   "id": "953292800cf8febc",
@@ -18861,7 +18726,7 @@
   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
   "published": "2027-01-01T17:20:37+00:00",
   "summary": "",
-  "score": 68
+  "score": 71
  },
  {
   "id": "51d23a277cd237a0",
@@ -18879,7 +18744,7 @@
   "url": "https://news.ycombinator.com/item?id=51153304",
   "published": "2027-01-01T22:47:43+00:00",
   "summary": "",
-  "score": 40
+  "score": 44
  },
  {
   "id": "58313cad2827bf1f",
@@ -18888,7 +18753,7 @@
   "url": "https://openaudible.org/",
   "published": "2027-01-02T00:52:42+00:00",
   "summary": "",
-  "score": 82
+  "score": 92
  },
  {
   "id": "e95e6495008e725c",
@@ -18897,7 +18762,7 @@
   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
   "published": "2027-01-02T01:14:47+00:00",
   "summary": "",
-  "score": 255
+  "score": 404
  },
  {
   "id": "e563934f05418505",
@@ -19258,5 +19123,14 @@
   "published": "2027-01-02T05:00:00+00:00",
   "summary": "arXiv:2612.49823v1 Announce Type: new Abstract: Activation steering toward refusal makes a language model decline more harmful requests, and applied to every prompt it also refuses ordinary ones. On H2O-Danube2-1.8B-chat, always-on steering raises coherent refusal of should-decline prompts from 35.2% to 70.7%, raises over-refusal of answerable OR-Bench prompts from 4.6% to 43.7%, and lowers MMLU a",
   "score": 0
+ },
+ {
+  "id": "8e82b1e5067f7a70",
+  "source": "Hacker News",
+  "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+  "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+  "published": "2027-01-02T15:07:19+00:00",
+  "summary": "",
+  "score": 61
  }
 ]
